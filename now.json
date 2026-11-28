@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-28T13:53:00-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T13:53:13-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Back In Time",
+    "artist": "Huey Lewis & The News",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-28T19:53:07.4475346Z",
+    "duration_seconds": 243,
+    "year": "2017"
+  },
   "next_poll_seconds": 10
 }
