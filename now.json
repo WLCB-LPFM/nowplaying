@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-28T13:43:35-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T13:43:48-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Summertime",
+    "artist": "DJ Jazzy Jeff & The Fresh Prince",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-28T19:43:40.3063392Z",
+    "duration_seconds": 256,
+    "year": "2018"
+  },
   "next_poll_seconds": 10
 }
