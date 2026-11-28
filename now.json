@@ -1,17 +1,16 @@
 {
-  "generated": "2026-11-28T13:14:29-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-28T13:16:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Footloose",
-    "artist": "Kenny Loggins",
+    "title": "Footloose (as made famous by Kenny Loggins)",
+    "artist": "Risky Business",
     "album": "",
-    "artwork_url": "",
-    "started_at": "2026-11-28T19:13:14.1008601Z",
-    "duration_seconds": 217,
-    "year": "1984"
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Risky_Business_-_Footloose_(As_Made_Famous_By_Kenny_Loggins).jpg",
+    "started_at": "2026-11-28T19:14:21Z",
+    "duration_seconds": 228
   },
   "next_poll_seconds": 10
 }
