@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-28T16:56:31-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T17:02:18-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Control",
+    "artist": "Janet Jackson",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-28T23:02:08.5624848Z",
+    "duration_seconds": 205,
+    "year": "2022"
+  },
   "next_poll_seconds": 10
 }
