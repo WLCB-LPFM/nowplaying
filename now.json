@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T05:55:42-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T05:55:55-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Don't Want to Talk About It",
+    "artist": "Inger Marie Gundersen",
+    "album": "By Myself",
+    "artwork_url": "",
+    "started_at": "2026-11-29T11:55:49.1293381Z",
+    "duration_seconds": 251,
+    "year": "2006"
+  },
   "next_poll_seconds": 10
 }
