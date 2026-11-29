@@ -1,9 +1,16 @@
 {
-  "generated": "2026-11-29T05:40:37-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T05:41:12-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Haitian Fight Song",
+    "artist": "Charles Mingus, Jimmy Knepper & Shafi Hadi",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-11-29T11:40:50Z",
+    "duration_seconds": 650
+  },
   "next_poll_seconds": 10
 }
