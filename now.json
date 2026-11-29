@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T21:38:55-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T21:39:08-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Dedicated",
+    "artist": "R. Kelly & Public Announcement",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/R._Kelly_&_Public_Announcement_-_Dedicated.jpg",
+    "started_at": "2026-11-29T03:38:52Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
