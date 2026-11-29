@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T17:45:58-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T17:50:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Love Ballad (feat. Jeffrey Osborne)",
-    "artist": "L.T.D.",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/L.t.d._-_Love_Ballad_(Feat._Jeffrey_Osborne).jpg",
-    "started_at": "2026-11-29T23:45:48Z",
-    "duration_seconds": 275
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
