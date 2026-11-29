@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T17:30:42-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T17:32:45-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Take Five",
+    "artist": "Dave Brubeck",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dave_Brubeck_-_Take_Five.jpg",
+    "started_at": "2026-11-29T23:32:38Z",
+    "duration_seconds": 326
+  },
   "next_poll_seconds": 10
 }
