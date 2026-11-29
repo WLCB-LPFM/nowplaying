@@ -1,17 +1,9 @@
 {
-  "generated": "2026-11-29T02:11:06-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-29T02:14:07-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "The Stampede",
-    "artist": "Fletcher Henderson and His Orchestra",
-    "album": "Big Band Compilation, Volume 1",
-    "artwork_url": "",
-    "started_at": "2026-11-29T08:11:00.4453475Z",
-    "duration_seconds": 191,
-    "year": "2006"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
