@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:48:11-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T20:50:04-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "DNA.",
+    "artist": "Kendrick Lamar",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kendrick_Lamar_-_Dna..jpg",
+    "started_at": "2026-11-29T02:49:56Z",
+    "duration_seconds": 186
+  },
   "next_poll_seconds": 10
 }
