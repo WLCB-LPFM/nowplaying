@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:00:14-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T20:05:05-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Follow the Leader",
+    "artist": "Eric B. & Rakim",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Eric_B._&_Rakim_-_Follow_The_Leader.jpg",
+    "started_at": "2026-11-29T02:04:56Z",
+    "duration_seconds": 335
+  },
   "next_poll_seconds": 10
 }
