@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T15:27:50-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T15:30:05-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A String of Pearls",
+    "artist": "Clyde Lucas and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T21:30:05.0758813Z",
+    "duration_seconds": 163,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
