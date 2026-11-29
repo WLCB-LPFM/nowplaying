@@ -1,9 +1,16 @@
 {
-  "generated": "2026-11-29T08:27:50-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T08:28:58-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Need Never Get Old",
+    "artist": "Nathaniel Rateliff & The Night Sweats",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nathaniel_Rateliff_&_The_Night_Sweats_-_I_Need_Never_Get_Old.jpg",
+    "started_at": "2026-11-29T14:28:46Z",
+    "duration_seconds": 254
+  },
   "next_poll_seconds": 10
 }
