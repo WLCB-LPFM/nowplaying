@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T16:55:43-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T17:00:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Let's Straighten It Out",
-    "artist": "Latimore",
-    "album": "Let's Straighten It Out",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Latimore_-_Let's_Straighten_It_Out.jpg",
-    "started_at": "2026-11-29T22:55:34Z",
-    "duration_seconds": 314
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
