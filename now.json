@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T06:25:16-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T06:25:29-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Pickanniny Doll Dance (1940)",
+    "artist": "Rex Irving's Modern Men of Music",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T12:25:22.9819076Z",
+    "duration_seconds": 157,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
