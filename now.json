@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T17:18:37-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T17:23:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Cry Together",
-    "artist": "The O'Jays",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_O'jays_-_Cry_Together.jpg",
-    "started_at": "2026-11-29T23:18:27Z",
-    "duration_seconds": 333
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
