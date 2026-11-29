@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:45:45-06:00",
-  "source": "autopost",
+  "generated": "2026-11-28T20:48:11-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "TEFLON DON",
-    "artist": "Future",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Future_-_Teflon_Don.jpg",
-    "started_at": "2026-11-29T02:45:39Z",
-    "duration_seconds": 160
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
