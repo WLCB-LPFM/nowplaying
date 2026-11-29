@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-28T23:38:40-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T23:39:37-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Reminiscing",
+    "artist": "Jason Weber",
+    "album": "1996",
+    "artwork_url": "",
+    "started_at": "2026-11-29T05:39:26.8316711Z",
+    "duration_seconds": 278,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
