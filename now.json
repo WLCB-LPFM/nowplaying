@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T21:33:43-06:00",
-  "source": "autopost",
+  "generated": "2026-11-28T21:38:55-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "You Don't Have To Cry",
-    "artist": "Ren\u00e9 & Angela",
-    "album": "Street Called Desire",
-    "artwork_url": "https://cdn.autopo.st/images/artists/r/Ren\u00e9_&_Angela.jpg",
-    "started_at": "2026-11-29T03:33:26Z",
-    "duration_seconds": 334
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
