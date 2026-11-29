@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T22:04:47-06:00",
-  "source": "autopost",
+  "generated": "2026-11-28T22:10:33-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Windows",
-    "artist": "Stan Getz",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stan_Getz_-_Windows.jpg",
-    "started_at": "2026-11-29T04:04:38Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
