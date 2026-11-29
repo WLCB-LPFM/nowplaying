@@ -1,17 +1,16 @@
 {
-  "generated": "2026-11-29T06:30:00-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-29T06:32:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Two in Love",
-    "artist": "Bunny Berigan and his Orchestra",
+    "title": "Take Five",
+    "artist": "Dave Brubeck",
     "album": "",
-    "artwork_url": "",
-    "started_at": "2026-11-29T12:29:54.7453099Z",
-    "duration_seconds": 149,
-    "year": "1941"
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dave_Brubeck_-_Take_Five.jpg",
+    "started_at": "2026-11-29T12:29:11Z",
+    "duration_seconds": 326
   },
   "next_poll_seconds": 10
 }
