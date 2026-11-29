@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:34:33-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T20:38:05-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Gangsta Music",
+    "artist": "Jeezy",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jeezy_-_Gangsta_Music.jpg",
+    "started_at": "2026-11-29T02:37:48Z",
+    "duration_seconds": 242
+  },
   "next_poll_seconds": 10
 }
