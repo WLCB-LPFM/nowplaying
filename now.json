@@ -1,17 +1,16 @@
 {
-  "generated": "2026-11-29T00:41:38-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-29T00:44:04-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Crazeology (Take #4)",
-    "artist": "Charlie Parker Sextet",
-    "album": "The Smithsonian Collection of Classic Jazz, Volume 3",
-    "artwork_url": "",
-    "started_at": "2026-11-29T06:41:25.934815Z",
-    "duration_seconds": 171,
-    "year": "1987"
+    "title": "Crazeology",
+    "artist": "Charlie Parker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Charlie_Parker_-_Crazeology.jpg",
+    "started_at": "2026-11-29T06:41:32Z",
+    "duration_seconds": 182
   },
   "next_poll_seconds": 10
 }
