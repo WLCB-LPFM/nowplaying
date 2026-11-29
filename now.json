@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T16:26:18-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T16:30:47-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Always",
-    "artist": "Atlantic Starr",
-    "album": "Always",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Atlantic_Starr_-_Always.jpg",
-    "started_at": "2026-11-29T22:26:06Z",
-    "duration_seconds": 288
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
