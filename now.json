@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:33:03-06:00",
-  "source": "autopost",
+  "generated": "2026-11-28T20:34:33-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Pushin'",
-    "artist": "Bun B, Scarface & Jeezy",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-11-29T02:32:53Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
