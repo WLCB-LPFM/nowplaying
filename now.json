@@ -1,17 +1,16 @@
 {
-  "generated": "2026-11-29T03:17:31-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-29T03:22:23-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
     "title": "The Man I Love",
-    "artist": "Coleman Hawkins Quartet",
-    "album": "The Smithsonian Collection of Classic Jazz",
-    "artwork_url": "",
-    "started_at": "2026-11-29T09:17:27.9853245Z",
-    "duration_seconds": 302,
-    "year": "1973"
+    "artist": "Coleman Hawkins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Coleman_Hawkins_-_The_Man_I_Love.jpg",
+    "started_at": "2026-11-29T09:17:57Z",
+    "duration_seconds": 307
   },
   "next_poll_seconds": 10
 }
