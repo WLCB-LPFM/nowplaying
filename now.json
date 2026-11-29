@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T07:45:38-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T07:45:50-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hilo Hattie (1940)",
+    "artist": "John Ryan with Orchestra; Adamson",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T13:45:44.7856132Z",
+    "duration_seconds": 190,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
