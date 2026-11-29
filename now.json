@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T14:12:52-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T14:13:15-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Somebody Nobody Loves",
+    "artist": "Vincent Lopez and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T20:13:06.2631073Z",
+    "duration_seconds": 155,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
