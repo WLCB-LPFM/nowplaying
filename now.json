@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T07:13:17-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T07:13:30-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stars Will Fade",
+    "artist": "Bill Darnell; Harold Grant & his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T13:13:24.6238496Z",
+    "duration_seconds": 173,
+    "year": "1942"
+  },
   "next_poll_seconds": 10
 }
