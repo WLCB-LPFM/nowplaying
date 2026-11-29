@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:40:53-06:00",
-  "source": "autopost",
+  "generated": "2026-11-28T20:44:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Thug Luv (feat. 2pac)",
-    "artist": "Bone Thugs-n-Harmony",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bone_Thugs-n-harmony_-_Thug_Luv_(Feat._2pac).jpg",
-    "started_at": "2026-11-29T02:40:47Z",
-    "duration_seconds": 252
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
