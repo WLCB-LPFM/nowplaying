@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T07:59:57-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T08:02:23-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Conchita",
+    "artist": "The Marshalls and their Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T14:02:15.63679Z",
+    "duration_seconds": 164,
+    "year": "1942"
+  },
   "next_poll_seconds": 10
 }
