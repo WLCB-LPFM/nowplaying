@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T20:10:18-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T20:10:42-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Portrait of a Master Piece",
+    "artist": "The D.O.C.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_D.o.c._-_Portrait_Of_A_Master_Piece.jpg",
+    "started_at": "2026-11-29T02:10:27Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
