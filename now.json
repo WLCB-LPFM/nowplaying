@@ -1,17 +1,16 @@
 {
-  "generated": "2026-11-28T23:10:44-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-28T23:13:26-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "St. Louis Blues: St. Louis Blues",
+    "title": "St. Louis Blues (with Louis Armstrong)",
     "artist": "Bessie Smith",
-    "album": "The Complete Recordings, Volume 5",
-    "artwork_url": "",
-    "started_at": "2026-11-29T05:10:35.0607674Z",
-    "duration_seconds": 182,
-    "year": "1996"
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bessie_Smith.jpg",
+    "started_at": "2026-11-29T05:10:55Z",
+    "duration_seconds": 190
   },
   "next_poll_seconds": 10
 }
