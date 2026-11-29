@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T16:34:13-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T16:39:59-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "We Go a Long Way Back",
+    "artist": "Bloodstone",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bloodstone_-_We_Go_A_Long_Way_Back.jpg",
+    "started_at": "2026-11-29T22:39:52Z",
+    "duration_seconds": 296
+  },
   "next_poll_seconds": 10
 }
