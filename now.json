@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T21:48:59-06:00",
-  "source": "fallback",
+  "generated": "2026-11-28T21:50:52-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Cha Cha Slide (Hardino Mix)",
+    "artist": "DJ Casper",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dj_Casper_-_Cha_Cha_Slide_(Hardino_Mix).jpg",
+    "started_at": "2026-11-29T03:50:43Z",
+    "duration_seconds": 226
+  },
   "next_poll_seconds": 10
 }
