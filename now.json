@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-28T21:43:36-06:00",
-  "source": "autopost",
+  "generated": "2026-11-28T21:48:59-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Do You Still Love Me?",
-    "artist": "Meli'sa Morgan",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Meli'sa_Morgan_-_Do_You_Still_Love_Me?.jpg",
-    "started_at": "2026-11-29T03:43:26Z",
-    "duration_seconds": 340
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
