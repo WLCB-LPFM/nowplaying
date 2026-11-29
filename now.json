@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T15:19:00-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T15:19:46-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Au Revoir (But Not Goodbye) (1940)",
+    "artist": "Al Bowlly; Gilbert",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-29T21:19:37.5296806Z",
+    "duration_seconds": 172,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
