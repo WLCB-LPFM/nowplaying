@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T16:52:09-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T16:55:30-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Help Me Find My Drawls",
-    "artist": "Tonio Armani",
-    "album": "Help Me Find My Drawls",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tonio_Armani_-_Help_Me_Find_My_Drawls.jpg",
-    "started_at": "2026-11-29T22:52:02Z",
-    "duration_seconds": 214
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
