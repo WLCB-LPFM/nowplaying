@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T16:16:34-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T16:22:10-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Love Come Down",
-    "artist": "Evelyn 'Champagne' King",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Evelyn_'champagne'_King_-_Love_Come_Down.jpg",
-    "started_at": "2026-11-29T22:16:13Z",
-    "duration_seconds": 367
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
