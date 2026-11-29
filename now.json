@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T09:00:08-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T09:00:31-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Follow the White Rabbit (Mixed)",
-    "artist": "Giuseppe Ottaviani",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/g/Giuseppe_Ottaviani.jpg",
-    "started_at": "2026-11-29T14:55:16Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
