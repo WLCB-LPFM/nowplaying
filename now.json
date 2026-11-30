@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-30T13:57:23-06:00",
-  "source": "fallback",
+  "generated": "2026-11-30T14:02:18-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Shake It Up",
+    "artist": "The Cars",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-11-30T20:02:13.3339201Z",
+    "duration_seconds": 203,
+    "year": "1981"
+  },
   "next_poll_seconds": 10
 }
