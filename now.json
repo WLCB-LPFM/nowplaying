@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:48:11-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T18:50:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Dragonball Durag",
-    "artist": "Thundercat",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Thundercat_-_Dragonball_Durag.jpg",
-    "started_at": "2026-11-30T00:48:01Z",
-    "duration_seconds": 182
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
