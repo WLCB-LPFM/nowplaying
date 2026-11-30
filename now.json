@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-30T01:01:22-06:00",
-  "source": "fallback",
+  "generated": "2026-11-30T01:02:18-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In My Livingroom",
+    "artist": "Paper Tiger",
+    "album": "Everyone Here",
+    "artwork_url": "",
+    "started_at": "2026-11-30T07:02:09.5280406Z",
+    "duration_seconds": 327,
+    "year": "2007"
+  },
   "next_poll_seconds": 10
 }
