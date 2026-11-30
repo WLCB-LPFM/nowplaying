@@ -1,17 +1,9 @@
 {
-  "generated": "2026-11-30T00:23:11-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-30T00:27:50-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Alabama",
-    "artist": "John Coltrane",
-    "album": "Live at Birdland",
-    "artwork_url": "",
-    "started_at": "2026-11-30T06:23:06.482198Z",
-    "duration_seconds": 293,
-    "year": "1964"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
