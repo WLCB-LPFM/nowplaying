@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T19:38:05-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T19:42:33-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Ohio  feat.  Machine Gun",
+    "artist": "The Isley Brothers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Isley_Brothers.jpg",
+    "started_at": "2026-11-30T01:42:11Z",
+    "duration_seconds": 811
+  },
   "next_poll_seconds": 10
 }
