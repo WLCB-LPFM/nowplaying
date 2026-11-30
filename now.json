@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-30T04:40:19-06:00",
-  "source": "fallback",
+  "generated": "2026-11-30T04:40:54-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ballad for Trane",
+    "artist": "George Garzone",
+    "album": "One Two Three Four",
+    "artwork_url": "",
+    "started_at": "2026-11-30T10:40:49.9592682Z",
+    "duration_seconds": 266,
+    "year": "2006"
+  },
   "next_poll_seconds": 10
 }
