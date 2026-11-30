@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T20:48:28-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T20:49:13-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Marquee Moon",
+    "artist": "Television",
+    "album": "Marquee Moon",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Television_-_Marquee_Moon.jpg",
+    "started_at": "2026-11-30T02:49:05Z",
+    "duration_seconds": 638
+  },
   "next_poll_seconds": 10
 }
