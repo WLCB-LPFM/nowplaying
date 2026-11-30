@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T20:34:34-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T20:36:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Niki Hoeky",
-    "artist": "Aretha Franklin",
-    "album": "Niki Hoeky",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aretha_Franklin_-_Niki_Hoeky.jpg",
-    "started_at": "2026-11-30T02:34:24Z",
-    "duration_seconds": 151
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
