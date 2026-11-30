@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T19:14:31-06:00",
-  "source": "autopost",
+  "generated": "2026-11-29T19:20:17-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Dear Prudence",
-    "artist": "The Five Stairsteps",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Five_Stairsteps_-_Dear_Prudence.jpg",
-    "started_at": "2026-11-30T01:14:24Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
