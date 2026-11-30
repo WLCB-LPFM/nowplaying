@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T16:23:28-06:00",
-  "source": "fallback",
+  "generated": "2026-11-30T16:25:11-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Piano Concerto No. 1 in B-Flat Minor, Op. 23: I. Allegro non troppo e molto maestoso \u2013 Allegro con spirito (Live) [feat. Calgary Philharmonic Orchestra & Roberto Minczuk]",
+    "artist": "Pavel Kolesnikov",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-11-30T22:25:00Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
