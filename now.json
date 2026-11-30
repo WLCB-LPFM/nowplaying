@@ -1,9 +1,17 @@
 {
-  "generated": "2026-11-29T23:06:50-06:00",
-  "source": "fallback",
+  "generated": "2026-11-29T23:07:03-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dippermouth Blues",
+    "artist": "King Oliver and His Creole Jazz Band",
+    "album": "Midnite Jazz & Blues: That's Jazz, Volume 2",
+    "artwork_url": "",
+    "started_at": "2026-11-30T05:06:58.0787839Z",
+    "duration_seconds": 141,
+    "year": "2000"
+  },
   "next_poll_seconds": 10
 }
