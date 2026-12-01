@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-01T03:23:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T03:23:25-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Try to Be",
-    "artist": "Showave",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/s/Showave.jpg",
-    "started_at": "2026-12-01T09:17:33Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
