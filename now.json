@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-01T11:16:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T11:17:08-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Get it on Tonite",
+    "artist": "Montell Jordan",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-01T17:16:56.0717928Z",
+    "duration_seconds": 176,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
