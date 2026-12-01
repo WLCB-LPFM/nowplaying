@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-01T03:14:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T03:15:21-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "What It Means To Me",
+    "artist": "Sinne Eeg",
+    "album": "The Best Of Sinne Eeg",
+    "artwork_url": "",
+    "started_at": "2026-12-01T09:15:10.468043Z",
+    "duration_seconds": 208,
+    "year": "2015"
+  },
   "next_poll_seconds": 10
 }
