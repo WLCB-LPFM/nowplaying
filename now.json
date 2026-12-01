@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-01T05:41:26-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-01T05:44:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "West End Blues",
-    "artist": "Louis Armstrong And His Hot Five",
-    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 1",
-    "artwork_url": "",
-    "started_at": "2026-12-01T11:41:22.7342685Z",
-    "duration_seconds": 190,
-    "year": "1997"
+    "title": "West End Blues (feat. E. Hines & The Hot Five)",
+    "artist": "Louis Armstrong",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/l/Louis_Armstrong.jpg",
+    "started_at": "2026-12-01T11:41:30Z",
+    "duration_seconds": 195
   },
   "next_poll_seconds": 10
 }
