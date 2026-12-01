@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-01T00:25:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T00:26:03-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Embraceable You (Take #1)",
+    "artist": "Charlie Parker Quintet",
+    "album": "The Smithsonian Collection of Classic Jazz, Volume 3",
+    "artwork_url": "",
+    "started_at": "2026-12-01T06:25:54.9104158Z",
+    "duration_seconds": 125,
+    "year": "1987"
+  },
   "next_poll_seconds": 10
 }
