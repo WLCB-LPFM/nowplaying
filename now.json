@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-01T03:34:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T03:35:04-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Taxi War Dance",
+    "artist": "Count Basie & His Orchestra",
+    "album": "Essential: Masters of Jazz",
+    "artwork_url": "",
+    "started_at": "2026-12-01T09:34:53.5553368Z",
+    "duration_seconds": 162,
+    "year": "1998"
+  },
   "next_poll_seconds": 10
 }
