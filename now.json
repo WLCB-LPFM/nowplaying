@@ -1,17 +1,16 @@
 {
-  "generated": "2026-11-30T19:52:56-06:00",
-  "source": "playitlive",
+  "generated": "2026-11-30T19:59:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Blue Monday",
+    "title": "Blue Monday (2020 Digital Master)",
     "artist": "New Order",
     "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-01T01:52:48.3708697Z",
-    "duration_seconds": 432,
-    "year": "2020"
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/New_Order_-_Blue_Monday_(2020_Digital_Master).jpg",
+    "started_at": "2026-12-01T01:53:31Z",
+    "duration_seconds": 452
   },
   "next_poll_seconds": 10
 }
