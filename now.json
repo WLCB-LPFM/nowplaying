@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-01T19:24:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T19:24:23-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "TiK ToK",
+    "artist": "Kesha",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-02T01:24:13.5930126Z",
+    "duration_seconds": 198,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
