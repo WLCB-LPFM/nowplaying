@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T21:18:58-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T21:23:16-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Elegantly Wasted",
-    "artist": "INXS",
-    "album": "Elegantly Wasted",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Inxs_-_Elegantly_Wasted.jpg",
-    "started_at": "2026-12-02T03:18:52Z",
-    "duration_seconds": 273
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
