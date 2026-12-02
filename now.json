@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T01:23:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T01:23:50-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "2nd Thoughts",
+    "artist": "Jason Weber",
+    "album": "1st Avenue",
+    "artwork_url": "",
+    "started_at": "2026-12-02T07:23:45.1660749Z",
+    "duration_seconds": 297,
+    "year": "1996"
+  },
   "next_poll_seconds": 10
 }
