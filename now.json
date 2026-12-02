@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-01T19:35:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T19:35:37-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dancing on the Ceiling",
+    "artist": "Lionel Richie",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-02T01:35:27.0183929Z",
+    "duration_seconds": 262,
+    "year": "1986"
+  },
   "next_poll_seconds": 10
 }
