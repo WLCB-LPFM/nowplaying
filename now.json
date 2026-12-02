@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T20:02:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-01T20:03:42-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Let It Out (Let It All Hang Out)",
+    "artist": "The Hombres",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Hombres_-_Let_It_Out_(Let_It_All_Hang_Out).jpg",
+    "started_at": "2026-12-02T02:03:34Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
