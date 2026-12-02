@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:21:54-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T22:27:29-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Split Decision",
-    "artist": "Steve Winwood",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Steve_Winwood_-_Split_Decision.jpg",
-    "started_at": "2026-12-02T04:21:40Z",
-    "duration_seconds": 361
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
