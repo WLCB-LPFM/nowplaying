@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T12:21:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T12:27:05-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Earthwork",
-    "artist": "Jeff Doyle",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-02T18:21:18Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
