@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T06:56:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T06:56:35-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Panama",
+    "artist": "Van Halen",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-02T12:56:32.473233Z",
+    "duration_seconds": 208,
+    "year": "1984"
+  },
   "next_poll_seconds": 10
 }
