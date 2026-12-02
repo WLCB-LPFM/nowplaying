@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T07:36:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T07:40:02-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "All She Wants To Do Is Dance (Remastered 2024)",
-    "artist": "Don Henley",
-    "album": "Building The Perfect Beast (Remastered 2024)",
-    "artwork_url": "https://cdn.autopo.st/images/artists/d/Don_Henley.jpg",
-    "started_at": "2026-12-02T13:36:13Z",
-    "duration_seconds": 241
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
