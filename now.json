@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T20:05:34-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T20:08:10-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Pinball Wizard",
-    "artist": "The Who",
-    "album": "Classic Rock Radio",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Who_-_Pinball_Wizard.jpg",
-    "started_at": "2026-12-02T02:05:21Z",
-    "duration_seconds": 181
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
