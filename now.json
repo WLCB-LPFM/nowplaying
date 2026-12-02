@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-02T17:56:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T17:56:54-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Principal's Office",
-    "artist": "Young MC",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/y/Young_Mc_-_Principal's_Office.jpg",
-    "started_at": "2026-12-02T23:52:47Z",
-    "duration_seconds": 256
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
