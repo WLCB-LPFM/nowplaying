@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T21:02:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T21:05:08-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "In God's Country",
-    "artist": "U2",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/u/U2_-_In_God's_Country.jpg",
-    "started_at": "2026-12-02T03:02:21Z",
-    "duration_seconds": 179
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
