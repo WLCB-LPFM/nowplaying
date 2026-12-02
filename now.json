@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T11:05:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T11:16:48-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Kung Fu Fighting",
+    "artist": "Carl Douglas",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Carl_Douglas_-_Kung_Fu_Fighting.jpg",
+    "started_at": "2026-12-02T17:16:34Z",
+    "duration_seconds": 198
+  },
   "next_poll_seconds": 10
 }
