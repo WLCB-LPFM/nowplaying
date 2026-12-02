@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-02T00:00:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T00:01:18-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Close Your Eyes (feat. Tanja Sohr & Dendeman) [Live Version - May 2025]",
+    "artist": "Danny Tristan",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-02T06:00:50Z",
+    "duration_seconds": 337
+  },
   "next_poll_seconds": 10
 }
