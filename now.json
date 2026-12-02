@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T02:16:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T02:16:55-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Chili-Kyss",
+    "artist": "Chris Persohke's Slide-O-Mamia",
+    "album": "The Best Jazz Audiophile Recommended, Volume 2",
+    "artwork_url": "",
+    "started_at": "2026-12-02T08:16:53.1563497Z",
+    "duration_seconds": 307,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
