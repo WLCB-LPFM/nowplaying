@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:17:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T22:21:41-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Show Me (2018 Remaster)",
-    "artist": "Pretenders",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Pretenders_-_Show_Me_(2018_Remaster).jpg",
-    "started_at": "2026-12-02T04:17:32Z",
-    "duration_seconds": 254
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
