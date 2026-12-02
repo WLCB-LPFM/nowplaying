@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T04:52:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T04:53:14-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Boplicity",
+    "artist": "Miles Davis And His Orchestra",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 4",
+    "artwork_url": "",
+    "started_at": "2026-12-02T10:53:04.3018442Z",
+    "duration_seconds": 174,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
