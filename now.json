@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:53:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-01T22:59:03-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Motherf*cking Goa feat. Trance, Vol. 4",
-    "artist": "GOA Excursion",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-02T04:53:18Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
