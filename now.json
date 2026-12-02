@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T02:02:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T02:02:41-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "West Coast Blues (abridged)",
+    "artist": "Wes Montgomery",
+    "album": "The Smithsonian Collection of Classic Jazz, Volume 5",
+    "artwork_url": "",
+    "started_at": "2026-12-02T08:02:32.1210551Z",
+    "duration_seconds": 316,
+    "year": "1987"
+  },
   "next_poll_seconds": 10
 }
