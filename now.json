@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T16:38:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T16:38:32-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Roll With It",
+    "artist": "Steve Winwood",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-02T22:38:24.8888422Z",
+    "duration_seconds": 298,
+    "year": "1988"
+  },
   "next_poll_seconds": 10
 }
