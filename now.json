@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T15:11:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T15:12:21-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "September",
+    "artist": "Earth Wind & Fire",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-02T21:12:12.3213782Z",
+    "duration_seconds": 208,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
