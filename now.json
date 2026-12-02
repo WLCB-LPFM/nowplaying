@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-02T02:00:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T02:02:29-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Surrender",
-    "artist": "Curses",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Curses_-_Surrender.jpg",
-    "started_at": "2026-12-02T07:56:44Z",
-    "duration_seconds": 404
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
