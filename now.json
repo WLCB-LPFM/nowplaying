@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T06:14:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T06:15:02-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "R.O.C.K. In The U.S.A.",
+    "artist": "John Mellencamp",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-02T12:14:48.5099521Z",
+    "duration_seconds": 161,
+    "year": "2021"
+  },
   "next_poll_seconds": 10
 }
