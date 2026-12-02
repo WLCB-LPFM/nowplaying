@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T05:54:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T05:55:28-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Bare Essentials",
+    "artist": "Jason Weber",
+    "album": "1st Avenue",
+    "artwork_url": "",
+    "started_at": "2026-12-02T11:55:24.4280145Z",
+    "duration_seconds": 257,
+    "year": "1996"
+  },
   "next_poll_seconds": 10
 }
