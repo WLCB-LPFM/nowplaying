@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:32:23-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:35:32-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Good Vibrations",
-    "artist": "The Beach Boys",
-    "album": "Bonds: Listen To This, 2/E",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beach_Boys_-_Good_Vibrations.jpg",
-    "started_at": "2026-12-03T01:32:07Z",
-    "duration_seconds": 216
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
