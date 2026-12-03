@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:22:56-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:27:00-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Losing My Religion",
-    "artist": "R.E.M.",
-    "album": "Out Of Time",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/R.e.m._-_Losing_My_Religion.jpg",
-    "started_at": "2026-12-03T01:22:48Z",
-    "duration_seconds": 267
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
