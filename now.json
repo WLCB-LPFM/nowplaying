@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T03:07:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T03:08:48-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Joyride",
+    "artist": "Jason Weber",
+    "album": "1st Avenue",
+    "artwork_url": "",
+    "started_at": "2026-12-03T09:08:36.0932931Z",
+    "duration_seconds": 269,
+    "year": "1996"
+  },
   "next_poll_seconds": 10
 }
