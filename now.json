@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T17:41:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T17:41:33-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Hurtin' Inside (2019 Remaster)",
+    "artist": "The Dave Clark Five",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Dave_Clark_Five.jpg",
+    "started_at": "2026-12-03T23:41:18Z",
+    "duration_seconds": 158
+  },
   "next_poll_seconds": 10
 }
