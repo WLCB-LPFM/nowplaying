@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T13:06:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T13:06:52-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Want Your Sex",
+    "artist": "George Michael",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T19:06:45.8471783Z",
+    "duration_seconds": 277,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
