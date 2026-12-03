@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T10:41:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T10:41:37-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Warm It Up",
+    "artist": "Kris Kross",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T16:41:28.7509091Z",
+    "duration_seconds": 211,
+    "year": "2009"
+  },
   "next_poll_seconds": 10
 }
