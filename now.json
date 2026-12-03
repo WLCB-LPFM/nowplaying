@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-02T17:56:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T18:02:30-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Magic Number",
+    "artist": "De La Soul",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T00:02:28.8742188Z",
+    "duration_seconds": 189,
+    "year": "2023"
+  },
   "next_poll_seconds": 10
 }
