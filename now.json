@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T21:48:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T21:54:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Turn the Page",
-    "artist": "Dave Fenley",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dave_Fenley_-_Turn_The_Page.jpg",
-    "started_at": "2026-12-03T03:48:18Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
