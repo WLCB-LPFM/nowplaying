@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:42:03-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:45:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Kokomo",
-    "artist": "The Beach Boys",
-    "album": "The Very Best Of The Beach Boys: Sounds Of Summer",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beach_Boys_-_Kokomo.jpg",
-    "started_at": "2026-12-03T01:41:59Z",
-    "duration_seconds": 216
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
