@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T20:04:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T20:06:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Thankful Heart",
-    "artist": "Scrooge",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Scrooge_-_Thankful_Heart.jpg",
-    "started_at": "2026-12-03T02:04:01Z",
-    "duration_seconds": 137
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
