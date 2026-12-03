@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T21:17:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T21:23:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Sacrament (Bright-Side Mix)",
-    "artist": "Peter Gabriel",
-    "album": "",
-    "artwork_url": "https://lastfm-img.freetls.fastly.net/i/u/300x300/334a9185a1f83cb61c373cbbba8caae1.png",
-    "started_at": "2026-12-03T03:17:19Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
