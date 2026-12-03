@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T06:35:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T06:35:27-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Nuthin\u2019 But A G Thang",
+    "artist": "Dr. Dre",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T12:35:17.2866515Z",
+    "duration_seconds": 224,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
