@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:12:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T19:13:13-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "This Old Heart of Mine (Is Weak for You) [Single]",
+    "artist": "The Isley Brothers",
+    "album": "This Old Heart of Mine",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Isley_Brothers.jpg",
+    "started_at": "2026-12-03T01:12:59Z",
+    "duration_seconds": 141
+  },
   "next_poll_seconds": 10
 }
