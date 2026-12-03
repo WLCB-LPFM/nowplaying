@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T10:10:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T10:10:38-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "One Week",
+    "artist": "Barenaked Ladies",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T16:10:27.7741809Z",
+    "duration_seconds": 163,
+    "year": "1998"
+  },
   "next_poll_seconds": 10
 }
