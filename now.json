@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T03:46:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T03:46:38-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Ain't Got Nobody",
+    "artist": "Fats Waller",
+    "album": "Blue Velvet",
+    "artwork_url": "",
+    "started_at": "2026-12-03T09:46:34.1077802Z",
+    "duration_seconds": 178,
+    "year": "2004"
+  },
   "next_poll_seconds": 10
 }
