@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-03T15:57:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T16:01:06-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "So Much More Than This",
+    "artist": "Grace VanderWaal",
+    "album": "Just the Beginning",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Grace_Vanderwaal_-_So_Much_More_Than_This.jpg",
+    "started_at": "2026-12-03T22:00:57Z",
+    "duration_seconds": 302
+  },
   "next_poll_seconds": 10
 }
