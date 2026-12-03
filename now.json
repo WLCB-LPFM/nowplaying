@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:47:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:52:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Radio Ga Ga",
-    "artist": "Queen",
-    "album": "NOW - Yearbook Extra 1984",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/q/Queen_-_Radio_Ga_Ga.jpg",
-    "started_at": "2026-12-03T01:47:05Z",
-    "duration_seconds": 343
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
