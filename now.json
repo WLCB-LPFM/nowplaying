@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T16:43:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T16:43:55-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "U Can't Touch This",
+    "artist": "MC Hammer",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T22:43:43.0303571Z",
+    "duration_seconds": 242,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
