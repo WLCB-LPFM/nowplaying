@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:16:58-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:22:43-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Dry the Rain",
-    "artist": "The Beta Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beta_Band_-_Dry_The_Rain.jpg",
-    "started_at": "2026-12-03T01:16:43Z",
-    "duration_seconds": 367
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
