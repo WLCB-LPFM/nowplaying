@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-03T11:06:34-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-03T11:09:35-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "You Wreck Me",
-    "artist": "Tom Petty",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-03T17:06:31.7060146Z",
-    "duration_seconds": 192,
-    "year": "2017"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
