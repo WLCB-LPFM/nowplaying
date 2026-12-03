@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T21:23:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T21:25:38-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Thank God It's Christmas... Again! (Radio Edit)",
+    "artist": "Queen",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/q/Queen.jpg",
+    "started_at": "2026-12-03T03:25:18Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
