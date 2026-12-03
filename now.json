@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T17:15:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T17:18:38-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Wildflower",
+    "artist": "Skylark",
+    "album": "Skylark (Expanded Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Skylark_-_Wildflower.jpg",
+    "started_at": "2026-12-03T23:18:24Z",
+    "duration_seconds": 224
+  },
   "next_poll_seconds": 10
 }
