@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:11:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:12:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "We Need a Little Christmas",
-    "artist": "Johnny Mathis",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Johnny_Mathis_-_We_Need_A_Little_Christmas.jpg",
-    "started_at": "2026-12-03T01:10:56Z",
-    "duration_seconds": 115
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
