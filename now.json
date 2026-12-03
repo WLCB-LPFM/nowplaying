@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T09:14:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T09:14:34-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Private Eyes",
+    "artist": "Daryl Hall and John Oates",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T15:14:23.7121989Z",
+    "duration_seconds": 195,
+    "year": "1981"
+  },
   "next_poll_seconds": 10
 }
