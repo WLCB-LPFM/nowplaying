@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-03T01:02:07-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-03T01:07:43-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Cobra",
-    "artist": "Acoustic Affaire",
-    "album": "Mira",
-    "artwork_url": "",
-    "started_at": "2026-12-03T07:02:06.5857976Z",
-    "duration_seconds": 340,
-    "year": "2003"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
