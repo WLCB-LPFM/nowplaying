@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T09:53:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T09:54:19-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Love Shack",
+    "artist": "The B52s",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T15:54:07.513829Z",
+    "duration_seconds": 258,
+    "year": "2019"
+  },
   "next_poll_seconds": 10
 }
