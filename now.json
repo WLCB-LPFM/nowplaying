@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T10:01:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T10:02:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't You (Forget About Me)",
+    "artist": "Simple Minds",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T16:02:08.5709984Z",
+    "duration_seconds": 250,
+    "year": "2010"
+  },
   "next_poll_seconds": 10
 }
