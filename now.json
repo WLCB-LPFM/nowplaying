@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T20:47:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T20:51:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Channel Z",
-    "artist": "The B-52's",
-    "album": "Nude On the Moon - The B-52's Anthology",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_B-52's_-_Channel_Z.jpg",
-    "started_at": "2026-12-03T02:47:40Z",
-    "duration_seconds": 221
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
