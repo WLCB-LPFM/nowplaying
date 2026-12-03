@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:06:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T19:10:44-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Blue Sky Day",
-    "artist": "Light Of The World",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Light_Of_The_World_-_Blue_Sky_Day.jpg",
-    "started_at": "2026-12-03T01:05:56Z",
-    "duration_seconds": 302
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
