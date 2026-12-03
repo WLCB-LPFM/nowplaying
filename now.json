@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T19:03:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-02T19:05:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Mr. Blue Sky",
+    "artist": "Electric Light Orchestra",
+    "album": "The Best Of The 70's (seventies)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Electric_Light_Orchestra_-_Mr._Blue_Sky.jpg",
+    "started_at": "2026-12-03T01:05:00Z",
+    "duration_seconds": 304
+  },
   "next_poll_seconds": 10
 }
