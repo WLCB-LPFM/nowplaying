@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T20:19:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T20:26:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Anybody Listening?",
-    "artist": "Queensr\u00ffche",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/q/Queensr\u00ffche_-_Anybody_Listening?.jpg",
-    "started_at": "2026-12-03T02:19:18Z",
-    "duration_seconds": 443
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
