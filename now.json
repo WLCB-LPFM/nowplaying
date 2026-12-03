@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T09:24:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T09:24:25-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T15:24:18.7330855Z",
+    "duration_seconds": 222,
+    "year": "2019"
+  },
   "next_poll_seconds": 10
 }
