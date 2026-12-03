@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T20:33:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T20:37:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Wrapped Around Your Finger (Remastered 2003)",
-    "artist": "The Police",
-    "album": "The Police",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Police.jpg",
-    "started_at": "2026-12-03T02:32:45Z",
-    "duration_seconds": 314
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
