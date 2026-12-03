@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T01:07:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T01:08:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rockin' Chair",
+    "artist": "Gene Krupa and His Orchestra",
+    "album": "Jazz Greats, Volume 61: Roy Eldridge: Little Jazz",
+    "artwork_url": "",
+    "started_at": "2026-12-03T07:08:10.8336235Z",
+    "duration_seconds": 174,
+    "year": "1998"
+  },
   "next_poll_seconds": 10
 }
