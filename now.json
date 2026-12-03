@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T05:23:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T05:24:27-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Man binder os p\u00e5 mund og h\u00e5nd",
+    "artist": "Thomas Fryland Sekstet",
+    "album": "The Best Jazz Audiophile Recommended, Volume 3",
+    "artwork_url": "",
+    "started_at": "2026-12-03T11:24:26.0482611Z",
+    "duration_seconds": 300,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
