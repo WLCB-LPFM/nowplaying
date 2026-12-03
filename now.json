@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T14:59:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T15:02:19-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don\u00b4t You Want Me",
+    "artist": "The Human League",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T21:02:12.1915312Z",
+    "duration_seconds": 230,
+    "year": "2017"
+  },
   "next_poll_seconds": 10
 }
