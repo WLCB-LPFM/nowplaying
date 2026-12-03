@@ -1,25 +1,17 @@
 {
-  "generated": "2026-12-03T08:58:04-06:00",
-  "source": "autopost",
-  "mode": "rebroadcast",
+  "generated": "2026-12-03T09:00:08-06:00",
+  "source": "playitlive",
+  "mode": "music_block",
   "automation_on": true,
-  "show": {
-    "name": "The John and Heidi Show",
-    "hosts": [
-      "John and Heidi Small"
-    ],
-    "automated": false,
-    "starts": "07:00",
-    "ends": "09:00",
-    "genre": null
-  },
+  "show": null,
   "track": {
-    "title": "Take Me Home Tonight (Album Version)",
-    "artist": "Eddie Money, Ronnie Spector",
-    "album": "Playlist: The Very Best '80s Radio Hits",
-    "artwork_url": "https://cdn.autopo.st/images/artists/e/Eddie_Money,_Ronnie_Spector.jpg",
-    "started_at": "2026-12-03T14:57:21Z",
-    "duration_seconds": 210
+    "title": "Take Me Home Tonight",
+    "artist": "Eddie Money",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T14:57:01.4479774Z",
+    "duration_seconds": 203,
+    "year": "1985"
   },
   "next_poll_seconds": 10
 }
