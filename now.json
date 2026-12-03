@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T11:24:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T11:24:49-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Party In The U.S.A.",
+    "artist": "Miley Cyrus",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T17:24:46.4685572Z",
+    "duration_seconds": 194,
+    "year": "2014"
+  },
   "next_poll_seconds": 10
 }
