@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-02T20:53:07-06:00",
-  "source": "autopost",
+  "generated": "2026-12-02T20:57:26-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "One By One (LP Version)",
-    "artist": "Cher",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/c/Cher.jpg",
-    "started_at": "2026-12-03T02:52:32Z",
-    "duration_seconds": 301
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
