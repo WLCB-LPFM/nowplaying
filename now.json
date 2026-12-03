@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T09:49:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T09:49:32-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T15:49:19.5634896Z",
+    "duration_seconds": 285,
+    "year": "1983"
+  },
   "next_poll_seconds": 10
 }
