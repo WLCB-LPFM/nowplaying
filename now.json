@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T17:25:01-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T17:27:05-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Think For Yourself",
-    "artist": "The Beatles",
-    "album": "The U.S. Albums",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beatles_-_Think_For_Yourself.jpg",
-    "started_at": "2026-12-03T23:24:53Z",
-    "duration_seconds": 139
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
