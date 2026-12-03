@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T06:57:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T06:57:25-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come on Eileen",
+    "artist": "Dexys Midnight Runners",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-03T12:57:13.3685761Z",
+    "duration_seconds": 237,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
