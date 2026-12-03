@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-03T00:02:17-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-03T00:07:41-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Danny Boy",
-    "artist": "Jim McNeely Trio",
-    "album": "High Fidelity Reference CD No. 71",
-    "artwork_url": "",
-    "started_at": "2026-12-03T06:02:10.3841435Z",
-    "duration_seconds": 339,
-    "year": "2003"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
