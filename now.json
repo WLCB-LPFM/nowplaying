@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-03T04:27:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-03T04:30:05-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My One and Only",
+    "artist": "The Shauna Antoniuc Trio",
+    "album": "The Best Jazz Audiophile Recommended",
+    "artwork_url": "",
+    "started_at": "2026-12-03T10:30:04.6998348Z",
+    "duration_seconds": 252,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
