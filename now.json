@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-03T12:59:32-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-03T12:59:45-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Cars",
-    "artist": "Gary Numan",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-03T18:56:10.0718283Z",
-    "duration_seconds": 217,
-    "year": "2010"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
