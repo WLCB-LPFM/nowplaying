@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T21:07:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T21:11:44-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Wonderwall",
-    "artist": "Oasis",
-    "album": "\u8d2b\u7a77\u8d35\u516c\u5b50 \u7535\u89c6\u539f\u58f0\u5e26",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/o/Oasis_-_Wonderwall.jpg",
-    "started_at": "2026-12-04T03:07:33Z",
-    "duration_seconds": 257
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
