@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T17:42:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T17:42:47-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "In-A-Gadda-Da-Vida",
+    "artist": "Iron Butterfly",
+    "album": "In-A-Gadda-Da-Vida",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Iron_Butterfly_-_In-a-gadda-da-vida.jpg",
+    "started_at": "2026-12-04T23:42:41Z",
+    "duration_seconds": 593
+  },
   "next_poll_seconds": 10
 }
