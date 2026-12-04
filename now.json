@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:05:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T13:06:37-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Suzie Q",
+    "artist": "Creedence Clearwater Revival",
+    "album": "It's Coffee O'Clock",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Creedence_Clearwater_Revival_-_Suzie_Q.jpg",
+    "started_at": "2026-12-04T19:06:33Z",
+    "duration_seconds": 521
+  },
   "next_poll_seconds": 10
 }
