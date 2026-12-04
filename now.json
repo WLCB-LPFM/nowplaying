@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T21:48:29-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T21:51:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Mad World",
-    "artist": "Michael Andrews & Gary Jules",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/Michael_Andrews_&_Gary_Jules.jpg",
-    "started_at": "2026-12-04T03:48:11Z",
-    "duration_seconds": 184
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
