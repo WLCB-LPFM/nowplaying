@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T14:13:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T14:14:21-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Stackin\u2019 Bones (feat. Larkin Poe)",
+    "artist": "Billy F Gibbons",
+    "album": "Hardware",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Billy_F_Gibbons.jpg",
+    "started_at": "2026-12-04T20:14:05Z",
+    "duration_seconds": 268
+  },
   "next_poll_seconds": 10
 }
