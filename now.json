@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:53:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T13:57:10-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Caledonia",
-    "artist": "Robin Trower",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Robin_Trower_-_Caledonia.jpg",
-    "started_at": "2026-12-04T19:53:42Z",
-    "duration_seconds": 222
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
