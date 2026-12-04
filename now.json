@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T12:41:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T12:43:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Music in Twelve Parts: Part 7",
+    "artist": "Philip Glass & The Philip Glass Ensemble",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Philip_Glass_&_The_Philip_Glass_Ensemble.jpg",
+    "started_at": "2026-12-04T18:43:45Z",
+    "duration_seconds": 1234
+  },
   "next_poll_seconds": 10
 }
