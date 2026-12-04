@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:28:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T13:29:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Night Rhythms",
+    "artist": "Lee Ritenour",
+    "album": "The Very Best Of Lee Ritenour",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lee_Ritenour_-_Night_Rhythms.jpg",
+    "started_at": "2026-12-04T19:29:03Z",
+    "duration_seconds": 269
+  },
   "next_poll_seconds": 10
 }
