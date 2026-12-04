@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T19:24:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T19:28:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Nearly Lost You",
-    "artist": "Screaming Trees",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Screaming_Trees_-_Nearly_Lost_You.jpg",
-    "started_at": "2026-12-04T01:24:18Z",
-    "duration_seconds": 247
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
