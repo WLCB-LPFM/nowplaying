@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-04T03:53:21-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-04T03:57:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Night in Tunisia",
-    "artist": "Bud Powell Trio",
-    "album": "The Smithsonian Collection of Classic Jazz, Volume 3",
-    "artwork_url": "",
-    "started_at": "2026-12-04T09:53:10.909346Z",
-    "duration_seconds": 253,
-    "year": "1987"
+    "title": "A Night In Tunesia (Remastered)",
+    "artist": "Bud Powell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bud_Powell.jpg",
+    "started_at": "2026-12-04T09:53:30Z",
+    "duration_seconds": 450
   },
   "next_poll_seconds": 10
 }
