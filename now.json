@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T12:04:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T12:08:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Whippin' Post",
-    "artist": "Gregg Allman",
-    "album": "Playlist: The Very Best Of Gregg Allman",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gregg_Allman_-_Whippin'_Post.jpg",
-    "started_at": "2026-12-04T18:04:17Z",
-    "duration_seconds": 280
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
