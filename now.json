@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T20:05:10-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T20:09:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "All Apologies",
-    "artist": "Nirvana",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nirvana_-_All_Apologies.jpg",
-    "started_at": "2026-12-04T02:05:04Z",
-    "duration_seconds": 262
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
