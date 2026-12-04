@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T21:38:34-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T21:42:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Stand By Me (Live at The Print Shop)",
-    "artist": "Stephen Wilson Jr.",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/s/Stephen_Wilson_Jr..jpg",
-    "started_at": "2026-12-04T03:38:24Z",
-    "duration_seconds": 247
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
