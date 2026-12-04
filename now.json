@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:50:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T13:51:19-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "A Little Bit of Freedom",
+    "artist": "Robin Trower",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Robin_Trower_-_A_Little_Bit_Of_Freedom.jpg",
+    "started_at": "2026-12-04T19:50:44Z",
+    "duration_seconds": 190
+  },
   "next_poll_seconds": 10
 }
