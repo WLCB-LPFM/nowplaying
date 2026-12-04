@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-04T05:44:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T05:49:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Super Intelligence 32 Hz Gamma Brainwaves",
+    "artist": "Unio Brainwave Music",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-04T11:49:07Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
