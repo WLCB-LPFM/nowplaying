@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T20:24:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T20:26:31-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "On A Plain",
-    "artist": "Nirvana",
-    "album": "Nevermind",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nirvana_-_On_A_Plain.jpg",
-    "started_at": "2026-12-04T02:23:56Z",
-    "duration_seconds": 167
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
