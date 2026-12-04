@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T19:19:00-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T19:23:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Plush",
-    "artist": "Stone Temple Pilots",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stone_Temple_Pilots_-_Plush.jpg",
-    "started_at": "2026-12-04T01:18:53Z",
-    "duration_seconds": 314
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
