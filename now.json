@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:05:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T18:11:44-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Wake Up",
-    "artist": "Rage Against the Machine",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rage_Against_The_Machine_-_Wake_Up.jpg",
-    "started_at": "2026-12-04T00:05:46Z",
-    "duration_seconds": 364
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
