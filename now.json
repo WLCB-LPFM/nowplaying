@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T12:25:36-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T12:29:46-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Damn Right, I've Got the Blues",
-    "artist": "Buddy Guy",
-    "album": "Buddy's Baddest: The Best Of Buddy Guy",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Buddy_Guy_-_Damn_Right,_I've_Got_The_Blues.jpg",
-    "started_at": "2026-12-04T18:25:25Z",
-    "duration_seconds": 272
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
