@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:33:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T13:37:30-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Like It on Top (feat. Keb\u2019 Mo\u2019 and Robben Ford)",
-    "artist": "Ana Popovic",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/a/Ana_Popovic.jpg",
-    "started_at": "2026-12-04T19:32:49Z",
-    "duration_seconds": 286
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
