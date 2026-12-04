@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T21:03:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T21:07:02-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Just a Girl",
-    "artist": "No Doubt",
-    "album": "Tragic Kingdom",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/n/No_Doubt_-_Just_A_Girl.jpg",
-    "started_at": "2026-12-04T03:03:42Z",
-    "duration_seconds": 208
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
