@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:45:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T13:45:29-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Let's Go Get Stoned (feat. Susan Tedeschi) [Live at LOCKN'  feat.  2015]",
+    "artist": "Tedeschi Trucks Band & Leon Russell",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-04T19:45:06Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
