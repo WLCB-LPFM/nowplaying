@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T13:57:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T13:57:47-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Super City",
+    "artist": "Ingrid Jensen & Jason Miles",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-04T19:57:31Z",
+    "duration_seconds": 335
+  },
   "next_poll_seconds": 10
 }
