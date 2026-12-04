@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T12:36:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T12:41:19-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "I Shiver",
-    "artist": "The Robert Cray Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Robert_Cray_Band_-_I_Shiver.jpg",
-    "started_at": "2026-12-04T18:36:24Z",
-    "duration_seconds": 307
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
