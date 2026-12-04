@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-04T00:05:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T00:06:01-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "He\u2019s Funny That Way",
+    "artist": "Billie Holiday and Her Orchestra",
+    "album": "Int\u00e9grale Billy Holiday Lester Young 1937\u20131946",
+    "artwork_url": "",
+    "started_at": "2026-12-04T06:05:57.3069624Z",
+    "duration_seconds": 152,
+    "year": "1998"
+  },
   "next_poll_seconds": 10
 }
