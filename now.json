@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:58:45-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T19:02:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Again",
-    "artist": "Alice In Chains",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Alice_In_Chains_-_Again.jpg",
-    "started_at": "2026-12-04T00:58:28Z",
-    "duration_seconds": 264
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
