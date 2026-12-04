@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T19:04:55-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T19:07:55-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Interstate Love Song",
-    "artist": "Stone Temple Pilots",
-    "album": "Interstate Love Song",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stone_Temple_Pilots_-_Interstate_Love_Song.jpg",
-    "started_at": "2026-12-04T01:04:47Z",
-    "duration_seconds": 194
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
