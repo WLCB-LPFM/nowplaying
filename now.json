@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T20:51:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-03T20:54:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Juicy (Radio Edit; 2014 Remaster)",
-    "artist": "The Notorious B.I.G.",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Notorious_B.i.g..jpg",
-    "started_at": "2026-12-04T02:50:38Z",
-    "duration_seconds": 256
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
