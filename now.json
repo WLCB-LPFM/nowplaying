@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-04T06:51:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T06:51:51-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-04T12:51:43.9420379Z",
+    "duration_seconds": 249,
+    "year": "1982"
+  },
   "next_poll_seconds": 10
 }
