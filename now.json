@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T17:12:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T17:14:38-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Second Chance",
+    "artist": "Shinedown",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shinedown_-_Second_Chance.jpg",
+    "started_at": "2026-12-04T23:14:31Z",
+    "duration_seconds": 222
+  },
   "next_poll_seconds": 10
 }
