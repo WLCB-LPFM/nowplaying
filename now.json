@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T08:36:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T08:40:45-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Cult Of Personality (Re-Recorded  feat.  Remastered)",
-    "artist": "Living Colour",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/l/Living_Colour.jpg",
-    "started_at": "2026-12-04T14:35:57Z",
-    "duration_seconds": 297
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
