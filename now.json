@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T08:13:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T08:15:19-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Sugarhill Gang",
+    "artist": "Rapper's Delight",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Rapper's_Delight.jpg",
+    "started_at": "2026-12-04T14:14:51Z",
+    "duration_seconds": 261
+  },
   "next_poll_seconds": 10
 }
