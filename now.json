@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T17:17:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T17:20:51-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "We're An American Band (Remastered 2002)",
-    "artist": "Grand Funk Railroad",
-    "album": "Greatest Hits: Grand Funk Railroad",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Grand_Funk_Railroad_-_We're_An_American_Band_(Remastered_2002).jpg",
-    "started_at": "2026-12-04T23:17:38Z",
-    "duration_seconds": 207
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
