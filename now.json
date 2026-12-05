@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-05T15:14:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T15:14:50-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rapture",
+    "artist": "Blondie",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-05T21:14:45.4726301Z",
+    "duration_seconds": 328,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
