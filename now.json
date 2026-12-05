@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T18:33:00-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T18:36:33-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Tell Her She's Lovely",
-    "artist": "El Chicano",
-    "album": "The Best Of El Chicano 20th Century Masters The Millennium Collection",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/El_Chicano_-_Tell_Her_She's_Lovely.jpg",
-    "started_at": "2026-12-05T00:32:50Z",
-    "duration_seconds": 234
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
