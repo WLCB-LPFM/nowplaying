@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-05T14:09:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T14:09:47-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Get Up! (Before the Night is Over)",
+    "artist": "Technotronic",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-05T20:09:40.6508542Z",
+    "duration_seconds": 186,
+    "year": "2020"
+  },
   "next_poll_seconds": 10
 }
