@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-05T01:59:23-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-05T02:00:09-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Body And Soul",
-    "artist": "Coleman Hawkins And His Orchestra",
-    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 2",
-    "artwork_url": "",
-    "started_at": "2026-12-05T07:57:25.7690698Z",
-    "duration_seconds": 173,
-    "year": "1997"
+    "title": "Body and Soul",
+    "artist": "Coleman Hawkins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Coleman_Hawkins_-_Body_And_Soul.jpg",
+    "started_at": "2026-12-05T07:59:11Z",
+    "duration_seconds": 182
   },
   "next_poll_seconds": 10
 }
