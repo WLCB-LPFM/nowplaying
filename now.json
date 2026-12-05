@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T22:00:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T22:06:46-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "The House of House (2022 Remastered Thomas Schumacher Remix)",
+    "artist": "Cherrymoon Trax",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Cherrymoon_Trax.jpg",
+    "started_at": "2026-12-05T04:06:28Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
