@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:40:43-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T19:44:04-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Don't Walk Away",
-    "artist": "Toni Childs",
-    "album": "Union",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Toni_Childs_-_Don't_Walk_Away.jpg",
-    "started_at": "2026-12-05T01:40:38Z",
-    "duration_seconds": 217
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
