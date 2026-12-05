@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-05T05:56:57-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-05T05:59:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
     "title": "Summertime",
-    "artist": "Miles Davis With Gil Evans' Orchestra",
-    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 4",
-    "artwork_url": "",
-    "started_at": "2026-12-05T11:56:49.7288142Z",
-    "duration_seconds": 190,
-    "year": "1997"
+    "artist": "Miles Davis",
+    "album": "Jazz Moods - Cool",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Miles_Davis_-_Summertime.jpg",
+    "started_at": "2026-12-05T11:57:10Z",
+    "duration_seconds": 198
   },
   "next_poll_seconds": 10
 }
