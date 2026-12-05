@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T21:56:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T22:00:02-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Soul Shake (feat. Danielle Nicole)",
-    "artist": "Tommy Castro & The Painkillers",
-    "album": "Stompin' Ground",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/Tommy_Castro_&_The_Painkillers.jpg",
-    "started_at": "2026-12-05T03:56:38Z",
-    "duration_seconds": 215
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
