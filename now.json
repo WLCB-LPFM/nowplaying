@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T20:04:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T20:07:15-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Jamming",
-    "artist": "Bob Marley & The Wailers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bob_Marley_&_The_Wailers_-_Jamming.jpg",
-    "started_at": "2026-12-05T02:04:00Z",
-    "duration_seconds": 206
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
