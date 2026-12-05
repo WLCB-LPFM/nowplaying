@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-04T23:44:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T23:51:09-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Alabama (Live At Birdland Jazzclub, New York City, NY, 10 feat. 18 feat. 1963)",
+    "artist": "John Coltrane",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/John_Coltrane.jpg",
+    "started_at": "2026-12-05T05:50:50Z",
+    "duration_seconds": 309
+  },
   "next_poll_seconds": 10
 }
