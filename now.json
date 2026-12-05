@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:17:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T19:18:35-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Mother In Law (Digitally Remastered)",
+    "artist": "Ernie K-Doe",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Ernie_K-doe.jpg",
+    "started_at": "2026-12-05T01:18:21Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
