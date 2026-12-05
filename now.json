@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T21:27:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T21:36:26-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Blind Eye",
+    "artist": "Wishbone Ash",
+    "album": "Best Of Wishbone Ash",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Wishbone_Ash_-_Blind_Eye.jpg",
+    "started_at": "2026-12-05T03:36:07Z",
+    "duration_seconds": 222
+  },
   "next_poll_seconds": 10
 }
