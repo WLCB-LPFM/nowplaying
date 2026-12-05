@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:29:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T19:35:28-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I Wish I Had a Girl",
+    "artist": "Henry Lee Summer",
+    "album": "Henry Lee Summer",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Henry_Lee_Summer_-_I_Wish_I_Had_A_Girl.jpg",
+    "started_at": "2026-12-05T01:35:19Z",
+    "duration_seconds": 264
+  },
   "next_poll_seconds": 10
 }
