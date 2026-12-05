@@ -1,25 +1,18 @@
 {
-  "generated": "2026-12-04T20:27:36-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T20:30:02-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
-    "name": "Through the Decades",
+    "name": "Graybeard's Clubhouse",
     "hosts": [
-      "Pauly J."
+      "Tim Graham"
     ],
     "automated": false,
-    "starts": "19:00",
-    "ends": "20:30",
+    "starts": "20:30",
+    "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Kick It Out",
-    "artist": "Heart",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Heart_-_Kick_It_Out.jpg",
-    "started_at": "2026-12-05T02:27:30Z",
-    "duration_seconds": 159
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
