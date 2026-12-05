@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:53:59-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T19:56:26-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Streets of Bakersfield",
-    "artist": "Buck Owens & Dwight Yoakam",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/b/Buck_Owens_&_Dwight_Yoakam.jpg",
-    "started_at": "2026-12-05T01:53:38Z",
-    "duration_seconds": 172
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
