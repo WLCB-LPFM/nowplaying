@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T18:53:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T18:58:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Midnight in Harlem",
-    "artist": "Tedeschi Trucks Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tedeschi_Trucks_Band_-_Midnight_In_Harlem.jpg",
-    "started_at": "2026-12-05T00:53:12Z",
-    "duration_seconds": 352
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
