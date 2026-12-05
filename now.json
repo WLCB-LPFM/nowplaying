@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-05T16:02:17-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-05T16:05:31-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "My Humps",
-    "artist": "The Black Eyed Peas",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-05T22:02:13.0120159Z",
-    "duration_seconds": 212,
-    "year": "2022"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
