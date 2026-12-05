@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:08:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T19:10:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Raindrops",
-    "artist": "Dee Clark",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dee_Clark_-_Raindrops.jpg",
-    "started_at": "2026-12-05T01:08:17Z",
-    "duration_seconds": 169
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
