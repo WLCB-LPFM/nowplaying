@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T11:13:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T11:17:36-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Rollin' With Kid 'N Play",
-    "artist": "Kid 'N Play",
-    "album": "Rollin' With Kid 'N Play",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kid_'n_Play_-_Rollin'_With_Kid_'n_Play.jpg",
-    "started_at": "2026-12-05T17:13:43Z",
-    "duration_seconds": 244
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
