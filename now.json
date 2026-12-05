@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T22:23:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T22:23:21-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Dream Evil",
+    "artist": "Dio",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dio_-_Dream_Evil.jpg",
+    "started_at": "2026-12-05T04:23:04Z",
+    "duration_seconds": 262
+  },
   "next_poll_seconds": 10
 }
