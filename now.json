@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-04T23:35:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T23:40:43-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "La Vie En Rose",
-    "artist": "Chantons",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/c/Chantons.jpg",
-    "started_at": "2026-12-05T05:35:21Z",
-    "duration_seconds": 336
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
