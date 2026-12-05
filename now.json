@@ -1,9 +1,19 @@
 {
-  "generated": "2026-12-05T07:59:57-06:00",
+  "generated": "2026-12-05T08:00:09-06:00",
   "source": "fallback",
-  "mode": "music_block",
-  "automation_on": true,
-  "show": null,
+  "mode": "live",
+  "automation_on": false,
+  "show": {
+    "name": "Sports Weekly",
+    "hosts": [
+      "Pat Cameron",
+      "Matt Rosenberg"
+    ],
+    "automated": false,
+    "starts": "08:00",
+    "ends": "11:00",
+    "genre": "Sports"
+  },
   "track": null,
   "next_poll_seconds": 10
 }
