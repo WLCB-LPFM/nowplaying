@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T21:47:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T21:50:52-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Can Ya Handle The Heat?",
+    "artist": "Samantha Fish",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Samantha_Fish_-_Can_Ya_Handle_The_Heat?.jpg",
+    "started_at": "2026-12-05T03:50:45Z",
+    "duration_seconds": 177
+  },
   "next_poll_seconds": 10
 }
