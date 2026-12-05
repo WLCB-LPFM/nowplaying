@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-04T23:02:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T23:16:36-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Spheere",
+    "artist": "Marc Marzenit",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Marc_Marzenit.jpg",
+    "started_at": "2026-12-05T05:16:14Z",
+    "duration_seconds": 505
+  },
   "next_poll_seconds": 10
 }
