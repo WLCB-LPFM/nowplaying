@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T08:32:20-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T08:33:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Little Deuce Coupe",
-    "artist": "The Beach Boys",
-    "album": "Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beach_Boys_-_Little_Deuce_Coupe.jpg",
-    "started_at": "2026-12-05T14:32:10Z",
-    "duration_seconds": 94
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
