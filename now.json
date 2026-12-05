@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T11:53:10-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T11:57:29-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Shower Me With Your Love",
-    "artist": "Surface",
-    "album": "The Best Of Surface...A Nice Time 4 Lovin",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Surface_-_Shower_Me_With_Your_Love.jpg",
-    "started_at": "2026-12-05T17:53:02Z",
-    "duration_seconds": 282
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
