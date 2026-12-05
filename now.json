@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-05T00:10:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T00:11:30-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Buantant Groove",
+    "artist": "Smokey Blues1",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-05T06:11:07Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
