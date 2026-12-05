@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T20:34:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T20:42:48-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "In The Garden",
+    "artist": "THE BAND FEEL",
+    "album": "THE BAND FEEL - EP",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Band_Feel.jpg",
+    "started_at": "2026-12-05T02:42:29Z",
+    "duration_seconds": 195
+  },
   "next_poll_seconds": 10
 }
