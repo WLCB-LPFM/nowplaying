@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T10:02:48-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T10:04:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Wouldn't It Be Nice",
-    "artist": "The Beach Boys",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beach_Boys_-_Wouldn't_It_Be_Nice.jpg",
-    "started_at": "2026-12-05T16:02:30Z",
-    "duration_seconds": 153
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
