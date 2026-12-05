@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-05T01:35:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T01:35:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Lester Leaps In",
+    "artist": "Count Basie's Kansas City Seven",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 2",
+    "artwork_url": "",
+    "started_at": "2026-12-05T07:35:12.660835Z",
+    "duration_seconds": 185,
+    "year": "1956"
+  },
   "next_poll_seconds": 10
 }
