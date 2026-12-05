@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:44:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T19:49:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Reptile",
-    "artist": "The Church",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Church_-_Reptile.jpg",
-    "started_at": "2026-12-05T01:44:30Z",
-    "duration_seconds": 296
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
