@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T10:04:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T10:34:39-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": null,
+  "track": {
+    "title": "Shut Down (Mono)",
+    "artist": "The Beach Boys",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beach_Boys_-_Shut_Down_(Mono).jpg",
+    "started_at": "2026-12-05T16:33:04Z",
+    "duration_seconds": 143
+  },
   "next_poll_seconds": 10
 }
