@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:06:21-06:00",
-  "source": "autopost",
+  "generated": "2026-12-04T19:08:02-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Mama Said",
-    "artist": "The Shirelles",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Shirelles_-_Mama_Said.jpg",
-    "started_at": "2026-12-05T01:06:05Z",
-    "duration_seconds": 132
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
