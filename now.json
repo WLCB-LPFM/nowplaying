@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T11:37:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T11:40:58-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "I Like",
-    "artist": "Guy",
-    "album": "Guy (Special Edition)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Guy_-_I_Like.jpg",
-    "started_at": "2026-12-05T17:37:25Z",
-    "duration_seconds": 220
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
