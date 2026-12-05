@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T19:49:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-04T19:49:31-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "If We Never Meet Again",
+    "artist": "Reckless Sleepers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Reckless_Sleepers_-_If_We_Never_Meet_Again.jpg",
+    "started_at": "2026-12-05T01:49:23Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
