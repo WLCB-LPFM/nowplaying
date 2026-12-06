@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T15:23:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T15:23:44-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Little Brown Jug",
+    "artist": "Darrell Fischer and his Log-Jammers",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T21:23:39.2960231Z",
+    "duration_seconds": 159,
+    "year": "1942"
+  },
   "next_poll_seconds": 10
 }
