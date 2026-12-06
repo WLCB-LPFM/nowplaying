@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:29:01-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T21:32:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Act Right (feat. Jeezy & YG)",
-    "artist": "Yo Gotti",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/y/Yo_Gotti.jpg",
-    "started_at": "2026-12-06T03:28:45Z",
-    "duration_seconds": 251
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
