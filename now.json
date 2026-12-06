@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T06:05:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T06:05:52-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "At the Bend of the River (1940)",
+    "artist": "Ceelle Burke and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T12:05:39.4759281Z",
+    "duration_seconds": 158,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
