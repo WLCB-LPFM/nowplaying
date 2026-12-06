@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T17:23:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T17:26:25-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Let's Stay Together",
-    "artist": "Al Green",
-    "album": "Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Al_Green_-_Let's_Stay_Together.jpg",
-    "started_at": "2026-12-06T23:23:17Z",
-    "duration_seconds": 198
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
