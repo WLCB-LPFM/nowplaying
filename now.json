@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:05:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T21:05:26-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Caveman",
-    "artist": "Connor Price & Nic D",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/c/Connor_Price_&_Nic_D.jpg",
-    "started_at": "2026-12-06T03:03:13Z",
-    "duration_seconds": 146
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
