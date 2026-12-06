@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T20:33:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T20:37:47-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "La Di Da Di (feat. Doug E. Fresh) [Live Version]",
-    "artist": "Slick Rick",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/s/Slick_Rick.jpg",
-    "started_at": "2026-12-06T02:33:21Z",
-    "duration_seconds": 277
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
