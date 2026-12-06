@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T06:40:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T06:41:13-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A House with a Little Red Barn (1940)",
+    "artist": "Johnny Green and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T12:41:03.9658813Z",
+    "duration_seconds": 147,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
