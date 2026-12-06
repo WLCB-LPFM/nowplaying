@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T06:52:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T06:53:00-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Latin Tune, a Manhattan Moon and You (1940)",
+    "artist": "Lou Breese and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T12:52:49.7709474Z",
+    "duration_seconds": 139,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
