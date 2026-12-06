@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T07:57:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T07:57:24-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Love For You (Ideale)",
+    "artist": "Richard Tauber",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T13:57:13.4479641Z",
+    "duration_seconds": 167,
+    "year": "1942"
+  },
   "next_poll_seconds": 10
 }
