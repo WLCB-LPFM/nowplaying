@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-06T08:40:35-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-06T08:43:02-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Alice Blue Gown (1940)",
-    "artist": "Harry James and his Orchestra",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-06T14:40:29.0133897Z",
-    "duration_seconds": 165,
-    "year": "1940"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
