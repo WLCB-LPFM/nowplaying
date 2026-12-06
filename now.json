@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T05:09:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T05:09:56-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You Are My Sunshine",
+    "artist": "Tutu Puoane",
+    "album": "The Best Jazz Audiophile Recommended, Volume 4",
+    "artwork_url": "",
+    "started_at": "2026-12-06T11:09:51.0175742Z",
+    "duration_seconds": 280,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
