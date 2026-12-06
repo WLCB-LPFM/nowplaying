@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T08:52:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T08:52:35-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Two in Love",
+    "artist": "Bunny Berigan and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T14:52:30.9030728Z",
+    "duration_seconds": 150,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
