@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-06T07:22:43-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-06T07:24:58-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "All in Fun",
-    "artist": "Artie Shaw and his Orchestra",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-06T13:22:34.3820233Z",
-    "duration_seconds": 151,
-    "year": "1941"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
