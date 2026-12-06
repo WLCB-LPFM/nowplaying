@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-06T03:30:04-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T03:31:01-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Max Brown",
-    "artist": "Jeff Parker",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jeff_Parker_-_Max_Brown.jpg",
-    "started_at": "2026-12-06T09:28:57Z",
-    "duration_seconds": 636
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
