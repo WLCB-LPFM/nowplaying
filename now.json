@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T07:49:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T07:49:47-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Secrets In The Moonlight (1940)",
+    "artist": "Harry James and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T13:49:44.5090076Z",
+    "duration_seconds": 165,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
