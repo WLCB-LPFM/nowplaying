@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T14:53:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T14:53:58-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Walkin' the Dog (1940)",
+    "artist": "Frankie Trumbauer and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T20:53:57.3459809Z",
+    "duration_seconds": 152,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
