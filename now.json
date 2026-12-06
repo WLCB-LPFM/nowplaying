@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T17:52:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T17:52:41-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Silly",
+    "artist": "Deniece Williams",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Deniece_Williams_-_Silly.jpg",
+    "started_at": "2026-12-06T23:52:27Z",
+    "duration_seconds": 357
+  },
   "next_poll_seconds": 10
 }
