@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T17:05:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T17:09:56-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Taxi",
-    "artist": "J. Blackfoot",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/J._Blackfoot_-_Taxi.jpg",
-    "started_at": "2026-12-06T23:05:13Z",
-    "duration_seconds": 295
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
