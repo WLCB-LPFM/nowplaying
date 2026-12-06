@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-06T05:34:14-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-06T05:39:17-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Hush",
-    "artist": "Jason Weber",
-    "album": "1st Avenue",
-    "artwork_url": "",
-    "started_at": "2026-12-06T11:34:10.8383447Z",
-    "duration_seconds": 311,
-    "year": "1996"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
