@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-05T18:59:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T19:00:22-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Word Up!",
-    "artist": "Cameo",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cameo_-_Word_Up!.jpg",
-    "started_at": "2026-12-06T00:56:09Z",
-    "duration_seconds": 260
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
