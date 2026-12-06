@@ -1,9 +1,18 @@
 {
-  "generated": "2026-12-05T19:57:38-06:00",
+  "generated": "2026-12-05T20:00:05-06:00",
   "source": "autopost",
-  "mode": "music_block",
+  "mode": "rebroadcast",
   "automation_on": true,
-  "show": null,
+  "show": {
+    "name": "Legacy of the Wolf",
+    "hosts": [
+      "Cleveland \"Da\" Black Wolf"
+    ],
+    "automated": false,
+    "starts": "20:00",
+    "ends": "22:00",
+    "genre": null
+  },
   "track": {
     "title": "California Love",
     "artist": "2 Pac Feat Dr Dre and Roger Troutman",
