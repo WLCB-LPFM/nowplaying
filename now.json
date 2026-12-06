@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T14:18:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T14:18:35-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blueberry Hill (1940)",
+    "artist": "Johnny Messner and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T20:18:27.0545052Z",
+    "duration_seconds": 156,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
