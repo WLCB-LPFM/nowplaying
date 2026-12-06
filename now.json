@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:48:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T21:52:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Always and Forever",
-    "artist": "Heatwave",
-    "album": "The Best of Heatwave: Always and Forever",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Heatwave_-_Always_And_Forever.jpg",
-    "started_at": "2026-12-06T03:48:14Z",
-    "duration_seconds": 258
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
