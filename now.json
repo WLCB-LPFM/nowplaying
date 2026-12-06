@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T15:58:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T15:58:32-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "When the Roses Bloom Again",
+    "artist": "Vincent Lopez and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T21:58:26.6328232Z",
+    "duration_seconds": 135,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
