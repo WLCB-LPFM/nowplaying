@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T08:10:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T08:10:38-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Carnival",
+    "artist": "Harry James and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T14:10:34.7700625Z",
+    "duration_seconds": 191,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
