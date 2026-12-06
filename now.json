@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T14:36:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T14:37:02-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In Case of an Air Raid",
+    "artist": "Harold Grant and His Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T20:36:50.7755282Z",
+    "duration_seconds": 143,
+    "year": "1942"
+  },
   "next_poll_seconds": 10
 }
