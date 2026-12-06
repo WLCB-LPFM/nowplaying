@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T20:12:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T20:13:54-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Crept and We Came",
+    "artist": "Bone Thugs-n-Harmony",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bone_Thugs-n-harmony_-_Crept_And_We_Came.jpg",
+    "started_at": "2026-12-06T02:13:37Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
