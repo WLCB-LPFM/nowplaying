@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T08:18:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T08:19:33-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Laugh and the World Laugh",
+    "artist": "Buddy Clarke and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T14:19:31.9076564Z",
+    "duration_seconds": 178,
+    "year": "1942"
+  },
   "next_poll_seconds": 10
 }
