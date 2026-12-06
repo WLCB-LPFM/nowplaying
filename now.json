@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:39:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T21:43:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Killing Me Softly With His Song",
+    "artist": "Roberta Flack",
+    "album": "Killing Me Softly",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Roberta_Flack_-_Killing_Me_Softly_With_His_Song.jpg",
+    "started_at": "2026-12-06T03:43:46Z",
+    "duration_seconds": 252
+  },
   "next_poll_seconds": 10
 }
