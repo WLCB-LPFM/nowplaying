@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T14:56:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T14:56:39-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ma, He's Making Eyes at Me (1940)",
+    "artist": "Johnny McGee and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T20:56:30.2155631Z",
+    "duration_seconds": 125,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
