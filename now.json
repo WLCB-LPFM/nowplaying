@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T20:02:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-05T20:06:46-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "TAKE IT OFF",
+    "artist": "ARGOT",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-06T02:06:30Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
