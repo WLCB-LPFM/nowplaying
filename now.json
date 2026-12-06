@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T07:45:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T07:46:12-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Baby Won't You Please Come Home (1940)",
+    "artist": "Aagaard and his Swingsters",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-06T13:46:07.5932502Z",
+    "duration_seconds": 186,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
