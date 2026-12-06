@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-06T04:26:38-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-06T04:28:20-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Embraceable You (Take #1)",
-    "artist": "Charlie Parker Quintet",
-    "album": "The Smithsonian Collection of Classic Jazz, Volume 3",
-    "artwork_url": "",
-    "started_at": "2026-12-06T10:26:29.5292888Z",
-    "duration_seconds": 122,
-    "year": "1987"
+    "title": "Embraceable You (Live)",
+    "artist": "Charlie Parker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Charlie_Parker.jpg",
+    "started_at": "2026-12-06T10:28:01Z",
+    "duration_seconds": 222
   },
   "next_poll_seconds": 10
 }
