@@ -1,18 +1,9 @@
 {
-  "generated": "2026-12-05T22:59:35-06:00",
+  "generated": "2026-12-05T23:00:10-06:00",
   "source": "autopost",
-  "mode": "rebroadcast",
+  "mode": "music_block",
   "automation_on": true,
-  "show": {
-    "name": "Late Night Chicago Radio",
-    "hosts": [
-      "Denny Farrell"
-    ],
-    "automated": false,
-    "starts": "22:00",
-    "ends": "23:00",
-    "genre": "Jazz"
-  },
+  "show": null,
   "track": {
     "title": "54321",
     "artist": "BARx",
