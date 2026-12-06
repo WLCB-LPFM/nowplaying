@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T21:53:44-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T21:59:20-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "The Day I Die",
-    "artist": "H-Town",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/h/H-town_-_The_Day_I_Die.jpg",
-    "started_at": "2026-12-06T03:53:26Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
