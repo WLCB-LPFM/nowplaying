@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05T20:18:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-05T20:22:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "I'M DAT NIGGA",
-    "artist": "Future",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/f/Future.jpg",
-    "started_at": "2026-12-06T02:18:36Z",
-    "duration_seconds": 272
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
