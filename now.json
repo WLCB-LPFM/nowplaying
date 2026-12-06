@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T17:49:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T17:52:17-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Sweet Thing (feat. Chaka Khan)",
-    "artist": "Rufus",
-    "album": "The ABC's Of Soul, Vol. 3 (Classics From The ABC Records Catalog 1975-1979)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rufus_-_Sweet_Thing_(Feat._Chaka_Khan).jpg",
-    "started_at": "2026-12-06T23:49:09Z",
-    "duration_seconds": 202
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
