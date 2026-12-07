@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T08:35:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T08:35:44-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Flashdance...What a Feeling",
+    "artist": "Irene Cara",
+    "album": "What a Feeling - EP",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Irene_Cara_-_Flashdance...what_A_Feeling.jpg",
+    "started_at": "2026-12-07T14:35:28Z",
+    "duration_seconds": 372
+  },
   "next_poll_seconds": 10
 }
