@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-06T21:02:46-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-06T21:07:40-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Django",
-    "artist": "Modern Jazz Quartet",
-    "album": "Milestones Of A Legend",
-    "artwork_url": "",
-    "started_at": "2026-12-07T03:02:39.4589969Z",
-    "duration_seconds": 315,
-    "year": "2016"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
