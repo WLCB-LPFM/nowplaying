@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-06T22:41:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T22:42:43-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dinah",
+    "artist": "Quintette du Hot Club de France",
+    "album": "Django Reinhardt on Vogue \u2013 Complete Edition (1934\u20131951)",
+    "artwork_url": "",
+    "started_at": "2026-12-07T04:42:37.1860893Z",
+    "duration_seconds": 146,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
