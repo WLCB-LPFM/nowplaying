@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T20:05:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T20:10:38-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Secret Girl (Paul Nazca Remix)",
+    "artist": "Volksmusik",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/v/Volksmusik.jpg",
+    "started_at": "2026-12-07T02:10:26Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
