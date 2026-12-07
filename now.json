@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-07T01:00:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T01:02:16-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "La Vie en rose",
+    "artist": "Awa Ly",
+    "album": "The Best Jazz Audiophile Recommended",
+    "artwork_url": "",
+    "started_at": "2026-12-07T07:02:13.6632004Z",
+    "duration_seconds": 318,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
