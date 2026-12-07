@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-06T22:53:39-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-06T23:00:10-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Steppin'",
-    "artist": "World Saxophone Quartet",
-    "album": "The Smithsonian Collection of Classic Jazz, Volume 5",
-    "artwork_url": "",
-    "started_at": "2026-12-07T04:53:29.4617822Z",
-    "duration_seconds": 415,
-    "year": "1987"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
