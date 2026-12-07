@@ -1,25 +1,9 @@
 {
-  "generated": "2026-12-07T11:55:25-06:00",
-  "source": "autopost",
-  "mode": "rebroadcast",
+  "generated": "2026-12-07T12:00:09-06:00",
+  "source": "fallback",
+  "mode": "music_block",
   "automation_on": true,
-  "show": {
-    "name": "The Mark Ricky Radio Show",
-    "hosts": [
-      "Mark Ricky"
-    ],
-    "automated": false,
-    "starts": "09:00",
-    "ends": "12:00",
-    "genre": "Rock and Roll"
-  },
-  "track": {
-    "title": "Cowboy Song",
-    "artist": "Thin Lizzy",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Thin_Lizzy_-_Cowboy_Song.jpg",
-    "started_at": "2026-12-07T17:55:08Z",
-    "duration_seconds": 315
-  },
+  "show": null,
+  "track": null,
   "next_poll_seconds": 10
 }
