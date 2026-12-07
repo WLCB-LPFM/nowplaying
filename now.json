@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-07T06:52:12-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-07T06:54:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "R.O.C.K. In The U.S.A.",
-    "artist": "John Mellencamp",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-07T12:52:11.716325Z",
-    "duration_seconds": 166,
-    "year": "2021"
+    "title": "R.O.C.K. In the U.S.A. (A Salute to 60's Rock)",
+    "artist": "John Cougar Mellencamp",
+    "album": "Scarecrow",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Cougar_Mellencamp_-_R.o.c.k._In_The_U.s.a._(A_Salute_To_60's_Rock).jpg",
+    "started_at": "2026-12-07T12:52:31Z",
+    "duration_seconds": 174
   },
   "next_poll_seconds": 10
 }
