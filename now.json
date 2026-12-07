@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T18:12:24-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T18:15:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Easy to Slip",
-    "artist": "Little Feat",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Little_Feat_-_Easy_To_Slip.jpg",
-    "started_at": "2026-12-07T00:12:17Z",
-    "duration_seconds": 201
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
