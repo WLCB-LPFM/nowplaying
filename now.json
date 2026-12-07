@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T19:03:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T19:08:09-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Pepper",
-    "artist": "Butthole Surfers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Butthole_Surfers_-_Pepper.jpg",
-    "started_at": "2026-12-07T01:03:25Z",
-    "duration_seconds": 295
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
