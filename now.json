@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T18:46:09-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T18:50:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Tell You So",
-    "artist": "Groove Motion",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/g/Groove_Motion.jpg",
-    "started_at": "2026-12-07T00:45:52Z",
-    "duration_seconds": 306
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
