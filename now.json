@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-07T01:36:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T01:38:20-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Got Rhythm",
+    "artist": "Don Byas and Slam Stewart",
+    "album": "The Don Byas Collection 1938-61",
+    "artwork_url": "",
+    "started_at": "2026-12-07T07:38:13.5111905Z",
+    "duration_seconds": 299,
+    "year": "1987"
+  },
   "next_poll_seconds": 10
 }
