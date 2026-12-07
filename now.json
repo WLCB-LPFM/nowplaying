@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-07T03:41:06-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-07T03:46:09-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Take Five",
-    "artist": "Malene Mortensen",
-    "album": "Malene chante No\u00ebl",
-    "artwork_url": "",
-    "started_at": "2026-12-07T09:41:02.77161Z",
-    "duration_seconds": 311,
-    "year": "2008"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
