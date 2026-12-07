@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T18:40:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T18:41:03-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Big",
+    "artist": "Fontaines D.C.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Fontaines_D.c._-_Big.jpg",
+    "started_at": "2026-12-07T00:40:47Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
