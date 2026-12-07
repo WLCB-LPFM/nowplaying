@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-07T05:12:21-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-07T05:17:34-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Over the Rainbow",
-    "artist": "Carsten Dahl",
-    "album": "Solo Piano",
-    "artwork_url": "",
-    "started_at": "2026-12-07T11:12:14.7958519Z",
-    "duration_seconds": 332,
-    "year": "2003"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
