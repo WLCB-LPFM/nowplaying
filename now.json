@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T07:52:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T07:56:51-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Remember Dre (Booty Breaks Mix)",
+    "artist": "DJ Defkline & Red Polo",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-07T13:56:36Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
