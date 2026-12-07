@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-07T14:30:50-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-07T14:33:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "Dancing in the Dark",
-    "artist": "Bruce Springsteen",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-07T20:30:08.668301Z",
-    "duration_seconds": 231,
-    "year": "1984"
+    "title": "Into the Light",
+    "artist": "Rod Best",
+    "album": "Into the Light",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Rod_Best.jpg",
+    "started_at": "2026-12-07T20:30:23Z",
+    "duration_seconds": 364
   },
   "next_poll_seconds": 10
 }
