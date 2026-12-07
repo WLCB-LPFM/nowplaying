@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-07T14:42:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T14:42:30-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Funky Cold Medina",
+    "artist": "Tone-Loc",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-07T20:42:26.6672483Z",
+    "duration_seconds": 247,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
