@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T18:04:54-06:00",
-  "source": "autopost",
+  "generated": "2026-12-06T18:10:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Someone Else Is Steppin' In (Slippin' Out, Slippin' In)",
-    "artist": "Buddy Guy",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Buddy_Guy_-_Someone_Else_Is_Steppin'_In_(Slippin'_Out,_Slippin'_In).jpg",
-    "started_at": "2026-12-07T00:04:45Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
