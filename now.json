@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T18:15:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T18:16:22-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Slip Kid (2026 Remaster)",
+    "artist": "The Who",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Who.jpg",
+    "started_at": "2026-12-07T00:16:11Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
