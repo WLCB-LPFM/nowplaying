@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T20:21:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T20:22:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Willie The Pimp",
+    "artist": "Frank Zappa",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Zappa_-_Willie_The_Pimp.jpg",
+    "started_at": "2026-12-07T02:21:57Z",
+    "duration_seconds": 557
+  },
   "next_poll_seconds": 10
 }
