@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-07T02:53:24-06:00",
-  "source": "autopost",
+  "generated": "2026-12-07T02:53:59-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Sky High",
-    "artist": "DJ Pacifer",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-07T08:50:12Z",
-    "duration_seconds": 235
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
