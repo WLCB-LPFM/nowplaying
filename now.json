@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T19:35:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-06T19:56:57-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Chasing Ghosts (Electro Potato Remix Italo Version)",
+    "artist": "Italove",
+    "album": "",
+    "artwork_url": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d9de87d53a3f22c845a165eb13aeb018.png",
+    "started_at": "2026-12-07T01:56:35Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
