@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T05:45:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T05:45:45-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Maple Leaf Rag",
+    "artist": "Scott Joplin",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 1",
+    "artwork_url": "",
+    "started_at": "2026-12-08T11:45:38.8543561Z",
+    "duration_seconds": 192,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
