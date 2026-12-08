@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T05:38:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T05:38:59-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Weather Bird",
+    "artist": "Louis Armstrong And Earl Hines",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 1",
+    "artwork_url": "",
+    "started_at": "2026-12-08T11:38:47.6509876Z",
+    "duration_seconds": 155,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
