@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-07T18:00:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T18:00:28-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Neon Odyssey",
+    "artist": "Synth.J",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Synth.j.jpg",
+    "started_at": "2026-12-07T23:59:59Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
