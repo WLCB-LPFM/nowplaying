@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T21:18:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-07T21:24:10-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "It Was a Very Good Year",
-    "artist": "Robbie Williams & Frank Sinatra",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/r/Robbie_Williams_&_Frank_Sinatra.jpg",
-    "started_at": "2026-12-08T03:18:17Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
