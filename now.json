@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-08T03:52:54-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T03:53:40-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Parker's Mood",
-    "artist": "Charlie Parker",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Charlie_Parker_-_Parker's_Mood.jpg",
-    "started_at": "2026-12-08T09:50:48Z",
-    "duration_seconds": 184
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
