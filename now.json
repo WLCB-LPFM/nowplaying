@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T08:37:27-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T08:41:32-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Black Cat (Video Mix  feat.  Short Solo)",
-    "artist": "Janet Jackson",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/j/Janet_Jackson.jpg",
-    "started_at": "2026-12-08T14:37:09Z",
-    "duration_seconds": 274
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
