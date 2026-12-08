@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-07T19:24:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T19:24:50-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-08T01:24:37.7332779Z",
+    "duration_seconds": 198,
+    "year": "2016"
+  },
   "next_poll_seconds": 10
 }
