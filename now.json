@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:43:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-07T20:50:49-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Swing Low, Sweet Cadillac",
-    "artist": "Dizzy Gillespie",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dizzy_Gillespie_-_Swing_Low,_Sweet_Cadillac.jpg",
-    "started_at": "2026-12-08T02:43:26Z",
-    "duration_seconds": 448
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
