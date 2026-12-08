@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T22:04:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T22:06:11-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "24:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Lust is a Contact Sport (Love is a Dance)",
+    "artist": "The Vernon Howl Group",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Vernon_Howl_Group_-_Lust_Is_A_Contact_Sport_(Love_Is_A_Dance).jpg",
+    "started_at": "2026-12-08T04:05:55Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
