@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:25:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T20:26:15-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "The Lady Is a Tramp (Live)",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frank_Sinatra.jpg",
+    "started_at": "2026-12-08T02:25:56Z",
+    "duration_seconds": 188
+  },
   "next_poll_seconds": 10
 }
