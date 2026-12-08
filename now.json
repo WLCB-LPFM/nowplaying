@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:34:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-07T20:35:50-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Galaxy Stardust",
-    "artist": "ASTRO2049",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-08T02:33:48Z",
-    "duration_seconds": 134
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
