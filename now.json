@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T13:57:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T14:02:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Weird Science",
+    "artist": "Oingo Boingo",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-08T20:02:13.3782255Z",
+    "duration_seconds": 369,
+    "year": "2018"
+  },
   "next_poll_seconds": 10
 }
