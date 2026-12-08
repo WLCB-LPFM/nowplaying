@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-07T19:27:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-07T19:28:15-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Toxic",
-    "artist": "Britney Spears",
-    "album": "Greatest Hits: My Prerogative",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Britney_Spears_-_Toxic.jpg",
-    "started_at": "2026-12-08T01:25:10Z",
-    "duration_seconds": 198
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
