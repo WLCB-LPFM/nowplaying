@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-07T18:09:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T18:10:05-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Black Or White",
+    "artist": "Michael Jackson",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-08T00:10:03.6911212Z",
+    "duration_seconds": 196,
+    "year": "1991"
+  },
   "next_poll_seconds": 10
 }
