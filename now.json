@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-07T19:37:42-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-07T19:38:06-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Into The Groove",
-    "artist": "Madonna",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-08T01:33:50.1617423Z",
-    "duration_seconds": 267,
-    "year": "2023"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
