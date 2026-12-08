@@ -1,16 +1,18 @@
 {
-  "generated": "2026-12-07T19:59:56-06:00",
-  "source": "autopost",
-  "mode": "music_block",
+  "generated": "2026-12-07T20:00:09-06:00",
+  "source": "fallback",
+  "mode": "rebroadcast",
   "automation_on": true,
-  "show": null,
-  "track": {
-    "title": "Burning Down the House",
-    "artist": "Talking Heads",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Talking_Heads_-_Burning_Down_The_House.jpg",
-    "started_at": "2026-12-08T01:56:21Z",
-    "duration_seconds": 242
+  "show": {
+    "name": "Jazz Lives!",
+    "hosts": [
+      "Bob Dauber"
+    ],
+    "automated": false,
+    "starts": "20:00",
+    "ends": "22:00",
+    "genre": "Jazz"
   },
+  "track": null,
   "next_poll_seconds": 10
 }
