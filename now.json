@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T06:48:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T06:48:31-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Look",
+    "artist": "Roxette",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-08T12:48:23.9741884Z",
+    "duration_seconds": 224,
+    "year": "1989"
+  },
   "next_poll_seconds": 10
 }
