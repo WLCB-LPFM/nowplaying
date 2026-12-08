@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-08T02:22:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T02:22:39-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Blue in Green",
-    "artist": "Bill Evans Trio",
-    "album": "The Best Of Bill Evans",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bill_Evans_Trio_-_Blue_In_Green.jpg",
-    "started_at": "2026-12-08T08:17:25Z",
-    "duration_seconds": 325
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
