@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-08T04:41:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T04:42:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blue 7 (feat. Tommy Flanagan, Doug Watkins & Max Roach)",
+    "artist": "Sonny Rollins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Sonny_Rollins.jpg",
+    "started_at": "2026-12-08T10:41:51Z",
+    "duration_seconds": 673
+  },
   "next_poll_seconds": 10
 }
