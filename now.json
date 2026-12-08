@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:11:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T20:17:49-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "I've Got You Under My Skin",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_I've_Got_You_Under_My_Skin.jpg",
+    "started_at": "2026-12-08T02:17:33Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
