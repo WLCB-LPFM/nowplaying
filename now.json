@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-08T16:57:49-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T17:01:38-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Doom And Gloom",
-    "artist": "The Rolling Stones",
-    "album": "Doom and Gloom - Single",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Doom_And_Gloom.jpg",
-    "started_at": "2026-12-08T22:57:24Z",
-    "duration_seconds": 268
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
