@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T04:27:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T04:29:56-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Oye como va",
+    "artist": "SAP Big Band",
+    "album": "The Best Jazz Audiophile Recommended, Volume 2",
+    "artwork_url": "",
+    "started_at": "2026-12-08T10:29:56.4871657Z",
+    "duration_seconds": 455,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
