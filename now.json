@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:56:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T20:57:12-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Let's Do It",
+    "artist": "Ella Fitzgerald",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Ella_Fitzgerald_-_Let's_Do_It.jpg",
+    "started_at": "2026-12-08T02:56:59Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
