@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T20:50:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-07T20:52:30-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "My Way",
+    "artist": "Frank Sinatra",
+    "album": "My Way: The Best of Frank Sinatra [1 CD]",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_My_Way.jpg",
+    "started_at": "2026-12-08T02:52:18Z",
+    "duration_seconds": 276
+  },
   "next_poll_seconds": 10
 }
