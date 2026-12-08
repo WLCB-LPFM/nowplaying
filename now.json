@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T21:04:43-06:00",
-  "source": "autopost",
+  "generated": "2026-12-07T21:10:08-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "All or Nothing at All (Album)",
-    "artist": "Frank Sinatra",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frank_Sinatra.jpg",
-    "started_at": "2026-12-08T03:04:20Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
