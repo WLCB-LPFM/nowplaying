@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T05:25:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T05:25:18-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Willow Weep for Me",
+    "artist": "Art Tatum",
+    "album": "The Complete Pablo Solo Masterpieces",
+    "artwork_url": "",
+    "started_at": "2026-12-08T11:25:12.87469Z",
+    "duration_seconds": 167,
+    "year": "1991"
+  },
   "next_poll_seconds": 10
 }
