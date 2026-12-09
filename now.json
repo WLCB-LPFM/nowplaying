@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T00:51:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T00:51:58-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Summertime",
+    "artist": "Miles Davis With Gil Evans' Orchestra",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 4",
+    "artwork_url": "",
+    "started_at": "2026-12-09T06:51:49.4764707Z",
+    "duration_seconds": 186,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
