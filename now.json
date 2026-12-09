@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T22:21:54-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T22:25:15-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "I Need a Miracle",
-    "artist": "Grateful Dead",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Grateful_Dead_-_I_Need_A_Miracle.jpg",
-    "started_at": "2026-12-09T04:21:45Z",
-    "duration_seconds": 216
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
