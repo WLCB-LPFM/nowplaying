@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T13:35:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-09T13:36:06-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "The Way You Look Tonight",
-    "artist": "Frank Sinatra",
-    "album": "Best Of Jazz Singers",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_The_Way_You_Look_Tonight.jpg",
-    "started_at": "2026-12-09T19:32:55Z",
-    "duration_seconds": 202
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
