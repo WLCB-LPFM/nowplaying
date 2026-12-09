@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T00:07:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T00:08:31-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Subconscious Lee",
+    "artist": "Lennie Tristano Quintet",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 4",
+    "artwork_url": "",
+    "started_at": "2026-12-09T06:08:20.9632637Z",
+    "duration_seconds": 159,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
