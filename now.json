@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T15:52:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T15:52:29-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Jump",
+    "artist": "Van Halen",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-09T21:52:20.7515219Z",
+    "duration_seconds": 230,
+    "year": "1983"
+  },
   "next_poll_seconds": 10
 }
