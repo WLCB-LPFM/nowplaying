@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T22:18:21-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T22:21:42-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Fire On the Mountain",
-    "artist": "Grateful Dead",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Grateful_Dead_-_Fire_On_The_Mountain.jpg",
-    "started_at": "2026-12-09T04:18:06Z",
-    "duration_seconds": 229
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
