@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T20:42:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T20:42:29-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Chemistry",
+    "artist": "Rush",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rush_-_Chemistry.jpg",
+    "started_at": "2026-12-09T02:42:14Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
