@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T08:17:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T08:19:03-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Wild Wild West",
+    "artist": "Will Smith",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Will_Smith_-_Wild_Wild_West.jpg",
+    "started_at": "2026-12-09T14:18:51Z",
+    "duration_seconds": 268
+  },
   "next_poll_seconds": 10
 }
