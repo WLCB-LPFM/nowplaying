@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T03:55:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T03:56:16-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Tie a Yellow Ribbon Round the Ole Oak Tree",
+    "artist": "Dawn",
+    "album": "1973: The Best Year of My Life",
+    "artwork_url": "",
+    "started_at": "2026-12-09T09:56:03.188528Z",
+    "duration_seconds": 240,
+    "year": "2011"
+  },
   "next_poll_seconds": 10
 }
