@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T19:44:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T19:44:42-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-09T01:44:31.083994Z",
+    "duration_seconds": 208,
+    "year": "2023"
+  },
   "next_poll_seconds": 10
 }
