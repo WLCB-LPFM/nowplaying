@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T00:00:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T00:02:33-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Imagine",
+    "artist": "Simone Kopmajer",
+    "album": "Nothing\u2019s Gonna Change",
+    "artwork_url": "",
+    "started_at": "2026-12-09T06:02:32.0598113Z",
+    "duration_seconds": 327,
+    "year": "2011"
+  },
   "next_poll_seconds": 10
 }
