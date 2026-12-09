@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T20:47:09-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T20:53:19-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Digital Man",
-    "artist": "Rush",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rush_-_Digital_Man.jpg",
-    "started_at": "2026-12-09T02:46:59Z",
-    "duration_seconds": 385
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
