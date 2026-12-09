@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T20:03:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T20:05:17-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Don't Eat the Yellow Snow",
-    "artist": "Frank Zappa",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Zappa_-_Don't_Eat_The_Yellow_Snow.jpg",
-    "started_at": "2026-12-09T02:03:19Z",
-    "duration_seconds": 124
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
