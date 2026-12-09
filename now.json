@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T15:46:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T15:47:11-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hot Stuff",
+    "artist": "Donna Summer",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-09T21:47:07.4211905Z",
+    "duration_seconds": 313,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
