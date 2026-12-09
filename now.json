@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T02:01:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T02:03:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Nardis",
+    "artist": "Mariane Bitran",
+    "album": "The Best Jazz Audiophile Recommended, Volume 2",
+    "artwork_url": "",
+    "started_at": "2026-12-09T08:03:12.4195939Z",
+    "duration_seconds": 312,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
