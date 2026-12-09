@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T18:58:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T19:02:15-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Urgent",
+    "artist": "Foreigner",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-09T01:02:10.4108973Z",
+    "duration_seconds": 253,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
