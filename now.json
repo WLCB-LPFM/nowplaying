@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-08T19:34:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-08T19:34:27-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Celebration",
+    "artist": "Kool and the Gang",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-09T01:34:20.9328332Z",
+    "duration_seconds": 290,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
