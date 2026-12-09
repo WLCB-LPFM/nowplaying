@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T12:21:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T12:22:38-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "The Lady Is a Tramp",
+    "artist": "Buddy Greco",
+    "album": "The Lady Is a Tramp (Remastered) - Single",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Buddy_Greco_-_The_Lady_Is_A_Tramp.jpg",
+    "started_at": "2026-12-09T18:22:31Z",
+    "duration_seconds": 210
+  },
   "next_poll_seconds": 10
 }
