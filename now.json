@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T20:31:46-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T20:37:00-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Subdivisions",
-    "artist": "Rush",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rush_-_Subdivisions.jpg",
-    "started_at": "2026-12-09T02:31:39Z",
-    "duration_seconds": 332
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
