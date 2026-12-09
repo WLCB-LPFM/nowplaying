@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T22:25:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T22:28:38-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "From the Heart of Me",
-    "artist": "Grateful Dead",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Grateful_Dead_-_From_The_Heart_Of_Me.jpg",
-    "started_at": "2026-12-09T04:25:22Z",
-    "duration_seconds": 206
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
