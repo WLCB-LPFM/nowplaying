@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T04:22:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T04:22:53-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You Write Your Name in My Head",
+    "artist": "Nadja",
+    "album": "Autopergamene",
+    "artwork_url": "",
+    "started_at": "2026-12-09T10:22:51.4564982Z",
+    "duration_seconds": 308,
+    "year": "2018"
+  },
   "next_poll_seconds": 10
 }
