@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-08T19:44:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-08T19:44:29-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Wobble",
-    "artist": "V.I.C.",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/v/V.i.c._-_Wobble.jpg",
-    "started_at": "2026-12-09T01:39:17Z",
-    "duration_seconds": 323
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
