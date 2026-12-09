@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-09T04:41:48-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-09T04:44:47-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Blue Serge",
-    "artist": "Duke Ellington And His Famous Orchestra",
-    "album": "Blue Serge / Jumpin' Punkins",
-    "artwork_url": "",
-    "started_at": "2026-12-09T10:41:45.0752443Z",
-    "duration_seconds": 195,
-    "year": "1941"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
