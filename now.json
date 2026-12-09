@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T02:08:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T02:09:06-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Diminuendo in Blue and Crescendo in Blue",
+    "artist": "Duke Ellington and His Famous Orchestra",
+    "album": "The Smithsonian Collection of Classic Jazz, Volume 3",
+    "artwork_url": "",
+    "started_at": "2026-12-09T08:08:58.5398013Z",
+    "duration_seconds": 346,
+    "year": "1987"
+  },
   "next_poll_seconds": 10
 }
