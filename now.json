@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T12:40:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T12:40:53-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You May Be Right",
+    "artist": "Billy Joel",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-10T18:40:44.7264598Z",
+    "duration_seconds": 242,
+    "year": "2013"
+  },
   "next_poll_seconds": 10
 }
