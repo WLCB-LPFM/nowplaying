@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T08:29:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T08:30:28-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Friend's First",
+    "artist": "Ben Black",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Ben_Black.jpg",
+    "started_at": "2026-12-10T14:30:09Z",
+    "duration_seconds": 139
+  },
   "next_poll_seconds": 10
 }
