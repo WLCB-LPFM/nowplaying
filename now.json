@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-10T12:36:16-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-10T12:40:39-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "I'm Bad",
-    "artist": "LL Cool J",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-10T18:36:05.1146473Z",
-    "duration_seconds": 279,
-    "year": "2019"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
