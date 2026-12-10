@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T10:54:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T10:54:35-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "She Bop",
+    "artist": "Cyndi Lauper",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-10T16:54:19.5437087Z",
+    "duration_seconds": 221,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
