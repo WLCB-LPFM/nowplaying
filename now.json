@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T09:28:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T09:31:00-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Lay Your Hands On Me",
+    "artist": "Thompson Twins",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-10T15:30:46.6077765Z",
+    "duration_seconds": 213,
+    "year": "2018"
+  },
   "next_poll_seconds": 10
 }
