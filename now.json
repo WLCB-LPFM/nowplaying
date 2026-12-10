@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T19:54:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-09T20:00:21-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Mama",
-    "artist": "Genesis",
-    "album": "R-Kive",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Genesis_-_Mama.jpg",
-    "started_at": "2026-12-10T01:53:48Z",
-    "duration_seconds": 408
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
