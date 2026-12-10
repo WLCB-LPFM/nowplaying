@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T20:38:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-09T20:42:48-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Sign Your Name (Remastered)",
-    "artist": "Sananda Maitreya",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sananda_Maitreya_-_Sign_Your_Name_(Remastered).jpg",
-    "started_at": "2026-12-10T02:38:18Z",
-    "duration_seconds": 278
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
