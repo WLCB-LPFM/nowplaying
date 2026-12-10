@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T00:31:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T00:41:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Un Homme & Une Femme",
+    "artist": "Awa Ly",
+    "album": "The Best Jazz Audiophile Recommended, Volume 5",
+    "artwork_url": "",
+    "started_at": "2026-12-10T06:41:02.0560675Z",
+    "duration_seconds": 171,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
