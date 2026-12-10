@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T20:25:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T20:26:03-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Have Yourself A Merry Little Christmas (feat. Phil Dunster & The Fabulous Lounge Swingers)",
+    "artist": "Hannah Waddingham",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/h/Hannah_Waddingham.jpg",
+    "started_at": "2026-12-10T02:25:51Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
