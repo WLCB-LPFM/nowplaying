@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T21:02:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-09T21:08:13-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Quantum Leap (Prologue and Main Title Reprise)",
-    "artist": "Velton Ray Bunch",
-    "album": "",
-    "artwork_url": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cb33b60f57d4b902f5a7ab75e288e00e.png",
-    "started_at": "2026-12-10T03:02:21Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
