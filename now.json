@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T21:08:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T21:17:45-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Sacrament (Bright-Side Mix)",
+    "artist": "Peter Gabriel",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Peter_Gabriel_-_Sacrament_(Bright-side_Mix).jpg",
+    "started_at": "2026-12-10T03:17:26Z",
+    "duration_seconds": 306
+  },
   "next_poll_seconds": 10
 }
