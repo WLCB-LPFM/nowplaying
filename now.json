@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T21:37:54-06:00",
-  "source": "autopost",
+  "generated": "2026-12-09T21:42:04-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Turn The Page",
-    "artist": "Waylon Jennings",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Waylon_Jennings_-_Turn_The_Page.jpg",
-    "started_at": "2026-12-10T03:37:36Z",
-    "duration_seconds": 278
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
