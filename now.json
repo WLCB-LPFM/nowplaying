@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-09T23:13:35-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-09T23:22:22-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
-    "title": "So What",
-    "artist": "Miles Davis Sextet",
+    "title": "So What (Mono Version)",
+    "artist": "Miles Davis",
     "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-10T05:13:28.3034407Z",
-    "duration_seconds": 542,
-    "year": ""
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Miles_Davis.jpg",
+    "started_at": "2026-12-10T05:14:14Z",
+    "duration_seconds": 563
   },
   "next_poll_seconds": 10
 }
