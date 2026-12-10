@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T09:21:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T09:21:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Eye Of The Tiger",
+    "artist": "Survivor",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-10T15:21:09.6049789Z",
+    "duration_seconds": 231,
+    "year": "1982"
+  },
   "next_poll_seconds": 10
 }
