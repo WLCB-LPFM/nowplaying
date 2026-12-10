@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T21:31:54-06:00",
-  "source": "autopost",
+  "generated": "2026-12-09T21:37:41-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Turn the Page",
-    "artist": "Metallica",
-    "album": "Garage Inc.",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Metallica_-_Turn_The_Page.jpg",
-    "started_at": "2026-12-10T03:31:43Z",
-    "duration_seconds": 366
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
