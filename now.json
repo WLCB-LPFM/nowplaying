@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T17:47:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T17:50:46-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Don't Leave Me This Way (Single Version)",
-    "artist": "Thelma Houston",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Thelma_Houston_-_Don't_Leave_Me_This_Way_(Single_Version).jpg",
-    "started_at": "2026-12-10T23:47:20Z",
-    "duration_seconds": 218
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
