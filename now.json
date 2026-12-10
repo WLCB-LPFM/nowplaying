@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-09T23:43:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-09T23:44:01-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Maple Leaf Rag",
+    "artist": "Jelly Roll Morton",
+    "album": "The Smithsonian Collection of Classic Jazz",
+    "artwork_url": "",
+    "started_at": "2026-12-10T05:43:49.976454Z",
+    "duration_seconds": 155,
+    "year": "1973"
+  },
   "next_poll_seconds": 10
 }
