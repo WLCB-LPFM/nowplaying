@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-09T23:59:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T00:00:46-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Oh, Lady, Be Good! (Live at Philharmonic Auditorium, Los Angeles feat. 1946)",
-    "artist": "Charlie Parker",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/c/Charlie_Parker.jpg",
-    "started_at": "2026-12-10T05:49:42Z",
-    "duration_seconds": 673
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
