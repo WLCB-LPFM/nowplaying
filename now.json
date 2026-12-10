@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-10T14:12:21-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-10T14:16:41-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Automatic",
-    "artist": "The Pointer Sisters",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-10T20:12:11.1996965Z",
-    "duration_seconds": 282,
-    "year": ""
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
