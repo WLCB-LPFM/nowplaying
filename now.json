@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T14:37:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T14:37:40-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Take On Me",
+    "artist": "A-ha",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-10T20:37:28.8492437Z",
+    "duration_seconds": 219,
+    "year": "2017"
+  },
   "next_poll_seconds": 10
 }
