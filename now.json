@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T05:15:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T05:15:58-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cotton Tail",
+    "artist": "Duke Ellington and His Famous Orchestra",
+    "album": "Swingingest Sounds Ever Heard: The Best of Big Bands",
+    "artwork_url": "",
+    "started_at": "2026-12-10T11:15:47.2403463Z",
+    "duration_seconds": 182,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
