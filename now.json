@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:12:55-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:16:19-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Hands to Heaven",
-    "artist": "Breathe",
-    "album": "All That Jazz",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Breathe_-_Hands_To_Heaven.jpg",
-    "started_at": "2026-12-11T01:12:41Z",
-    "duration_seconds": 224
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
