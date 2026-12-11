@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:25:48-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T21:29:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Glycerine (Remastered)",
-    "artist": "Bush",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bush.jpg",
-    "started_at": "2026-12-11T03:25:30Z",
-    "duration_seconds": 267
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
