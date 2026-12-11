@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:07:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T19:08:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Drown (Alternate Guitar Solo)",
+    "artist": "The Smashing Pumpkins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Smashing_Pumpkins_-_Drown_(Alternate_Guitar_Solo).jpg",
+    "started_at": "2026-12-11T01:08:19Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
