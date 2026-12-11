@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T13:52:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T13:57:54-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Too Late to Try to Do Right",
-    "artist": "Johnnie Taylor",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Johnnie_Taylor_-_Too_Late_To_Try_To_Do_Right.jpg",
-    "started_at": "2026-12-11T19:52:20Z",
-    "duration_seconds": 347
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
