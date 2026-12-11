@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T17:14:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T17:16:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "A Girl Like You",
-    "artist": "The Young Rascals",
-    "album": "Groovin' (Mono)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Young_Rascals_-_A_Girl_Like_You.jpg",
-    "started_at": "2026-12-11T23:14:22Z",
-    "duration_seconds": 146
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
