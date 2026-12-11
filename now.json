@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-11T04:08:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T04:09:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blue in Green",
+    "artist": "Bill Evans Trio",
+    "album": "Classic Jazz: the Fifties",
+    "artwork_url": "",
+    "started_at": "2026-12-11T10:09:07.6583174Z",
+    "duration_seconds": 309,
+    "year": "2001"
+  },
   "next_poll_seconds": 10
 }
