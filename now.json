@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:09:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T18:35:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Knucklehead",
+    "artist": "The Bar-Kays",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Bar-kays_-_Knucklehead.jpg",
+    "started_at": "2026-12-11T00:35:44Z",
+    "duration_seconds": 143
+  },
   "next_poll_seconds": 10
 }
