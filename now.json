@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:47:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T21:48:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I Want To Know What Love Is",
+    "artist": "Foreigner",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Foreigner_-_I_Want_To_Know_What_Love_Is.jpg",
+    "started_at": "2026-12-11T03:47:58Z",
+    "duration_seconds": 301
+  },
   "next_poll_seconds": 10
 }
