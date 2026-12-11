@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:28:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:32:10-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "I Need Love",
-    "artist": "LL COOL J",
-    "album": "Def Jam 25: DJ Bring That Back",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Ll_Cool_J_-_I_Need_Love.jpg",
-    "started_at": "2026-12-11T01:28:22Z",
-    "duration_seconds": 232
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
