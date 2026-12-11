@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T17:37:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T17:37:37-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Bad Boy",
+    "artist": "The Beatles",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beatles_-_Bad_Boy.jpg",
+    "started_at": "2026-12-11T23:37:24Z",
+    "duration_seconds": 158
+  },
   "next_poll_seconds": 10
 }
