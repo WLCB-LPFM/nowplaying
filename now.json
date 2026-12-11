@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T13:36:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T13:47:30-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "I Did the Best I Could",
+    "artist": "Johnny Burgin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Johnny_Burgin.jpg",
+    "started_at": "2026-12-11T19:46:58Z",
+    "duration_seconds": 339
+  },
   "next_poll_seconds": 10
 }
