@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T14:38:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T14:39:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Coal Black Mattie",
+    "artist": "The Black Keys",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Black_Keys_-_Coal_Black_Mattie.jpg",
+    "started_at": "2026-12-11T20:39:21Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
