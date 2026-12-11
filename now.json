@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-11T02:35:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T02:36:19-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Tennessee Waltz",
+    "artist": "Simone Kopmajer",
+    "album": "Didn't You Say",
+    "artwork_url": "",
+    "started_at": "2026-12-11T08:36:08.7848742Z",
+    "duration_seconds": 255,
+    "year": "2009"
+  },
   "next_poll_seconds": 10
 }
