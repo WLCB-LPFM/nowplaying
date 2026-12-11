@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-11T01:27:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T01:28:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Wanted a Life But Got a Movie Instead",
+    "artist": "Michael Wayne Bradshaw Jr.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Michael_Wayne_Bradshaw_Jr..jpg",
+    "started_at": "2026-12-11T07:27:52Z",
+    "duration_seconds": 320
+  },
   "next_poll_seconds": 10
 }
