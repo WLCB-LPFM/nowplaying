@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-11T14:55:18-06:00",
+  "generated": "2026-12-11T15:00:11-06:00",
   "source": "autopost",
-  "mode": "live",
-  "automation_on": false,
+  "mode": "rebroadcast",
+  "automation_on": true,
   "show": {
-    "name": "Ted's Blues Plate Special",
+    "name": "Hippies and Outlaws",
     "hosts": [
-      "Ted Runnels"
+      "Tim Graham"
     ],
     "automated": false,
-    "starts": "12:00",
-    "ends": "15:00",
-    "genre": "Blues"
+    "starts": "15:00",
+    "ends": "17:00",
+    "genre": "Country"
   },
   "track": {
     "title": "Ball And Chain",
