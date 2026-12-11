@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T12:05:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T12:09:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Radical Love",
-    "artist": "Danielle Nicole",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Danielle_Nicole_-_Radical_Love.jpg",
-    "started_at": "2026-12-11T18:05:09Z",
-    "duration_seconds": 251
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
