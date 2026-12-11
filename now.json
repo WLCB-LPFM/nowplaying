@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-11T00:52:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T00:52:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Toccata and Fugue in D Minor, BWV 565",
+    "artist": "Stephen Malinowski",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Stephen_Malinowski.jpg",
+    "started_at": "2026-12-11T06:52:30Z",
+    "duration_seconds": 500
+  },
   "next_poll_seconds": 10
 }
