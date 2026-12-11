@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:32:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T19:36:29-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Silence (DJ Ti\u00ebsto's In Search Of Sunrise Remix)",
+    "artist": "Delerium",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Delerium_-_Silence_(Dj_Ti\u00ebsto's_In_Search_Of_Sunrise_Remix).jpg",
+    "started_at": "2026-12-11T01:36:25Z",
+    "duration_seconds": 447
+  },
   "next_poll_seconds": 10
 }
