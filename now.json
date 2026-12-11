@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-11T05:51:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T05:51:51-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In My Life",
+    "artist": "Veronica Mortensen",
+    "album": "Happiness... is not included",
+    "artwork_url": "",
+    "started_at": "2026-12-11T11:51:45.8463622Z",
+    "duration_seconds": 175,
+    "year": "2007"
+  },
   "next_poll_seconds": 10
 }
