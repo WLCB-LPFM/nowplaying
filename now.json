@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T17:34:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T17:37:25-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Bus Rider",
-    "artist": "The Guess Who",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Guess_Who_-_Bus_Rider.jpg",
-    "started_at": "2026-12-11T23:34:41Z",
-    "duration_seconds": 178
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
