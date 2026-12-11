@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:50:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T18:53:03-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Life In a Northern Town (LP Version)",
+    "artist": "The Dream Academy",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Dream_Academy.jpg",
+    "started_at": "2026-12-11T00:52:27Z",
+    "duration_seconds": 260
+  },
   "next_poll_seconds": 10
 }
