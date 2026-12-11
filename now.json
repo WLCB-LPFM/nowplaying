@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:14:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T21:18:15-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Ceremony (Version 2) [2023 Digital Master]",
-    "artist": "New Order",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/n/New_Order_-_Ceremony_(Version_2)_[2023_Digital_Master].jpg",
-    "started_at": "2026-12-11T03:13:55Z",
-    "duration_seconds": 271
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
