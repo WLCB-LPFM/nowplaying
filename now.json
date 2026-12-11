@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T11:52:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T11:55:30-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Born in Mississippi",
-    "artist": "John Primer",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Primer_-_Born_In_Mississippi.jpg",
-    "started_at": "2026-12-11T17:52:09Z",
-    "duration_seconds": 212
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
