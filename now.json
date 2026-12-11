@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T14:23:55-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T14:26:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Twist of the Knife",
-    "artist": "The Fabulous Thunderbirds",
-    "album": "Hot Stuff - The Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Fabulous_Thunderbirds_-_Twist_Of_The_Knife.jpg",
-    "started_at": "2026-12-11T20:23:41Z",
-    "duration_seconds": 178
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
