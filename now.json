@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:40:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:42:55-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Gone Till November (feat. New York Philharmonic)",
-    "artist": "Wyclef Jean",
-    "album": "Wyclef Jean presents The Carnival featuring Refugee Allstars",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Wyclef_Jean_-_Gone_Till_November_(Feat._New_York_Philharmonic).jpg",
-    "started_at": "2026-12-11T01:40:07Z",
-    "duration_seconds": 174
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
