@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T20:35:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T20:39:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Epiphany",
-    "artist": "Staind",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Staind_-_Epiphany.jpg",
-    "started_at": "2026-12-11T02:35:01Z",
-    "duration_seconds": 256
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
