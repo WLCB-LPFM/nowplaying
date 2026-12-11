@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T20:46:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T20:47:29-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Coldplay_-_Yellow.jpg",
+    "started_at": "2026-12-11T02:47:21Z",
+    "duration_seconds": 269
+  },
   "next_poll_seconds": 10
 }
