@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:57:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:00:25-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Sweet Jane",
-    "artist": "Cowboy Junkies",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cowboy_Junkies_-_Sweet_Jane.jpg",
-    "started_at": "2026-12-11T00:57:00Z",
-    "duration_seconds": 215
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
