@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T20:39:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T20:43:20-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Nutshell",
-    "artist": "Alice In Chains",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Alice_In_Chains_-_Nutshell.jpg",
-    "started_at": "2026-12-11T02:39:08Z",
-    "duration_seconds": 259
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
