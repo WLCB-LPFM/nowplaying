@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:57:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:59:27-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Lovely Day",
-    "artist": "Copycat",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/c/Copycat.jpg",
-    "started_at": "2026-12-11T01:57:22Z",
-    "duration_seconds": 136
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
