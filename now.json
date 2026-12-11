@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:52:42-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:56:14-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Send Me an Angel",
-    "artist": "Real Life",
-    "album": "Heartland",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Real_Life_-_Send_Me_An_Angel.jpg",
-    "started_at": "2026-12-11T01:52:34Z",
-    "duration_seconds": 233
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
