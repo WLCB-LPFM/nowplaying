@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:48:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T19:48:45-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "It's All Over Now, Baby Blue",
+    "artist": "Them",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Them_-_It's_All_Over_Now,_Baby_Blue.jpg",
+    "started_at": "2026-12-11T01:48:32Z",
+    "duration_seconds": 226
+  },
   "next_poll_seconds": 10
 }
