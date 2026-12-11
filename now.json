@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:17:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:21:26-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Inner City Blues",
-    "artist": "Paul Jackson Jr.",
-    "album": "The Power of the String",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Jackson_Jr._-_Inner_City_Blues.jpg",
-    "started_at": "2026-12-11T01:17:31Z",
-    "duration_seconds": 249
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
