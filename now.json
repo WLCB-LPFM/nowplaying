@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:09:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T21:12:38-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Age of Consent",
-    "artist": "New Order",
-    "album": "Power, Corruption & Lies",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/n/New_Order_-_Age_Of_Consent.jpg",
-    "started_at": "2026-12-11T03:09:05Z",
-    "duration_seconds": 228
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
