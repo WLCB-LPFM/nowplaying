@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:37:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T21:42:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Pump Up the Volume (UK 12' Remix)",
-    "artist": "M feat. A feat. R feat. R feat. S",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/M_Feat._A_Feat._R_Feat._R_Feat._S.jpg",
-    "started_at": "2026-12-11T03:37:01Z",
-    "duration_seconds": 318
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
