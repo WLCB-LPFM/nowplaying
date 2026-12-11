@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:00:29-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T18:01:57-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Dance, Dance, Dance (Yowsah, Yowsah, Yowsah) [Edit]",
-    "artist": "Chic",
-    "album": "Les Plus Grands Success De Chic [Chic's Greatest Hits]",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chic_-_Dance,_Dance,_Dance_(Yowsah,_Yowsah,_Yowsah)_[edit].jpg",
-    "started_at": "2026-12-10T23:58:27Z",
-    "duration_seconds": 219
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
