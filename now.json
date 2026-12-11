@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T17:43:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T17:45:53-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Rock Is My Life, and This Is My Song",
+    "artist": "Bachman-Turner Overdrive",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bachman-turner_Overdrive_-_Rock_Is_My_Life,_And_This_Is_My_Song.jpg",
+    "started_at": "2026-12-11T23:45:41Z",
+    "duration_seconds": 302
+  },
   "next_poll_seconds": 10
 }
