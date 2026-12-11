@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T12:53:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T13:26:24-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Wait Until Tomorrow",
+    "artist": "The Jimi Hendrix Experience",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Jimi_Hendrix_Experience_-_Wait_Until_Tomorrow.jpg",
+    "started_at": "2026-12-11T19:26:08Z",
+    "duration_seconds": 184
+  },
   "next_poll_seconds": 10
 }
