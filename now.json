@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T18:41:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T18:42:39-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Trouble",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Coldplay_-_Trouble.jpg",
+    "started_at": "2026-12-11T00:42:27Z",
+    "duration_seconds": 245
+  },
   "next_poll_seconds": 10
 }
