@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-10T22:24:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T22:24:40-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Confessions Of A Crime",
+    "artist": "Benni Chawes",
+    "album": "Up Close",
+    "artwork_url": "",
+    "started_at": "2026-12-11T04:24:37.4390803Z",
+    "duration_seconds": 300,
+    "year": "2006"
+  },
   "next_poll_seconds": 10
 }
