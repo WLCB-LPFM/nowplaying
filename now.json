@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:43:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T21:47:32-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Candy",
-    "artist": "Iggy Pop",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Iggy_Pop_-_Candy.jpg",
-    "started_at": "2026-12-11T03:43:34Z",
-    "duration_seconds": 253
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
