@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:43:42-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T19:48:11-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Fix You",
-    "artist": "Coldplay",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Coldplay_-_Fix_You.jpg",
-    "started_at": "2026-12-11T01:43:27Z",
-    "duration_seconds": 296
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
