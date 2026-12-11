@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T19:21:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T19:22:35-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Only the Young (2024 Remaster)",
+    "artist": "Journey",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Journey.jpg",
+    "started_at": "2026-12-11T01:22:19Z",
+    "duration_seconds": 244
+  },
   "next_poll_seconds": 10
 }
