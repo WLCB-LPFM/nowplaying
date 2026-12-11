@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T15:20:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T15:23:51-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "It Takes a Lot to Laugh, It Takes a Train to Cry",
-    "artist": "Bob Dylan",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bob_Dylan_-_It_Takes_A_Lot_To_Laugh,_It_Takes_A_Train_To_Cry.jpg",
-    "started_at": "2026-12-11T21:19:51Z",
-    "duration_seconds": 249
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
