@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T21:04:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-10T21:08:29-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Love Vigilantes",
-    "artist": "New Order",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/n/New_Order_-_Love_Vigilantes.jpg",
-    "started_at": "2026-12-11T03:04:17Z",
-    "duration_seconds": 259
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
