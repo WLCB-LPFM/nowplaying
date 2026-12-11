@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T17:55:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T17:59:07-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "At War With the World",
-    "artist": "Foreigner",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Foreigner_-_At_War_With_The_World.jpg",
-    "started_at": "2026-12-11T23:54:53Z",
-    "duration_seconds": 268
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
