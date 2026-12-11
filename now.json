@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T20:51:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-10T20:52:11-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Send Me On My Way",
+    "artist": "Rusted Root",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rusted_Root_-_Send_Me_On_My_Way.jpg",
+    "started_at": "2026-12-11T02:51:58Z",
+    "duration_seconds": 263
+  },
   "next_poll_seconds": 10
 }
