@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:41:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T19:42:04-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Everyday People",
+    "artist": "Sly & The Family Stone",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sly_&_The_Family_Stone_-_Everyday_People.jpg",
+    "started_at": "2026-12-12T01:41:50Z",
+    "duration_seconds": 142
+  },
   "next_poll_seconds": 10
 }
