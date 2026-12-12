@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T14:46:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T14:46:35-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "2 Legit 2 Quit",
+    "artist": "MC Hammer",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T20:46:23.1687677Z",
+    "duration_seconds": 333,
+    "year": "2014"
+  },
   "next_poll_seconds": 10
 }
