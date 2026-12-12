@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T20:19:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T20:19:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Bottle",
+    "artist": "Remi Wolf",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Remi_Wolf_-_Bottle.jpg",
+    "started_at": "2026-12-12T02:19:24Z",
+    "duration_seconds": 258
+  },
   "next_poll_seconds": 10
 }
