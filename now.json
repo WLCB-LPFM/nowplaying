@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T03:37:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T03:38:12-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "When Lights Are Low",
+    "artist": "Lionel Hampton and His Orchestra",
+    "album": "The Chronological Classics: Lionel Hampton and His Orchestra 1939-1940",
+    "artwork_url": "",
+    "started_at": "2026-12-12T09:38:01.5547671Z",
+    "duration_seconds": 129,
+    "year": "1991"
+  },
   "next_poll_seconds": 10
 }
