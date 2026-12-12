@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T09:33:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T09:37:10-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Finish What Ya Started",
-    "artist": "Van Halen",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Van_Halen_-_Finish_What_Ya_Started.jpg",
-    "started_at": "2026-12-12T15:33:01Z",
-    "duration_seconds": 264
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
