@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:35:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T19:37:21-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "I Got The Feelin'",
-    "artist": "James Brown",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/James_Brown_-_I_Got_The_Feelin'.jpg",
-    "started_at": "2026-12-12T01:35:07Z",
-    "duration_seconds": 139
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
