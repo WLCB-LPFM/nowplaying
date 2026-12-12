@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T13:33:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T13:33:29-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hypnotize",
+    "artist": "The Notorious B.I.G.",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T19:33:17.5510835Z",
+    "duration_seconds": 219,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
