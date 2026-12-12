@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-12T01:02:16-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-12T01:07:31-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Summertime",
-    "artist": "Uffe Steen, Adam Nussbaum, Lennart Ginman",
-    "album": "Play",
-    "artwork_url": "",
-    "started_at": "2026-12-12T07:02:10.4300204Z",
-    "duration_seconds": 334,
-    "year": "2002"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
