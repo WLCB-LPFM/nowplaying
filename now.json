@@ -1,25 +1,26 @@
 {
-  "generated": "2026-12-12T11:59:46-06:00",
+  "generated": "2026-12-12T12:00:10-06:00",
   "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
-    "name": "Timeless Traxx",
+    "name": "Now and Then Talk Radio",
     "hosts": [
-      "Tyrone DuBose"
+      "Denny Farrell",
+      "Bill Mackie"
     ],
     "automated": false,
-    "starts": "11:00",
-    "ends": "12:00",
-    "genre": "R&B"
+    "starts": "12:00",
+    "ends": "13:00",
+    "genre": null
   },
   "track": {
-    "title": "Nobody Does It Better (Instrumental Version)",
-    "artist": "The Hit Co.",
+    "title": "Nobody Does It Better (feat. Warren G.)",
+    "artist": "Nate Dogg",
     "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Hit_Co..jpg",
-    "started_at": "2026-12-12T17:59:27Z",
-    "duration_seconds": 266
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nate_Dogg_-_Nobody_Does_It_Better_(Feat._Warren_G.).jpg",
+    "started_at": "2026-12-12T17:59:55Z",
+    "duration_seconds": 270
   },
   "next_poll_seconds": 10
 }
