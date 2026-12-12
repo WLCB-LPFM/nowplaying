@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:40:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T18:40:44-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Keep On Pushing",
+    "artist": "The Impressions",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Impressions_-_Keep_On_Pushing.jpg",
+    "started_at": "2026-12-12T00:40:30Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
