@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-12T13:24:39-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-12T13:27:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
     "title": "You Shook Me All Night Long",
-    "artist": "AC DC",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-12T19:24:35.9870785Z",
-    "duration_seconds": 204,
-    "year": "1980"
+    "artist": "AC feat. DC",
+    "album": "Bonfire",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Ac_Feat._Dc.jpg",
+    "started_at": "2026-12-12T19:24:58Z",
+    "duration_seconds": 187
   },
   "next_poll_seconds": 10
 }
