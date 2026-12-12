@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T08:00:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T08:00:26-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Funkytown",
-    "artist": "Lipps, Inc.",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lipps,_Inc._-_Funkytown.jpg",
-    "started_at": "2026-12-12T13:52:49Z",
-    "duration_seconds": 469
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
