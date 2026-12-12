@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T20:03:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T20:04:33-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "I Give Everything I Have 2 U (feat. Loaded Honey)",
-    "artist": "The Avalanches",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Avalanches_-_I_Give_Everything_I_Have_2_U_(Feat._Loaded_Honey).jpg",
-    "started_at": "2026-12-12T02:03:05Z",
-    "duration_seconds": 98
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
