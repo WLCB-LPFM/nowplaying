@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:30:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T18:33:02-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "For Those About to Rock (We Salute You)",
+    "artist": "AC feat. DC",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Ac_Feat._Dc.jpg",
+    "started_at": "2026-12-12T00:32:42Z",
+    "duration_seconds": 320
+  },
   "next_poll_seconds": 10
 }
