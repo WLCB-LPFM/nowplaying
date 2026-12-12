@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T03:40:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T03:40:18-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Riverboat Shuffle",
+    "artist": "Frankie Trumbauer and His Orchestra",
+    "album": "First of the Singer-Songwriters (disc 1)",
+    "artwork_url": "",
+    "started_at": "2026-12-12T09:40:11.1405317Z",
+    "duration_seconds": 184,
+    "year": "2004"
+  },
   "next_poll_seconds": 10
 }
