@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T13:48:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T13:48:26-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Everything She Wants",
+    "artist": "Wham!",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T19:48:16.2888202Z",
+    "duration_seconds": 294,
+    "year": "1984"
+  },
   "next_poll_seconds": 10
 }
