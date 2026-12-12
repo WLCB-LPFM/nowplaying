@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-12T00:48:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T00:50:20-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Space Goth",
+    "artist": "Eric Buzin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Eric_Buzin.jpg",
+    "started_at": "2026-12-12T06:49:57Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
