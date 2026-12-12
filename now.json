@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T14:20:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T14:20:36-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Wild Thing",
+    "artist": "Tone Loc",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T20:20:30.0723033Z",
+    "duration_seconds": 257,
+    "year": "2018"
+  },
   "next_poll_seconds": 10
 }
