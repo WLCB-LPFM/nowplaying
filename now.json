@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-11T23:45:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T23:49:55-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dead Man Blues",
+    "artist": "Jelly Roll Morton & His Red Hot Peppers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jelly_Roll_Morton_&_His_Red_Hot_Peppers.jpg",
+    "started_at": "2026-12-12T05:49:42Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
