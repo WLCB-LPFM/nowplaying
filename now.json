@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T20:59:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T21:03:09-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I'd Rather Be Blind, Crippled and Crazy",
+    "artist": "The Derek Trucks Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Derek_Trucks_Band_-_I'd_Rather_Be_Blind,_Crippled_And_Crazy.jpg",
+    "started_at": "2026-12-12T03:02:59Z",
+    "duration_seconds": 274
+  },
   "next_poll_seconds": 10
 }
