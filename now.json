@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:20:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T18:21:03-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Ain't No Sunshine",
-    "artist": "Nina Nyne",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/n/Nina_Nyne.jpg",
-    "started_at": "2026-12-12T00:20:19Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
