@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T16:19:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T16:20:12-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Lady Marmalade",
+    "artist": "Christina Aguilera & Lil\u2019Kim & Mya & Pink & Missy Elliott",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T22:20:00.6219802Z",
+    "duration_seconds": 259,
+    "year": "2024"
+  },
   "next_poll_seconds": 10
 }
