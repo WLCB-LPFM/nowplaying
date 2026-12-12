@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T08:33:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T08:38:00-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Dreams",
-    "artist": "Van Halen",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Van_Halen_-_Dreams.jpg",
-    "started_at": "2026-12-12T14:33:17Z",
-    "duration_seconds": 294
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
