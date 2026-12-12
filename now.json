@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:38:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T19:41:07-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "grapevine",
-    "artist": "Margaux",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Margaux_-_Grapevine.jpg",
-    "started_at": "2026-12-12T01:38:11Z",
-    "duration_seconds": 183
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
