@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T09:03:09-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T09:07:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Love Walks In",
-    "artist": "Van Halen",
-    "album": "Love Walks In (2004 Remaster)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Van_Halen_-_Love_Walks_In.jpg",
-    "started_at": "2026-12-12T15:02:50Z",
-    "duration_seconds": 311
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
