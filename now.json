@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T11:13:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T11:18:07-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Love Shoulda Brought You Home",
-    "artist": "Toni Braxton",
-    "album": "Boomerang",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Toni_Braxton_-_Love_Shoulda_Brought_You_Home.jpg",
-    "started_at": "2026-12-12T17:13:15Z",
-    "duration_seconds": 297
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
