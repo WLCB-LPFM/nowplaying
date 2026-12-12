@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:27:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T19:28:12-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Lovin' in My Baby's Eyes",
+    "artist": "Taj Mahal",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Taj_Mahal_-_Lovin'_In_My_Baby's_Eyes.jpg",
+    "started_at": "2026-12-12T01:28:05Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
