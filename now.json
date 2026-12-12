@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T21:53:42-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T21:56:19-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Tell Mama (Edited Single)",
-    "artist": "Savoy Brown",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/s/Savoy_Brown.jpg",
-    "started_at": "2026-12-12T03:53:21Z",
-    "duration_seconds": 185
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
