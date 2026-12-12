@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:37:09-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T18:40:09-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Crazy 'Bout You Baby",
-    "artist": "Ike & Tina Turner",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Ike_&_Tina_Turner_-_Crazy_'bout_You_Baby.jpg",
-    "started_at": "2026-12-12T00:36:52Z",
-    "duration_seconds": 204
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
