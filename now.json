@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:37:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T19:38:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "album": "NOW That's What I Call Classic Soul",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Marvin_Gaye_-_I_Heard_It_Through_The_Grapevine.jpg",
+    "started_at": "2026-12-12T01:38:09Z",
+    "duration_seconds": 194
+  },
   "next_poll_seconds": 10
 }
