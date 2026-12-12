@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T11:44:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T11:48:01-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Heartbreak Hotel (feat. Faith Evans & Kelly Price)",
-    "artist": "Whitney Houston",
-    "album": "Japanese Singles Collection: Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/artists/w/Whitney_Houston.jpg",
-    "started_at": "2026-12-12T17:44:10Z",
-    "duration_seconds": 239
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
