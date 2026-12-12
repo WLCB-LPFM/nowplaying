@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:53:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T18:54:03-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Stronger Than That",
+    "artist": "Bahamas",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bahamas_-_Stronger_Than_That.jpg",
+    "started_at": "2026-12-12T00:53:53Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
