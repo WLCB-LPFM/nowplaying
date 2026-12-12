@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T17:08:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T17:08:15-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Karma Chameleon",
+    "artist": "Culture Club",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T23:08:12.1199587Z",
+    "duration_seconds": 238,
+    "year": "1983"
+  },
   "next_poll_seconds": 10
 }
