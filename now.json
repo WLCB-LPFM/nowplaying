@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:04:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T18:06:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Superfly (Single Mix)",
-    "artist": "Curtis Mayfield",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Curtis_Mayfield_-_Superfly_(Single_Mix).jpg",
-    "started_at": "2026-12-12T00:03:45Z",
-    "duration_seconds": 188
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
