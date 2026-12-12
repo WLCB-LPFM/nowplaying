@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T10:02:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T10:06:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Last Night (2016 Remaster)",
-    "artist": "The Traveling Wilburys",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Traveling_Wilburys.jpg",
-    "started_at": "2026-12-12T16:02:30Z",
-    "duration_seconds": 231
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
