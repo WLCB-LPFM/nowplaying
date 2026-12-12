@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T20:50:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-11T20:54:24-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "\u05e1\u05d8\u05e8\u05d5\u05de\u05d0\u05d4",
+    "artist": "Carakukly",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-12T02:54:02Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
