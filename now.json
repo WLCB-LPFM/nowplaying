@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T18:51:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T18:53:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Lover Girl",
-    "artist": "Laufey",
-    "album": "A Matter Of Time",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Laufey_-_Lover_Girl.jpg",
-    "started_at": "2026-12-12T00:50:57Z",
-    "duration_seconds": 164
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
