@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T06:57:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T07:02:18-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It's Tricky",
+    "artist": "Run D.M.C.",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-12T13:02:08.587369Z",
+    "duration_seconds": 182,
+    "year": "2021"
+  },
   "next_poll_seconds": 10
 }
