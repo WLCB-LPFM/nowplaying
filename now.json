@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T11:30:19-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T11:33:57-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Poor Georgie",
-    "artist": "MC Lyte",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mc_Lyte_-_Poor_Georgie.jpg",
-    "started_at": "2026-12-12T17:29:55Z",
-    "duration_seconds": 270
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
