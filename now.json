@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:51:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T19:55:09-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Living in the U.S.A.",
-    "artist": "Steve Miller Band",
-    "album": "Happy Birthday 1968",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Steve_Miller_Band_-_Living_In_The_U.s.a..jpg",
-    "started_at": "2026-12-12T01:51:13Z",
-    "duration_seconds": 245
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
