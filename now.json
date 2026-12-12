@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-12T00:06:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T00:08:34-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Just a-sittin' and a-rockin'",
+    "artist": "Art Tatum",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Art_Tatum_-_Just_A-sittin'_And_A-rockin'.jpg",
+    "started_at": "2026-12-12T06:08:23Z",
+    "duration_seconds": 239
+  },
   "next_poll_seconds": 10
 }
