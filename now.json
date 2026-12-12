@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:56:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T19:59:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Medicated Goo",
-    "artist": "Traffic",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Traffic_-_Medicated_Goo.jpg",
-    "started_at": "2026-12-12T01:56:22Z",
-    "duration_seconds": 217
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
