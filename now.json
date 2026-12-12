@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T02:19:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T02:19:16-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Body And Soul",
+    "artist": "Benny Goodman Trio",
+    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 2",
+    "artwork_url": "",
+    "started_at": "2026-12-12T08:19:13.4949307Z",
+    "duration_seconds": 198,
+    "year": "1997"
+  },
   "next_poll_seconds": 10
 }
