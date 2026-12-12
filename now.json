@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T01:07:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T01:08:33-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Nature Boy",
+    "artist": "Rony Verbiest",
+    "album": "The Best Jazz Audiophile Recommended, Volume 4",
+    "artwork_url": "",
+    "started_at": "2026-12-12T07:08:24.4988765Z",
+    "duration_seconds": 279,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
