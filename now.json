@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T19:20:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-11T19:23:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Hell",
-    "artist": "Squirrel Nut Zippers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Squirrel_Nut_Zippers_-_Hell.jpg",
-    "started_at": "2026-12-12T01:20:20Z",
-    "duration_seconds": 193
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
