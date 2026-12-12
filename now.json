@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T11:04:22-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T11:08:20-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Baby-Baby-Baby",
-    "artist": "TLC",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tlc_-_Baby-baby-baby.jpg",
-    "started_at": "2026-12-12T17:04:10Z",
-    "duration_seconds": 259
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
