@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-13T00:52:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T00:52:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Qasoor Ma Da Yar",
+    "artist": "Sami ullah Selaab",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Sami_Ullah_Selaab.jpg",
+    "started_at": "2026-12-13T06:52:15Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
