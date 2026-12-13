@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T20:24:42-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T20:28:37-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Hustlin'",
-    "artist": "Rick Ross",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rick_Ross_-_Hustlin'.jpg",
-    "started_at": "2026-12-13T02:24:29Z",
-    "duration_seconds": 254
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
