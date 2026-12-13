@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T07:04:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T07:04:57-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Danish Blues (1940)",
+    "artist": "Aagaard and his Swingers",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T13:04:52.1612711Z",
+    "duration_seconds": 158,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
