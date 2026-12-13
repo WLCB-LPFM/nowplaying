@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T08:15:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T08:15:55-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Boulder Buff",
+    "artist": "Glenn Miller and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T14:15:49.9502284Z",
+    "duration_seconds": 205,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
