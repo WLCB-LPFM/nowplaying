@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-13T04:07:56-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-13T04:11:32-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Danny Boy",
-    "artist": "Bob Rockwell Quartet",
-    "album": "Bob's Ben - A Salute to Ben Webster",
-    "artwork_url": "",
-    "started_at": "2026-12-13T10:07:53.0280033Z",
-    "duration_seconds": 226,
-    "year": "2004"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
