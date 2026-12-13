@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T02:07:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T02:08:14-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "So What",
+    "artist": "Miles Davis Sextet",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T08:08:05.6957094Z",
+    "duration_seconds": 548,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
