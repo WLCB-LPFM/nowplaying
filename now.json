@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T17:15:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T17:20:08-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Christmas I'll Be Steppin'",
-    "artist": "R. Kelly",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/R._Kelly_-_Christmas_I'll_Be_Steppin'.jpg",
-    "started_at": "2026-12-13T23:14:57Z",
-    "duration_seconds": 326
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
