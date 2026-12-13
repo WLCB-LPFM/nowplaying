@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T17:28:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T17:30:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "What Christmas Means To Me",
-    "artist": "Stevie Wonder",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stevie_Wonder_-_What_Christmas_Means_To_Me.jpg",
-    "started_at": "2026-12-13T23:27:57Z",
-    "duration_seconds": 151
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
