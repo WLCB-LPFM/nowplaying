@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T09:08:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T09:13:56-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Moonglow",
-    "artist": "Artie Shaw and His Orchestra",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Artie_Shaw_And_His_Orchestra_-_Moonglow.jpg",
-    "started_at": "2026-12-13T15:08:08Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
