@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T22:04:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T22:31:54-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Freedom Sound",
+    "artist": "The Jazz Crusaders",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Jazz_Crusaders_-_Freedom_Sound.jpg",
+    "started_at": "2026-12-13T04:31:43Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
