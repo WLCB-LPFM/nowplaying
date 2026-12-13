@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T17:34:38-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T17:37:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Santa Claus Go Straight to the Ghetto",
-    "artist": "James Brown",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/James_Brown_-_Santa_Claus_Go_Straight_To_The_Ghetto.jpg",
-    "started_at": "2026-12-13T23:34:31Z",
-    "duration_seconds": 182
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
