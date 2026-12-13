@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T19:41:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T19:41:38-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Just Can\u00b4t Get Enough",
+    "artist": "Depeche Mode",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T01:41:27.0051688Z",
+    "duration_seconds": 211,
+    "year": "2020"
+  },
   "next_poll_seconds": 10
 }
