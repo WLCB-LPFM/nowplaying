@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T23:25:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T23:25:57-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "File Under Purple",
+    "artist": "Peter Fuglsang Quartet",
+    "album": "The Best Jazz Audiophile Recommended, Volume 4",
+    "artwork_url": "",
+    "started_at": "2026-12-13T05:25:50.1971045Z",
+    "duration_seconds": 297,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
