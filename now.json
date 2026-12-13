@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T20:46:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T20:46:49-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "She Watch Channel Zero?!",
+    "artist": "Public Enemy",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Public_Enemy_-_She_Watch_Channel_Zero?!.jpg",
+    "started_at": "2026-12-13T02:46:40Z",
+    "duration_seconds": 229
+  },
   "next_poll_seconds": 10
 }
