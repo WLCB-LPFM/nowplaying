@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:47:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T21:51:26-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Slow Jam",
+    "artist": "Midnight Star",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Midnight_Star_-_Slow_Jam.jpg",
+    "started_at": "2026-12-13T03:51:19Z",
+    "duration_seconds": 258
+  },
   "next_poll_seconds": 10
 }
