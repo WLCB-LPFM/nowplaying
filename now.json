@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T19:22:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T19:22:49-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rhythm Nation",
+    "artist": "Janet Jackson",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T01:22:40.0764509Z",
+    "duration_seconds": 320,
+    "year": "1989"
+  },
   "next_poll_seconds": 10
 }
