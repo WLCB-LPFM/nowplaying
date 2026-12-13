@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T15:55:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T15:55:21-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Wave Song (1940)",
+    "artist": "John Ryan",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T21:55:14.2151419Z",
+    "duration_seconds": 145,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
