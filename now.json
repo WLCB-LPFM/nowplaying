@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T06:13:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T06:13:13-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Louisiana Purchase (1940)",
+    "artist": "Will Osborne and his Slide Music",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T12:13:06.1504549Z",
+    "duration_seconds": 183,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
