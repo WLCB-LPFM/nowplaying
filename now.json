@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-12T19:53:09-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-12T19:53:21-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Barbie Girl",
-    "artist": "Aqua",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-13T01:50:22.2069422Z",
-    "duration_seconds": 190,
-    "year": "2018"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
