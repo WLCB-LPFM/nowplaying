@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-12T19:29:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T19:30:20-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rapture",
+    "artist": "Blondie",
+    "album": "Complete Picture",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Blondie_-_Rapture.jpg",
+    "started_at": "2026-12-13T01:30:06.0683609Z",
+    "duration_seconds": 326,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
