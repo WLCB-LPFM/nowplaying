@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-12T18:27:37-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-12T18:27:50-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Rosanna",
-    "artist": "Toto",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-13T00:22:39.9451898Z",
-    "duration_seconds": 320,
-    "year": "1982"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
