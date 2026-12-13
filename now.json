@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T16:40:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T16:43:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "O Holy Night",
-    "artist": "John Legend",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Legend_-_O_Holy_Night.jpg",
-    "started_at": "2026-12-13T22:40:33Z",
-    "duration_seconds": 201
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
