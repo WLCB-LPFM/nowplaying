@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T16:15:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T16:17:19-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Let It Snow (feat. Brian McKnight) [Remastered 2024]",
-    "artist": "Boyz II Men",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/b/Boyz_Ii_Men.jpg",
-    "started_at": "2026-12-13T22:14:49Z",
-    "duration_seconds": 156
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
