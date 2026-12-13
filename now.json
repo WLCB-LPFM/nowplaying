@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T09:16:48-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T09:19:28-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Don't Get Around Much Anymore",
-    "artist": "The Ink Spots",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Ink_Spots_-_Don't_Get_Around_Much_Anymore.jpg",
-    "started_at": "2026-12-13T15:16:39Z",
-    "duration_seconds": 183
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
