@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T20:05:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T20:09:01-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "I Got the Hook-Up!",
-    "artist": "Master P",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Master_P_-_I_Got_The_Hook-up!.jpg",
-    "started_at": "2026-12-13T02:04:54Z",
-    "duration_seconds": 257
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
