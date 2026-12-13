@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T17:37:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T17:37:41-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "The Christmas Song (Merry Christmas To You)",
+    "artist": "Nat 'King' Cole",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nat_'king'_Cole_-_The_Christmas_Song_(Merry_Christmas_To_You).jpg",
+    "started_at": "2026-12-13T23:37:30Z",
+    "duration_seconds": 192
+  },
   "next_poll_seconds": 10
 }
