@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T15:05:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T15:05:15-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In My Own Quiet Way (1940)",
+    "artist": "The Ramblers; Don Lawrence",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T21:05:06.8243648Z",
+    "duration_seconds": 150,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
