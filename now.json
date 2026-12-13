@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T20:36:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T20:37:39-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "We Still Don't Trust You",
+    "artist": "Future, Metro Boomin & The Weeknd",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Future,_Metro_Boomin_&_The_Weeknd.jpg",
+    "started_at": "2026-12-13T02:37:26Z",
+    "duration_seconds": 253
+  },
   "next_poll_seconds": 10
 }
