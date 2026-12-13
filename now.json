@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T06:37:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T06:37:37-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "This Love of Mine",
+    "artist": "Blue Barron and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T12:37:30.4200428Z",
+    "duration_seconds": 176,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
