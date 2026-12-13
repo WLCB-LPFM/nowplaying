@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T20:12:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-12T20:19:05-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Dunn, Dunn",
+    "artist": "Shawty Lo",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shawty_Lo_-_Dunn,_Dunn.jpg",
+    "started_at": "2026-12-13T02:19:00Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
