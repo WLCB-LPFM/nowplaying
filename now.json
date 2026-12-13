@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T08:43:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T08:43:40-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It's the Last Time I Fall in Love (1940)",
+    "artist": "Harry James and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T14:43:28.4242467Z",
+    "duration_seconds": 173,
+    "year": "1940"
+  },
   "next_poll_seconds": 10
 }
