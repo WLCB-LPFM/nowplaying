@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T07:34:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T07:35:04-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Why Don't We Do This More Often",
+    "artist": "Blue Barron and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T13:35:03.6259948Z",
+    "duration_seconds": 147,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
