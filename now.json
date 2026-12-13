@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:18:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T21:22:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Can You Feel It",
-    "artist": "The Jacksons",
-    "album": "Keep Calm And Party All Night",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Jacksons_-_Can_You_Feel_It.jpg",
-    "started_at": "2026-12-13T03:18:17Z",
-    "duration_seconds": 244
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
