@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T05:37:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T05:37:59-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Organ Grinder\u2019s Swing",
+    "artist": "Jimmie Lunceford and His Orchestra",
+    "album": "The Big Band Era",
+    "artwork_url": "",
+    "started_at": "2026-12-13T11:37:53.6568955Z",
+    "duration_seconds": 153,
+    "year": "1995"
+  },
   "next_poll_seconds": 10
 }
