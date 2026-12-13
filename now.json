@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:55:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T21:59:14-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "I Wanna Get Next to You",
-    "artist": "Rose Royce",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rose_Royce_-_I_Wanna_Get_Next_To_You.jpg",
-    "started_at": "2026-12-13T03:55:25Z",
-    "duration_seconds": 238
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
