@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T12:27:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T12:32:10-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "14:00",
     "genre": "OTR"
   },
-  "track": null,
+  "track": {
+    "title": "Bonus Show #161: December 13, 2013",
+    "artist": "The Mike O'Meara Show",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Mike_O'meara_Show.jpg",
+    "started_at": "2026-12-13T18:31:53Z",
+    "duration_seconds": 4127
+  },
   "next_poll_seconds": 10
 }
