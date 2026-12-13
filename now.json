@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-13T01:25:28-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-13T01:27:55-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Windows",
-    "artist": "Jason Weber",
-    "album": "1st Avenue",
-    "artwork_url": "",
-    "started_at": "2026-12-13T07:25:26.2029839Z",
-    "duration_seconds": 154,
-    "year": "1996"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
