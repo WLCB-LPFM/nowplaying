@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T01:14:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T01:14:19-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "And I Love Her",
+    "artist": "Katrine Madsen",
+    "album": "Close to You",
+    "artwork_url": "",
+    "started_at": "2026-12-13T07:14:13.9543335Z",
+    "duration_seconds": 294,
+    "year": "2004"
+  },
   "next_poll_seconds": 10
 }
