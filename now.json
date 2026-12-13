@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T14:37:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T14:37:54-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Deep in the Heart of Texas",
+    "artist": "Clyde Lucas and his Orchestra",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-13T20:37:52.4834844Z",
+    "duration_seconds": 169,
+    "year": "1941"
+  },
   "next_poll_seconds": 10
 }
