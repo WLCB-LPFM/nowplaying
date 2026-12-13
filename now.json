@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-13T14:08:26-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-13T14:11:15-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Tangerine",
-    "artist": "Lang Thompson and his Orchestra",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-13T20:08:22.5387807Z",
-    "duration_seconds": 186,
-    "year": "1942"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
