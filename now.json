@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T21:43:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-12T21:47:30-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Portuguese Love",
-    "artist": "Teena Marie",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Teena_Marie_-_Portuguese_Love.jpg",
-    "started_at": "2026-12-13T03:43:50Z",
-    "duration_seconds": 227
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
