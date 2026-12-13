@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T12:25:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T12:25:19-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "14:00",
     "genre": "OTR"
   },
-  "track": null,
+  "track": {
+    "title": "Waltz",
+    "artist": "Kyosuke Himuro",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/k/Kyosuke_Himuro.jpg",
+    "started_at": "2026-12-13T18:21:19Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
