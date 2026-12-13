@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T16:17:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T16:23:55-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Santa Baby",
+    "artist": "Eartha Kitt",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Eartha_Kitt_-_Santa_Baby.jpg",
+    "started_at": "2026-12-13T22:23:51Z",
+    "duration_seconds": 206
+  },
   "next_poll_seconds": 10
 }
