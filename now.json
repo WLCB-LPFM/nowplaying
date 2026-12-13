@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T17:20:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T17:20:31-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "It's Christmas (All Over The World)",
+    "artist": "New Edition",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/New_Edition_-_It's_Christmas_(All_Over_The_World).jpg",
+    "started_at": "2026-12-13T23:20:20Z",
+    "duration_seconds": 258
+  },
   "next_poll_seconds": 10
 }
