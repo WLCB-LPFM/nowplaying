@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T16:44:04-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T16:47:37-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "I Want To Come Home For Christmas (Long Version)",
-    "artist": "Marvin Gaye",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Marvin_Gaye_-_I_Want_To_Come_Home_For_Christmas_(Long_Version).jpg",
-    "started_at": "2026-12-13T22:43:46Z",
-    "duration_seconds": 245
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
