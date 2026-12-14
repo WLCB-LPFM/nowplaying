@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-14T14:28:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T14:29:35-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Take Five",
+    "artist": "The Dave Brubeck Quartet",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Dave_Brubeck_Quartet_-_Take_Five.jpg",
+    "started_at": "2026-12-14T20:29:31Z",
+    "duration_seconds": 329
+  },
   "next_poll_seconds": 10
 }
