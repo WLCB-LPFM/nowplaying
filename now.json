@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T18:50:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T18:54:21-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Take What You Need",
+    "artist": "Steppenwolf",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Steppenwolf_-_Take_What_You_Need.jpg",
+    "started_at": "2026-12-14T00:54:08Z",
+    "duration_seconds": 209
+  },
   "next_poll_seconds": 10
 }
