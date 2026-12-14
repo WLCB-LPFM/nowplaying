@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T18:59:49-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T19:01:43-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Actor Out of Work",
-    "artist": "St. Vincent",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/St._Vincent_-_Actor_Out_Of_Work.jpg",
-    "started_at": "2026-12-14T00:59:43Z",
-    "duration_seconds": 135
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
