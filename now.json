@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-14T00:07:57-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-14T00:12:37-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Tomato Jam",
-    "artist": "Jason Weber",
-    "album": "1st Avenue",
-    "artwork_url": "",
-    "started_at": "2026-12-14T06:07:56.4980145Z",
-    "duration_seconds": 293,
-    "year": "1996"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
