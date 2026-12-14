@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T20:20:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T20:21:55-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Willie the Pimp (1987 Remix)",
+    "artist": "Frank Zappa",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Zappa_-_Willie_The_Pimp_(1987_Remix).jpg",
+    "started_at": "2026-12-14T02:21:40Z",
+    "duration_seconds": 557
+  },
   "next_poll_seconds": 10
 }
