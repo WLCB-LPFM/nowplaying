@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T08:51:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T08:53:21-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Mirrors (Radio Edit)",
+    "artist": "Justin Timberlake",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Justin_Timberlake_-_Mirrors_(Radio_Edit).jpg",
+    "started_at": "2026-12-14T14:53:09Z",
+    "duration_seconds": 277
+  },
   "next_poll_seconds": 10
 }
