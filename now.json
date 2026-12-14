@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T18:00:07-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T18:01:37-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": false,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mariah_Carey_-_All_I_Want_For_Christmas_Is_You.jpg",
-    "started_at": "2026-12-13T23:57:44Z",
-    "duration_seconds": 242
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
