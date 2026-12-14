@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T11:20:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T11:20:30-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Hold the Line (Single Version)",
+    "artist": "TOTO",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Toto_-_Hold_The_Line_(Single_Version).jpg",
+    "started_at": "2026-12-14T17:19:57Z",
+    "duration_seconds": 211
+  },
   "next_poll_seconds": 10
 }
