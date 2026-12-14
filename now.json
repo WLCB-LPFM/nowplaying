@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-14T14:05:24-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-14T14:05:36-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "New Sensation",
-    "artist": "INXS",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-14T20:02:08.8828308Z",
-    "duration_seconds": 217,
-    "year": "1987"
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
