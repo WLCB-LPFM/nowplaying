@@ -1,18 +1,9 @@
 {
-  "generated": "2026-12-13T20:56:32-06:00",
+  "generated": "2026-12-13T21:00:04-06:00",
   "source": "fallback",
-  "mode": "rebroadcast",
+  "mode": "music_block",
   "automation_on": true,
-  "show": {
-    "name": "Crossing Genres",
-    "hosts": [
-      "Pauly J."
-    ],
-    "automated": false,
-    "starts": "18:00",
-    "ends": "21:00",
-    "genre": "Variety"
-  },
+  "show": null,
   "track": null,
   "next_poll_seconds": 10
 }
