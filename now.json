@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-13T22:28:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T22:30:06-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hello Oscar",
+    "artist": "Ernest Ol\u00e1h Trio",
+    "album": "Cocktail Moods, Vol. 4",
+    "artwork_url": "",
+    "started_at": "2026-12-14T04:30:04.7204153Z",
+    "duration_seconds": 239,
+    "year": "2012"
+  },
   "next_poll_seconds": 10
 }
