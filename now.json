@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T18:46:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-13T18:46:51-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Tell Me",
+    "artist": "Groove Theory",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Groove_Theory_-_Tell_Me.jpg",
+    "started_at": "2026-12-14T00:46:38Z",
+    "duration_seconds": 236
+  },
   "next_poll_seconds": 10
 }
