@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T18:44:12-06:00",
-  "source": "autopost",
+  "generated": "2026-12-13T18:46:05-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Chequeless Reckless",
-    "artist": "Fontaines D.C.",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Fontaines_D.c._-_Chequeless_Reckless.jpg",
-    "started_at": "2026-12-14T00:43:58Z",
-    "duration_seconds": 136
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
