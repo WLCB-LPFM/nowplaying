@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-14T14:05:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T14:05:49-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It Wasn\u2019t Me",
+    "artist": "Shaggy \u29f8 Ricardo Ducent",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-14T20:05:46.678989Z",
+    "duration_seconds": 221,
+    "year": "2023"
+  },
   "next_poll_seconds": 10
 }
