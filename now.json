@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-14T15:12:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T15:13:10-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dancing in the Dark",
+    "artist": "Bruce Springsteen",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-14T21:12:58.927479Z",
+    "duration_seconds": 231,
+    "year": "1984"
+  },
   "next_poll_seconds": 10
 }
