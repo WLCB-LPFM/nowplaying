@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T10:55:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T10:55:24-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "11:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Let's Go Then",
+    "artist": "Tainsus",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/Tainsus.jpg",
+    "started_at": "2026-12-15T16:55:06Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
