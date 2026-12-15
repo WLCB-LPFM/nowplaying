@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T11:26:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T11:26:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Me, Myself & I",
+    "artist": "De La Soul",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/De_La_Soul_-_Me,_Myself_&_I.jpg",
+    "started_at": "2026-12-15T17:26:35Z",
+    "duration_seconds": 229
+  },
   "next_poll_seconds": 10
 }
