@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T17:35:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T17:36:29-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "album": "V (Deluxe)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Maroon_5_-_Sugar.jpg",
+    "started_at": "2026-12-15T23:36:27Z",
+    "duration_seconds": 322
+  },
   "next_poll_seconds": 10
 }
