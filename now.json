@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-14T18:05:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T18:05:35-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Wanna Sex You Up",
+    "artist": "Color Me Badd",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-15T00:05:28.2406474Z",
+    "duration_seconds": 226,
+    "year": "2020"
+  },
   "next_poll_seconds": 10
 }
