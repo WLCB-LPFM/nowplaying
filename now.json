@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T12:56:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T12:56:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Distance",
+    "artist": "CAKE",
+    "album": "Fashion Nugget",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cake_-_The_Distance.jpg",
+    "started_at": "2026-12-15T18:56:23Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
