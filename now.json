@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15T09:16:44-06:00",
+  "generated": "2026-12-15T09:19:45-06:00",
   "source": "autopost",
-  "mode": "rebroadcast",
-  "automation_on": true,
+  "mode": "live",
+  "automation_on": false,
   "show": {
     "name": "Rock of Ages",
     "hosts": [
@@ -14,12 +14,12 @@
     "genre": "Rock and Roll"
   },
   "track": {
-    "title": "Dulces Sue\u00f1os (M\u00fasica para Dormir)",
-    "artist": "Meditation Relaxation Club",
+    "title": "Slow An' Easy (UK Mix  feat.  2019 Remaster)",
+    "artist": "Whitesnake",
     "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-15T15:16:36Z",
-    "duration_seconds": null
+    "artwork_url": "https://cdn.autopo.st/images/artists/w/Whitesnake.jpg",
+    "started_at": "2026-12-15T15:19:28Z",
+    "duration_seconds": 361
   },
   "next_poll_seconds": 10
 }
