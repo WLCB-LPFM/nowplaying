@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-15T01:37:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T01:38:21-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In a Mellotone",
+    "artist": "Duke Ellington and His Famous Orchestra",
+    "album": "Giants of Jazz - Duke Ellington",
+    "artwork_url": "",
+    "started_at": "2026-12-15T07:38:10.7031169Z",
+    "duration_seconds": 191,
+    "year": "1980"
+  },
   "next_poll_seconds": 10
 }
