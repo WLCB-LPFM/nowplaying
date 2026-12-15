@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T16:14:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T16:15:13-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Boom Boom Pow",
+    "artist": "Black Eyed Peas",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Black_Eyed_Peas_-_Boom_Boom_Pow.jpg",
+    "started_at": "2026-12-15T22:15:03Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
