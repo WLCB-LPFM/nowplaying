@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-15T00:52:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T00:52:57-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "East St. Louis Toodle-Oo",
+    "artist": "Duke Ellington and His Orchestra",
+    "album": "The Chronological Classics: Duke Ellington and His Orchestra 1927-1928",
+    "artwork_url": "",
+    "started_at": "2026-12-15T06:52:54.8343778Z",
+    "duration_seconds": 212,
+    "year": "1990"
+  },
   "next_poll_seconds": 10
 }
