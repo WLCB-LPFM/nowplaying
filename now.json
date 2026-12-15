@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T16:10:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T16:11:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Photograph",
+    "artist": "Def Leppard",
+    "album": "Pyromania",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Def_Leppard_-_Photograph.jpg",
+    "started_at": "2026-12-15T22:10:49Z",
+    "duration_seconds": 223
+  },
   "next_poll_seconds": 10
 }
