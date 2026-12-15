@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-15T01:15:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T01:15:17-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Koko",
+    "artist": "Charlie Parker\u2019s Ree Boppers",
+    "album": "Boss Bird!",
+    "artwork_url": "",
+    "started_at": "2026-12-15T07:15:14.9876757Z",
+    "duration_seconds": 169,
+    "year": "1998"
+  },
   "next_poll_seconds": 10
 }
