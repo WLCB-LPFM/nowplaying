@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T10:37:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T10:38:11-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "11:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Man On the Silver Mountain",
+    "artist": "Rainbow",
+    "album": "Ritchie Blackmore's Rainbow",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rainbow_-_Man_On_The_Silver_Mountain.jpg",
+    "started_at": "2026-12-15T16:38:02Z",
+    "duration_seconds": 280
+  },
   "next_poll_seconds": 10
 }
