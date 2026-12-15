@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-15T06:26:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T06:30:16-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Call Me",
+    "artist": "Blondie",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-15T12:30:07.51478Z",
+    "duration_seconds": 130,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
