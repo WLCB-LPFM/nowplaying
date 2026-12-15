@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T20:20:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T20:55:26-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Laguna Dreams",
+    "artist": "D.S.O.Factory",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-15T02:55:18Z",
+    "duration_seconds": 155
+  },
   "next_poll_seconds": 10
 }
