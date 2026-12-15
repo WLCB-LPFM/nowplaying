@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T22:57:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-14T23:00:24-06:00",
+  "source": "fallback",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "24:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Searchlight",
-    "artist": "Shinedown",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shinedown_-_Searchlight.jpg",
-    "started_at": "2026-12-15T04:57:02Z",
-    "duration_seconds": 214
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
