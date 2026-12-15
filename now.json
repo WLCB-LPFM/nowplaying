@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T17:30:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T17:32:23-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Jump (For My Love)",
+    "artist": "The Pointer Sisters",
+    "album": "Break Out (1984 Version)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Pointer_Sisters_-_Jump_(For_My_Love).jpg",
+    "started_at": "2026-12-15T23:32:17Z",
+    "duration_seconds": 222
+  },
   "next_poll_seconds": 10
 }
