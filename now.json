@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-14T18:37:21-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-14T18:37:34-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Boombastic",
-    "artist": "Shaggy",
-    "album": "",
-    "artwork_url": "",
-    "started_at": "2026-12-15T00:33:51.4543033Z",
-    "duration_seconds": 225,
-    "year": ""
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
