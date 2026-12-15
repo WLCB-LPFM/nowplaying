@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T14:25:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T14:25:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "O.P.P",
+    "artist": "Naughty By Nature",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Naughty_By_Nature_-_O.p.p.jpg",
+    "started_at": "2026-12-15T20:25:40Z",
+    "duration_seconds": 271
+  },
   "next_poll_seconds": 10
 }
