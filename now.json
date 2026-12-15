@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T12:51:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T12:52:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Things Can Only Get Better",
+    "artist": "Howard Jones",
+    "album": "Best Of",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Howard_Jones_-_Things_Can_Only_Get_Better.jpg",
+    "started_at": "2026-12-15T18:52:32Z",
+    "duration_seconds": 235
+  },
   "next_poll_seconds": 10
 }
