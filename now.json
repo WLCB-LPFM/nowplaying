@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-15T05:21:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T05:23:00-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Feel like Makin' Love",
+    "artist": "Joachim Bergstrom",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-15T11:22:57.0061777Z",
+    "duration_seconds": 303,
+    "year": ""
+  },
   "next_poll_seconds": 10
 }
