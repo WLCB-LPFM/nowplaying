@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T21:16:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T21:20:30-06:00",
+  "source": "autopost",
   "mode": "rebroadcast",
   "automation_on": true,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Await",
+    "artist": "A.Nostalgist",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/A.nostalgist.jpg",
+    "started_at": "2026-12-15T03:20:23Z",
+    "duration_seconds": 337
+  },
   "next_poll_seconds": 10
 }
