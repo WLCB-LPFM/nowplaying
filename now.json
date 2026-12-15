@@ -1,17 +1,9 @@
 {
-  "generated": "2026-12-15T00:44:39-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-15T00:49:20-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": {
-    "title": "Fiesta",
-    "artist": "Jason Weber",
-    "album": "1996",
-    "artwork_url": "",
-    "started_at": "2026-12-15T06:44:34.1438691Z",
-    "duration_seconds": 296,
-    "year": ""
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
