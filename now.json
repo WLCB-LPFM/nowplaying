@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-15T00:37:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T00:38:03-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Be That Way",
+    "artist": "Delicatessen",
+    "album": "My Baby Just Cares for Me",
+    "artwork_url": "",
+    "started_at": "2026-12-15T06:37:57.3454061Z",
+    "duration_seconds": 218,
+    "year": "2008"
+  },
   "next_poll_seconds": 10
 }
