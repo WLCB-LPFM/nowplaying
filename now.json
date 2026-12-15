@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-15T01:53:06-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-15T01:55:43-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
     "title": "Parker's Mood",
-    "artist": "Charlie Parker All Stars",
-    "album": "Les Triomphes du jazz",
-    "artwork_url": "",
-    "started_at": "2026-12-15T07:52:52.0928427Z",
-    "duration_seconds": 175,
-    "year": "2000"
+    "artist": "Charlie Parker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Charlie_Parker_-_Parker's_Mood.jpg",
+    "started_at": "2026-12-15T07:53:28Z",
+    "duration_seconds": 184
   },
   "next_poll_seconds": 10
 }
