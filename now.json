@@ -1,9 +1,17 @@
 {
-  "generated": "2026-12-14T18:24:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-14T18:25:20-06:00",
+  "source": "playitlive",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It's Still Rock And Roll To Me",
+    "artist": "Billy Joel",
+    "album": "",
+    "artwork_url": "",
+    "started_at": "2026-12-15T00:25:09.6204507Z",
+    "duration_seconds": 171,
+    "year": "2013"
+  },
   "next_poll_seconds": 10
 }
