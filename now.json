@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T13:11:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T13:12:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Omg (feat. will.i.am)",
+    "artist": "USHER",
+    "album": "Raymond v Raymond (Expanded Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/u/Usher_-_Omg_(Feat._Will.i.am).jpg",
+    "started_at": "2026-12-15T19:12:05Z",
+    "duration_seconds": 123
+  },
   "next_poll_seconds": 10
 }
