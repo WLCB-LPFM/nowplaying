@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T17:16:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T17:17:36-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "This Is How We Do It",
+    "artist": "Montell Jordan",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Montell_Jordan_-_This_Is_How_We_Do_It.jpg",
+    "started_at": "2026-12-15T23:17:31Z",
+    "duration_seconds": 277
+  },
   "next_poll_seconds": 10
 }
