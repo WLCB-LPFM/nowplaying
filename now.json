@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T16:48:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T16:48:43-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It Takes Two",
+    "artist": "Rob Base & DJ EZ Rock",
+    "album": "It Takes Two",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rob_Base_&_Dj_Ez_Rock_-_It_Takes_Two.jpg",
+    "started_at": "2026-12-15T22:48:24Z",
+    "duration_seconds": 276
+  },
   "next_poll_seconds": 10
 }
