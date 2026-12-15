@@ -1,17 +1,16 @@
 {
-  "generated": "2026-12-15T02:17:50-06:00",
-  "source": "playitlive",
+  "generated": "2026-12-15T02:21:46-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": true,
   "show": null,
   "track": {
     "title": "Blue Horizon",
-    "artist": "Sidney Bechet And His Blue Note Jazz Men",
-    "album": "The Smithsonian Collection Of Classic Jazz, Vol. 1",
-    "artwork_url": "",
-    "started_at": "2026-12-15T08:17:42.6922749Z",
-    "duration_seconds": 258,
-    "year": "1997"
+    "artist": "Sidney Bechet",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sidney_Bechet_-_Blue_Horizon.jpg",
+    "started_at": "2026-12-15T08:18:07Z",
+    "duration_seconds": 266
   },
   "next_poll_seconds": 10
 }
