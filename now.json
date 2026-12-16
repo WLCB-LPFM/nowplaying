@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T04:12:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T04:12:46-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Early Autumn (feat. The Marty Paich Orchestra)",
+    "artist": "Anita O'Day",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Anita_O'day.jpg",
+    "started_at": "2026-12-16T10:12:12Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
