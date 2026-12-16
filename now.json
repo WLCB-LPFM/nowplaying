@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T04:05:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T04:06:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Our Spanish Love Song",
+    "artist": "Pat Metheny & Charlie Haden",
+    "album": "Beyond The Missouri Sky",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Pat_Metheny_&_Charlie_Haden.jpg",
+    "started_at": "2026-12-16T10:06:34Z",
+    "duration_seconds": 342
+  },
   "next_poll_seconds": 10
 }
