@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:51:44-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T22:54:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Such a Night",
-    "artist": "Dr John",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dr_John_-_Such_A_Night.jpg",
-    "started_at": "2026-12-16T04:51:39Z",
-    "duration_seconds": 182
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
