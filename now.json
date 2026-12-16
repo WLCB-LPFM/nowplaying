@@ -1,9 +1,25 @@
 {
-  "generated": "2026-12-15T19:58:30-06:00",
-  "source": "fallback",
-  "mode": "music_block",
+  "generated": "2026-12-15T20:00:13-06:00",
+  "source": "autopost",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
-  "track": null,
+  "show": {
+    "name": "Classic Tuesdays with Ted",
+    "hosts": [
+      "Ted Runnels"
+    ],
+    "automated": false,
+    "starts": "20:00",
+    "ends": "23:00",
+    "genre": "Funk"
+  },
+  "track": {
+    "title": "Rock Me",
+    "artist": "Great White",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Great_White_-_Rock_Me.jpg",
+    "started_at": "2026-12-16T01:59:59Z",
+    "duration_seconds": 438
+  },
   "next_poll_seconds": 10
 }
