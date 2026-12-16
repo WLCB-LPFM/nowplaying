@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T00:06:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T00:07:26-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Flightless Bird, American Mouth",
+    "artist": "Iron & Wine",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/i/Iron_&_Wine.jpg",
+    "started_at": "2026-12-16T06:07:12Z",
+    "duration_seconds": 242
+  },
   "next_poll_seconds": 10
 }
