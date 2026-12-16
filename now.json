@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:24:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T07:26:48-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cyndi_Lauper_-_Girls_Just_Want_To_Have_Fun.jpg",
+    "started_at": "2026-12-16T13:26:41Z",
+    "duration_seconds": 238
+  },
   "next_poll_seconds": 10
 }
