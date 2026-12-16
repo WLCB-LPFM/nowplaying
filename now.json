@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T13:41:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T13:56:44-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Floating Layer",
+    "artist": "kondratenko",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-16T19:56:34Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
