@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T08:53:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T08:55:26-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "album": "The Ultimate Fan Extras Collection",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Jackson_-_Billie_Jean.jpg",
+    "started_at": "2026-12-16T14:55:19Z",
+    "duration_seconds": 380
+  },
   "next_poll_seconds": 10
 }
