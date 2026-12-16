@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:55:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T09:56:20-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Round Here",
+    "artist": "Counting Crows",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Counting_Crows_-_Round_Here.jpg",
+    "started_at": "2026-12-16T15:56:13Z",
+    "duration_seconds": 332
+  },
   "next_poll_seconds": 10
 }
