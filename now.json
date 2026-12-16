@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T16:01:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T16:02:23-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "All Night Long (All Night)",
+    "artist": "Lionel Richie",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lionel_Richie_-_All_Night_Long_(All_Night).jpg",
+    "started_at": "2026-12-16T22:02:13Z",
+    "duration_seconds": 383
+  },
   "next_poll_seconds": 10
 }
