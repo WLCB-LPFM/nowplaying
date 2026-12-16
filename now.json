@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:40:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T21:49:45-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Bailando Amor",
+    "artist": "NY Latino Lounge Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Ny_Latino_Lounge_Band_-_Bailando_Amor.jpg",
+    "started_at": "2026-12-16T03:49:33Z",
+    "duration_seconds": 194
+  },
   "next_poll_seconds": 10
 }
