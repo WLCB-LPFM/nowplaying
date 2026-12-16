@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T20:55:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T20:56:35-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Avenida Del Mar (feat. Bill Heller, Gary Grant, Jerry Hey & Bill Reichenbach)",
+    "artist": "The Rippingtons",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Rippingtons.jpg",
+    "started_at": "2026-12-16T02:56:14Z",
+    "duration_seconds": 316
+  },
   "next_poll_seconds": 10
 }
