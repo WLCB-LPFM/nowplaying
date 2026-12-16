@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T20:23:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T20:25:10-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Walkin' the Dog",
+    "artist": "Aerosmith",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aerosmith_-_Walkin'_The_Dog.jpg",
+    "started_at": "2026-12-16T02:25:02Z",
+    "duration_seconds": 194
+  },
   "next_poll_seconds": 10
 }
