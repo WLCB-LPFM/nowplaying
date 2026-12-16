@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:28:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T22:28:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Liquid Soul (Lovers Remix)",
-    "artist": "Chris Standring",
-    "album": "The Lovers Remix Collection",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chris_Standring_-_Liquid_Soul_(Lovers_Remix).jpg",
-    "started_at": "2026-12-16T04:27:55Z",
-    "duration_seconds": 372
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
