@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T18:48:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T18:49:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "To Love Somebody",
+    "artist": "Lizz Wright",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lizz_Wright_-_To_Love_Somebody.jpg",
+    "started_at": "2026-12-16T00:48:59Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
