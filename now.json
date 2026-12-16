@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T01:12:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T01:12:46-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ready for Love",
+    "artist": "India.Arie",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/India.arie_-_Ready_For_Love.jpg",
+    "started_at": "2026-12-16T07:12:41Z",
+    "duration_seconds": 269
+  },
   "next_poll_seconds": 10
 }
