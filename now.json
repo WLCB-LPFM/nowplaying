@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T00:22:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T00:23:44-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Audrey",
+    "artist": "Dave Brubeck",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dave_Brubeck_-_Audrey.jpg",
+    "started_at": "2026-12-16T06:23:28Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
