@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T18:18:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T18:21:35-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Blower's Daughter",
+    "artist": "Damien Rice",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Damien_Rice_-_The_Blower's_Daughter.jpg",
+    "started_at": "2026-12-16T00:21:06Z",
+    "duration_seconds": 284
+  },
   "next_poll_seconds": 10
 }
