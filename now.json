@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T11:36:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T11:40:38-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Red Skies (Alternate Version)",
+    "artist": "The Fixx",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Fixx_-_Red_Skies_(Alternate_Version).jpg",
+    "started_at": "2026-12-16T17:40:13Z",
+    "duration_seconds": 274
+  },
   "next_poll_seconds": 10
 }
