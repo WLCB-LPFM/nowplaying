@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:28:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T22:30:53-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "The Shape I'm In",
+    "artist": "The Band",
+    "album": "Best Of The Band",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Band_-_The_Shape_I'm_In.jpg",
+    "started_at": "2026-12-16T04:30:42Z",
+    "duration_seconds": 242
+  },
   "next_poll_seconds": 10
 }
