@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T11:45:11-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T11:48:03-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Sweet",
-    "artist": "Fox On The Run",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Fox_On_The_Run_-_Sweet.jpg",
-    "started_at": "2026-12-16T17:44:52Z",
-    "duration_seconds": 205
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
