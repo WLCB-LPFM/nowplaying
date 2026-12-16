@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T18:35:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T18:37:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Don't Know Why",
+    "artist": "Shawn Colvin",
+    "album": "Touched By an Angel - The Album",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shawn_Colvin_-_I_Don't_Know_Why.jpg",
+    "started_at": "2026-12-16T00:37:29Z",
+    "duration_seconds": 224
+  },
   "next_poll_seconds": 10
 }
