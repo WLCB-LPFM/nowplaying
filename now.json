@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:05:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T09:17:11-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Sympathy for the Devil",
+    "artist": "Billy Branch",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Billy_Branch_-_Sympathy_For_The_Devil.jpg",
+    "started_at": "2026-12-16T15:17:08Z",
+    "duration_seconds": 356
+  },
   "next_poll_seconds": 10
 }
