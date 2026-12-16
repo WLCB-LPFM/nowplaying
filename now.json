@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T12:50:42-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T13:01:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Home",
-    "artist": "Through The Source",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-16T18:50:05Z",
-    "duration_seconds": 671
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
