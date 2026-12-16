@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T11:52:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T11:53:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "You Can't Kill Rock and Roll",
+    "artist": "Ozzy Osbourne",
+    "album": "Diary Of A Madman",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/o/Ozzy_Osbourne_-_You_Can't_Kill_Rock_And_Roll.jpg",
+    "started_at": "2026-12-16T17:52:38Z",
+    "duration_seconds": 420
+  },
   "next_poll_seconds": 10
 }
