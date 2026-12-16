@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:05:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T21:06:22-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "The Logical Song (Remastered 2026)",
+    "artist": "Supertramp",
+    "album": "Summer In The 70s",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Supertramp.jpg",
+    "started_at": "2026-12-16T03:05:50Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
