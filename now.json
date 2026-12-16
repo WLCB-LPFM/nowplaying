@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-16T04:15:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T04:19:46-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Train in the Distance",
-    "artist": "Paul Simon",
-    "album": "The Essential Paul Simon",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Simon_-_Train_In_The_Distance.jpg",
-    "started_at": "2026-12-16T10:15:23Z",
-    "duration_seconds": 262
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
