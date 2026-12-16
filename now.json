@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T00:45:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T00:51:11-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "When a Man Loves a Woman",
+    "artist": "Percy Sledge",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Percy_Sledge_-_When_A_Man_Loves_A_Woman.jpg",
+    "started_at": "2026-12-16T06:51:06Z",
+    "duration_seconds": 219
+  },
   "next_poll_seconds": 10
 }
