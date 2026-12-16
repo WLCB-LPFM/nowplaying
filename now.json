@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T10:45:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T10:52:09-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "I Wouldn't Want to Be Like You (Live)",
+    "artist": "The Alan Parsons Symphonic Project",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Alan_Parsons_Symphonic_Project.jpg",
+    "started_at": "2026-12-16T16:51:53Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
