@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:35:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T22:41:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "It Makes No Difference",
-    "artist": "The Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Band_-_It_Makes_No_Difference.jpg",
-    "started_at": "2026-12-16T04:34:41Z",
-    "duration_seconds": 411
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
