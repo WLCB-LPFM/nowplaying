@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:27:43-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T09:31:19-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Turn to Stone (Live at Wembley Stadium)",
-    "artist": "Jeff Lynne's ELO",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jeff_Lynne's_Elo.jpg",
-    "started_at": "2026-12-16T15:27:21Z",
-    "duration_seconds": 241
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
