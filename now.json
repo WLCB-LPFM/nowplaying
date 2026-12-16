@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T17:26:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T17:26:57-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ooops Up (7' Edit)",
+    "artist": "Snap!",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Snap!.jpg",
+    "started_at": "2026-12-16T23:26:10Z",
+    "duration_seconds": 247
+  },
   "next_poll_seconds": 10
 }
