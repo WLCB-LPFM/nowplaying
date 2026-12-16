@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T20:41:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T20:47:23-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "I'm a King Bee (Live)",
-    "artist": "Frank Marino & Mahogany Rush",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frank_Marino_&_Mahogany_Rush.jpg",
-    "started_at": "2026-12-16T02:41:28Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
