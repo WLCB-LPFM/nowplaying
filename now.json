@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:00:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T07:00:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Give It Away",
-    "artist": "Red Hot Chili Peppers",
-    "album": "Give It Away",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Red_Hot_Chili_Peppers_-_Give_It_Away.jpg",
-    "started_at": "2026-12-16T12:55:42Z",
-    "duration_seconds": 283
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
