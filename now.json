@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T08:36:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T08:36:29-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Venus",
+    "artist": "Bananarama",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bananarama_-_Venus.jpg",
+    "started_at": "2026-12-16T14:36:19Z",
+    "duration_seconds": 229
+  },
   "next_poll_seconds": 10
 }
