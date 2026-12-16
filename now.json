@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T03:09:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T03:09:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "'Main Stuff': Track 4",
+    "artist": "Mister Modo & Ugly Mac Beer",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Mister_Modo_&_Ugly_Mac_Beer.jpg",
+    "started_at": "2026-12-16T09:09:36Z",
+    "duration_seconds": 162
+  },
   "next_poll_seconds": 10
 }
