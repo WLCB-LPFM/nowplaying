@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T00:13:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T00:15:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Love Me Like A River Does",
+    "artist": "Melody Gardot",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Melody_Gardot_-_Love_Me_Like_A_River_Does.jpg",
+    "started_at": "2026-12-16T06:14:45Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
