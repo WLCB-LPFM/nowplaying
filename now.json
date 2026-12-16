@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T10:38:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T10:41:52-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Like No Other Night",
-    "artist": "38 Special",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/3/38_Special_-_Like_No_Other_Night.jpg",
-    "started_at": "2026-12-16T16:38:07Z",
-    "duration_seconds": 238
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
