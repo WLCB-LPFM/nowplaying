@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T01:35:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T01:39:58-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "That Old Feeling",
+    "artist": "Louis Armstrong & Oscar Peterson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/l/Louis_Armstrong_&_Oscar_Peterson.jpg",
+    "started_at": "2026-12-16T07:39:47Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
