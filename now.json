@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T15:20:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T15:20:31-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "One Week (Pull's Break Remix)",
+    "artist": "Barenaked Ladies",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Barenaked_Ladies_-_One_Week_(Pull's_Break_Remix).jpg",
+    "started_at": "2026-12-16T21:20:23Z",
+    "duration_seconds": 204
+  },
   "next_poll_seconds": 10
 }
