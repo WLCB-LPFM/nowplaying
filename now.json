@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:41:27-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T09:46:00-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Gold Dust Woman (feat. Mick Fleetwood & Stevie Nicks) [Live]",
-    "artist": "Bob Welch",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bob_Welch.jpg",
-    "started_at": "2026-12-16T15:41:15Z",
-    "duration_seconds": 296
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
