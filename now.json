@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T16:22:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T16:23:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Get Down Tonight",
+    "artist": "KC and the Sunshine Band",
+    "album": "Funk the Disco - Ministry of Sound",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kc_And_The_Sunshine_Band_-_Get_Down_Tonight.jpg",
+    "started_at": "2026-12-16T22:23:27Z",
+    "duration_seconds": 190
+  },
   "next_poll_seconds": 10
 }
