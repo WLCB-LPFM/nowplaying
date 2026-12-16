@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T15:03:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T15:05:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You Make My Dreams (Live)",
+    "artist": "Daryl Hall & John Oates",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Daryl_Hall_&_John_Oates.jpg",
+    "started_at": "2026-12-16T21:04:57Z",
+    "duration_seconds": 219
+  },
   "next_poll_seconds": 10
 }
