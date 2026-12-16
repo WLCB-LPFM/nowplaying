@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:11:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T07:12:39-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Let's Go Crazy",
+    "artist": "Prince & The Revolution",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Prince_&_The_Revolution_-_Let's_Go_Crazy.jpg",
+    "started_at": "2026-12-16T13:12:37Z",
+    "duration_seconds": 279
+  },
   "next_poll_seconds": 10
 }
