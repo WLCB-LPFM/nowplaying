@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T13:34:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T13:41:31-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Rhapsody In Blue",
-    "artist": "Gordon Goodwin's Big Phat Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gordon_Goodwin's_Big_Phat_Band_-_Rhapsody_In_Blue.jpg",
-    "started_at": "2026-12-16T19:34:42Z",
-    "duration_seconds": 419
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
