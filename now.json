@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T18:06:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T18:07:00-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You're Gonna Make Me Lonesome When You Go",
+    "artist": "Madeleine Peyroux",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Madeleine_Peyroux_-_You're_Gonna_Make_Me_Lonesome_When_You_Go.jpg",
+    "started_at": "2026-12-16T00:06:48Z",
+    "duration_seconds": 208
+  },
   "next_poll_seconds": 10
 }
