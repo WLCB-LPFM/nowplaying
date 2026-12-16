@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T16:55:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T16:56:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Runnin' Down a Dream",
+    "artist": "Tom Petty",
+    "album": "Full Moon Fever",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tom_Petty_-_Runnin'_Down_A_Dream.jpg",
+    "started_at": "2026-12-16T22:55:59Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
