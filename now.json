@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:19:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T21:20:14-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Child Of Vision (Remastered 2026)",
+    "artist": "Supertramp",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Supertramp.jpg",
+    "started_at": "2026-12-16T03:19:58Z",
+    "duration_seconds": 222
+  },
   "next_poll_seconds": 10
 }
