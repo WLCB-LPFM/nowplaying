@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:34:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T21:40:04-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Death Letter Blues",
-    "artist": "Son House",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Son_House_-_Death_Letter_Blues.jpg",
-    "started_at": "2026-12-16T03:34:16Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
