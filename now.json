@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:54:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T22:56:16-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "2.65",
+    "artist": "Greg Koch",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Greg_Koch_-_2.65.jpg",
+    "started_at": "2026-12-16T04:55:48Z",
+    "duration_seconds": 335
+  },
   "next_poll_seconds": 10
 }
