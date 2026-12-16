@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T09:46:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T09:46:44-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Better Be Good To Me",
+    "artist": "Brett Jens",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-16T15:46:33Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
