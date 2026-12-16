@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-15T19:53:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T19:54:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hummingbird",
+    "artist": "B.B. King",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/B.b._King_-_Hummingbird.jpg",
+    "started_at": "2026-12-16T01:53:59Z",
+    "duration_seconds": 279
+  },
   "next_poll_seconds": 10
 }
