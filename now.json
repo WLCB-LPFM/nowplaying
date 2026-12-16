@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T22:41:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T22:42:12-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Who Do You Love",
+    "artist": "The Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Band_-_Who_Do_You_Love.jpg",
+    "started_at": "2026-12-16T04:41:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
