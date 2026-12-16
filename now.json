@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:51:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T21:56:47-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Highway Star (Live) [1998 Remaster]",
-    "artist": "Deep Purple",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/d/Deep_Purple.jpg",
-    "started_at": "2026-12-16T03:50:56Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
