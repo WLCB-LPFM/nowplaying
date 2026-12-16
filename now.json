@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T06:51:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T06:52:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "album": "Make It Big",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Wham!_-_Wake_Me_Up_Before_You_Go-go.jpg",
+    "started_at": "2026-12-16T12:52:00Z",
+    "duration_seconds": 202
+  },
   "next_poll_seconds": 10
 }
