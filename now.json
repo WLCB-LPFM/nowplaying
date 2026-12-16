@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T20:21:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-15T20:23:42-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Mama Kin",
-    "artist": "Aerosmith",
-    "album": "Aerosmith",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aerosmith_-_Mama_Kin.jpg",
-    "started_at": "2026-12-16T02:20:37Z",
-    "duration_seconds": 192
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
