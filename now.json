@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T10:21:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T10:24:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Long Train Runnin' (2016 Remastered)",
-    "artist": "The Doobie Brothers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Doobie_Brothers_-_Long_Train_Runnin'_(2016_Remastered).jpg",
-    "started_at": "2026-12-16T16:21:24Z",
-    "duration_seconds": 207
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
