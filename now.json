@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T02:34:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T02:34:56-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Song for You",
+    "artist": "Donny Hathaway",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Donny_Hathaway_-_A_Song_For_You.jpg",
+    "started_at": "2026-12-16T08:34:43Z",
+    "duration_seconds": 325
+  },
   "next_poll_seconds": 10
 }
