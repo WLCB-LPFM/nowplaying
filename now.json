@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:17:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T07:20:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Put Your Hands Where My Eyes Could See",
+    "artist": "Busta Rhymes",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Busta_Rhymes_-_Put_Your_Hands_Where_My_Eyes_Could_See.jpg",
+    "started_at": "2026-12-16T13:18:52Z",
+    "duration_seconds": 194
+  },
   "next_poll_seconds": 10
 }
