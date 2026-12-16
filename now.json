@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T21:56:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-15T21:57:46-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Space Boogie",
+    "artist": "Jeff Beck",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jeff_Beck_-_Space_Boogie.jpg",
+    "started_at": "2026-12-16T03:57:41Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
