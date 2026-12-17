@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T16:51:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T16:52:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Any Way You Want It (2024 Remaster)",
+    "artist": "Journey",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Journey.jpg",
+    "started_at": "2026-12-17T22:52:17Z",
+    "duration_seconds": 204
+  },
   "next_poll_seconds": 10
 }
