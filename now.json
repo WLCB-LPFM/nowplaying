@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T19:27:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T19:30:52-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "St. Elmo's Fire",
-    "artist": "John Parr",
-    "album": "The Very Best of The Breeze Playlist 2017",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Parr_-_St._Elmo's_Fire.jpg",
-    "started_at": "2026-12-17T01:26:53Z",
-    "duration_seconds": 252
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
