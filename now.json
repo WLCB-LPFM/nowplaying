@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T08:21:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T08:22:33-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Whoomp! There It Is (Radio Edit)",
+    "artist": "Tag Team",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tag_Team_-_Whoomp!_There_It_Is_(Radio_Edit).jpg",
+    "started_at": "2026-12-17T14:22:31Z",
+    "duration_seconds": 272
+  },
   "next_poll_seconds": 10
 }
