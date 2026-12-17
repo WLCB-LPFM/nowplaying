@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T08:12:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T08:13:26-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Shake Your Body (Down To the Ground)",
+    "artist": "The Jacksons",
+    "album": "The Best Of Disco",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Jacksons_-_Shake_Your_Body_(Down_To_The_Ground).jpg",
+    "started_at": "2026-12-17T14:13:06Z",
+    "duration_seconds": 224
+  },
   "next_poll_seconds": 10
 }
