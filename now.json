@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T01:58:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T01:59:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Take Five",
+    "artist": "Dave Brubeck",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dave_Brubeck_-_Take_Five.jpg",
+    "started_at": "2026-12-17T07:59:49Z",
+    "duration_seconds": 324
+  },
   "next_poll_seconds": 10
 }
