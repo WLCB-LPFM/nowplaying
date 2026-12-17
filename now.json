@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T10:09:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T10:09:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Safety Dance (Club Mix)",
+    "artist": "Men Without Hats",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Men_Without_Hats.jpg",
+    "started_at": "2026-12-17T16:09:42Z",
+    "duration_seconds": 315
+  },
   "next_poll_seconds": 10
 }
