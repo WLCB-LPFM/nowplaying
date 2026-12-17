@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T14:48:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T14:48:18-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Jump",
+    "artist": "Kris Kross",
+    "album": "Die Hit-Giganten - Best of 90's",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kris_Kross_-_Jump.jpg",
+    "started_at": "2026-12-17T20:48:02Z",
+    "duration_seconds": 309
+  },
   "next_poll_seconds": 10
 }
