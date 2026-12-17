@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T00:06:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T00:06:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "People Get Old",
+    "artist": "Lori McKenna",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lori_Mckenna_-_People_Get_Old.jpg",
+    "started_at": "2026-12-17T06:06:23Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
