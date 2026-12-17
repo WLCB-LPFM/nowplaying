@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T03:05:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T03:06:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Nightingale Sang In Berkeley Square",
+    "artist": "Harry Connick, Jr.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Harry_Connick,_Jr._-_A_Nightingale_Sang_In_Berkeley_Square.jpg",
+    "started_at": "2026-12-17T09:05:48Z",
+    "duration_seconds": 313
+  },
   "next_poll_seconds": 10
 }
