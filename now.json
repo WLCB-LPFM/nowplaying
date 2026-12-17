@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T01:17:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T01:25:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stay As Sweet As You Are",
+    "artist": "Nat 'King' Cole",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nat_'king'_Cole_-_Stay_As_Sweet_As_You_Are.jpg",
+    "started_at": "2026-12-17T07:25:34Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
