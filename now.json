@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T04:56:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T04:56:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Funny Valentine (Stereo Version)",
+    "artist": "Ella Fitzgerald & Buddy Bregman",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Ella_Fitzgerald_&_Buddy_Bregman.jpg",
+    "started_at": "2026-12-17T10:56:31Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
