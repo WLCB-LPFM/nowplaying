@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T19:33:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T19:37:22-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Endless Summer Nights",
-    "artist": "Richard Marx",
-    "album": "Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Richard_Marx_-_Endless_Summer_Nights.jpg",
-    "started_at": "2026-12-17T01:32:55Z",
-    "duration_seconds": 271
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
