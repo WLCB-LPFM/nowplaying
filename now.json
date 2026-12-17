@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T04:41:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T04:42:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Thinking About You",
+    "artist": "Norah Jones",
+    "album": "Not Too Late",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Norah_Jones_-_Thinking_About_You.jpg",
+    "started_at": "2026-12-17T10:42:22Z",
+    "duration_seconds": 197
+  },
   "next_poll_seconds": 10
 }
