@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T04:16:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T04:16:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Circle Game",
+    "artist": "Joni Mitchell",
+    "album": "The Circle Game",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joni_Mitchell_-_The_Circle_Game.jpg",
+    "started_at": "2026-12-17T10:16:13Z",
+    "duration_seconds": 293
+  },
   "next_poll_seconds": 10
 }
