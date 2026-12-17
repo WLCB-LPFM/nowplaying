@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:52:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T21:52:52-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "American Pie",
+    "artist": "Madonna",
+    "album": "American Pie - Single",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Madonna_-_American_Pie.jpg",
+    "started_at": "2026-12-17T03:52:18Z",
+    "duration_seconds": 274
+  },
   "next_poll_seconds": 10
 }
