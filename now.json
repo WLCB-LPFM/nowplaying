@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T19:39:19-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T19:43:37-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Walking Away",
-    "artist": "Information Society",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Information_Society_-_Walking_Away.jpg",
-    "started_at": "2026-12-17T01:38:48Z",
-    "duration_seconds": 304
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
