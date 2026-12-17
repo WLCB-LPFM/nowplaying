@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T07:53:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T07:57:10-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Rhythm Nation",
+    "artist": "Janet Jackson",
+    "album": "Design Of A Decade 1986/1996",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Janet_Jackson_-_Rhythm_Nation.jpg",
+    "started_at": "2026-12-17T13:56:58Z",
+    "duration_seconds": 358
+  },
   "next_poll_seconds": 10
 }
