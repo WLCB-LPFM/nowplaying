@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T13:36:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T13:36:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Global Warming Vol 24 Warm-Up 6 (8 Mins 133-141 Bpm)",
+    "artist": "DJ Baddmixx",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dj_Baddmixx.jpg",
+    "started_at": "2026-12-17T19:36:17Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
