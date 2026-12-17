@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T06:38:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T06:39:35-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "So Emotional",
+    "artist": "Whitney Houston",
+    "album": "I Will Always Love You: The Best Of Whitney Houston",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Whitney_Houston_-_So_Emotional.jpg",
+    "started_at": "2026-12-17T12:39:28Z",
+    "duration_seconds": 277
+  },
   "next_poll_seconds": 10
 }
