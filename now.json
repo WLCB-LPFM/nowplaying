@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:19:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T20:26:52-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Operator",
-    "artist": "Midnight Star",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Midnight_Star_-_Operator.jpg",
-    "started_at": "2026-12-17T02:19:25Z",
-    "duration_seconds": 451
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
