@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T02:35:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T02:35:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Baby Just Cares for Me",
+    "artist": "Nina Simone",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nina_Simone_-_My_Baby_Just_Cares_For_Me.jpg",
+    "started_at": "2026-12-17T08:35:15Z",
+    "duration_seconds": 216
+  },
   "next_poll_seconds": 10
 }
