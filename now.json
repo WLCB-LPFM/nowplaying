@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T10:35:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T10:35:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "So What",
+    "artist": "P!nk",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/P!nk_-_So_What.jpg",
+    "started_at": "2026-12-17T16:35:18Z",
+    "duration_seconds": 414
+  },
   "next_poll_seconds": 10
 }
