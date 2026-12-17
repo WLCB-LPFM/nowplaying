@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:44:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T21:52:37-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "American Pie (Radio Version)",
-    "artist": "Don Mclean",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/d/Don_Mclean.jpg",
-    "started_at": "2026-12-17T03:44:05Z",
-    "duration_seconds": 514
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
