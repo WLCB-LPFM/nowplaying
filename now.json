@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T02:54:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T02:54:26-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Harbor Lights ()",
+    "artist": "Boz Scaggs",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Boz_Scaggs.jpg",
+    "started_at": "2026-12-17T08:54:14Z",
+    "duration_seconds": 359
+  },
   "next_poll_seconds": 10
 }
