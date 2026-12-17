@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T10:18:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T10:18:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Right Here Right Now",
+    "artist": "Jesus Jones",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jesus_Jones_-_Right_Here_Right_Now.jpg",
+    "started_at": "2026-12-17T16:18:46Z",
+    "duration_seconds": 190
+  },
   "next_poll_seconds": 10
 }
