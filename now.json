@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T18:25:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T18:26:00-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Bossa Antigua",
+    "artist": "Paul Desmond",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Desmond_-_Bossa_Antigua.jpg",
+    "started_at": "2026-12-17T00:25:48Z",
+    "duration_seconds": 283
+  },
   "next_poll_seconds": 10
 }
