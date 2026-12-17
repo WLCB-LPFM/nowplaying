@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T01:37:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T01:37:54-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "They Say It's Wonderful",
+    "artist": "Johnny Hartman",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Johnny_Hartman.jpg",
+    "started_at": "2026-12-17T07:37:45Z",
+    "duration_seconds": 318
+  },
   "next_poll_seconds": 10
 }
