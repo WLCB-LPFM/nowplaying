@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T18:32:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T18:32:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Narrow Daylight",
+    "artist": "Diana Krall",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Diana_Krall_-_Narrow_Daylight.jpg",
+    "started_at": "2026-12-17T00:32:28Z",
+    "duration_seconds": 212
+  },
   "next_poll_seconds": 10
 }
