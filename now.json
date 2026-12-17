@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T12:06:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T12:07:29-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Let's Talk About Sex",
+    "artist": "Salt-N-Pepa",
+    "album": "Pure Throwback Radio: Queens of Hip Hop (DJ Mix)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Salt-n-pepa_-_Let's_Talk_About_Sex.jpg",
+    "started_at": "2026-12-17T18:07:23Z",
+    "duration_seconds": 211
+  },
   "next_poll_seconds": 10
 }
