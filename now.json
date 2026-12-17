@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T04:32:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T04:32:48-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It Might as Well Be Spring (Remastered)",
+    "artist": "Blossom Dearie",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Blossom_Dearie.jpg",
+    "started_at": "2026-12-17T10:32:31Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
