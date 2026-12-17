@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T15:10:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T15:10:21-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come On Eileen",
+    "artist": "Dexys Midnight Runners",
+    "album": "St. Paddys Day",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dexys_Midnight_Runners_-_Come_On_Eileen.jpg",
+    "started_at": "2026-12-17T21:09:52Z",
+    "duration_seconds": 278
+  },
   "next_poll_seconds": 10
 }
