@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T19:45:19-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T19:49:08-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "A Winter's Tale",
-    "artist": "David Essex",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/David_Essex_-_A_Winter's_Tale.jpg",
-    "started_at": "2026-12-17T01:45:05Z",
-    "duration_seconds": 251
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
