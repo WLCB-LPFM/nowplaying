@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T08:40:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T08:41:54-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Burning Down the House",
+    "artist": "Talking Heads",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Talking_Heads_-_Burning_Down_The_House.jpg",
+    "started_at": "2026-12-17T14:41:38Z",
+    "duration_seconds": 242
+  },
   "next_poll_seconds": 10
 }
