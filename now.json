@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T08:37:36-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T08:40:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Straight Up",
-    "artist": "Paula Abdul",
-    "album": "Forever Your Girl",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paula_Abdul_-_Straight_Up.jpg",
-    "started_at": "2026-12-17T14:37:06Z",
-    "duration_seconds": 201
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
