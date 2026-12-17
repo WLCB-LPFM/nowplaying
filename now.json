@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T19:10:55-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T19:15:04-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Stay Another Day",
-    "artist": "East 17",
-    "album": "Stay Another Day (Remixes)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/East_17_-_Stay_Another_Day.jpg",
-    "started_at": "2026-12-17T01:10:47Z",
-    "duration_seconds": 266
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
