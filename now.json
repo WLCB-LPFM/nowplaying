@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:26:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T20:29:45-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "i need 2 see u",
+    "artist": "macabrii.xoxo",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-17T02:29:36Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
