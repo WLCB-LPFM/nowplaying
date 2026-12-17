@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T17:12:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T17:12:27-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Suddenly Last Summer",
+    "artist": "The Motels",
+    "album": "Little Robbers",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Motels_-_Suddenly_Last_Summer.jpg",
+    "started_at": "2026-12-17T23:12:09Z",
+    "duration_seconds": 216
+  },
   "next_poll_seconds": 10
 }
