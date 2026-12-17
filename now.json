@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T17:43:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T17:48:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Since I Don't Have You",
+    "artist": "Don Mclean",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Don_Mclean_-_Since_I_Don't_Have_You.jpg",
+    "started_at": "2026-12-17T23:47:50Z",
+    "duration_seconds": 156
+  },
   "next_poll_seconds": 10
 }
