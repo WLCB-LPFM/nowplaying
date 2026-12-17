@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T17:03:04-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T17:05:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Superstition",
-    "artist": "Stevie Wonder",
-    "album": "Talking Book",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stevie_Wonder_-_Superstition.jpg",
-    "started_at": "2026-12-17T23:02:49Z",
-    "duration_seconds": 158
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
