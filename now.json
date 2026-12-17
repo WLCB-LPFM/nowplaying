@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T02:11:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T02:12:43-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Daughters",
+    "artist": "John Mayer",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Mayer_-_Daughters.jpg",
+    "started_at": "2026-12-17T08:12:33Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
