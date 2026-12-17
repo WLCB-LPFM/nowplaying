@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:46:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T20:47:13-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Just a Little Bit of You",
+    "artist": "Michael Jackson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Jackson_-_Just_A_Little_Bit_Of_You.jpg",
+    "started_at": "2026-12-17T02:46:50Z",
+    "duration_seconds": 193
+  },
   "next_poll_seconds": 10
 }
