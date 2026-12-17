@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:24:44-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T21:29:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Vincent",
-    "artist": "Don Mclean",
-    "album": "Classics",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Don_Mclean_-_Vincent.jpg",
-    "started_at": "2026-12-17T03:24:31Z",
-    "duration_seconds": 320
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
