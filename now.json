@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T06:35:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T06:36:05-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Get the Party Started",
+    "artist": "P!nk",
+    "album": "Greatest Hits...So Far!!!",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/P!nk_-_Get_The_Party_Started.jpg",
+    "started_at": "2026-12-17T12:35:56Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
