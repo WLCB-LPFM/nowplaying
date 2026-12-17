@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T16:55:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T16:56:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "And Fools Shine On",
+    "artist": "Brother Cane",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Brother_Cane_-_And_Fools_Shine_On.jpg",
+    "started_at": "2026-12-17T22:55:35Z",
+    "duration_seconds": 282
+  },
   "next_poll_seconds": 10
 }
