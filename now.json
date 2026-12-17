@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:13:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T20:15:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Galvanize (feat. Q-Tip)",
-    "artist": "The Chemical Brothers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Chemical_Brothers.jpg",
-    "started_at": "2026-12-17T02:12:51Z",
-    "duration_seconds": 195
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
