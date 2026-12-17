@@ -1,16 +1,19 @@
 {
-  "generated": "2026-12-16T18:58:22-06:00",
-  "source": "autopost",
-  "mode": "music_block",
+  "generated": "2026-12-16T19:00:04-06:00",
+  "source": "fallback",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
-  "track": {
-    "title": "Love Is a Hurtin Thing",
-    "artist": "Lou Rawls",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lou_Rawls_-_Love_Is_A_Hurtin_Thing.jpg",
-    "started_at": "2026-12-17T00:58:04Z",
-    "duration_seconds": 134
+  "show": {
+    "name": "The Mix",
+    "hosts": [
+      "Tony Young",
+      "Carolyn Carmody"
+    ],
+    "automated": false,
+    "starts": "19:00",
+    "ends": "22:00",
+    "genre": "Variety"
   },
+  "track": null,
   "next_poll_seconds": 10
 }
