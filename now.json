@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:52:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T20:53:43-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Please Come Home For Christmas (feat. Leslie Odom Jr.)",
+    "artist": "Hannah Waddingham",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/h/Hannah_Waddingham.jpg",
+    "started_at": "2026-12-17T02:53:35Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
