@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T17:50:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T17:50:53-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Longer",
+    "artist": "Dan Fogelberg",
+    "album": "Phoenix",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dan_Fogelberg_-_Longer.jpg",
+    "started_at": "2026-12-17T23:50:48Z",
+    "duration_seconds": 278
+  },
   "next_poll_seconds": 10
 }
