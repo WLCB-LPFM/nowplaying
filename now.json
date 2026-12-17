@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T21:38:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T21:43:34-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "The Saga Begins (Lyrical Adaption of 'American Pie')",
-    "artist": "'Weird Al' Yankovic",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-17T03:38:17Z",
-    "duration_seconds": 328
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
