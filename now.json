@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T02:49:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T02:50:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Go To Strangers",
+    "artist": "Etta Jones",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Etta_Jones_-_Don't_Go_To_Strangers.jpg",
+    "started_at": "2026-12-17T08:50:27Z",
+    "duration_seconds": 229
+  },
   "next_poll_seconds": 10
 }
