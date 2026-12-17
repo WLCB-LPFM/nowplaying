@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T05:10:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T05:11:22-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You Give Love a Bad Name",
+    "artist": "Bon Jovi",
+    "album": "You give love a bad name",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bon_Jovi_-_You_Give_Love_A_Bad_Name.jpg",
+    "started_at": "2026-12-17T11:10:43Z",
+    "duration_seconds": 221
+  },
   "next_poll_seconds": 10
 }
