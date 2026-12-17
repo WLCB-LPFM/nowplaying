@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:33:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T20:38:50-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Secret Lovers",
-    "artist": "Atlantic Starr",
-    "album": "This Is The Sound Of...Love",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Atlantic_Starr_-_Secret_Lovers.jpg",
-    "started_at": "2026-12-17T02:33:30Z",
-    "duration_seconds": 331
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
