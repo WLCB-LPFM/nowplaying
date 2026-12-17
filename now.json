@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T19:15:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T19:16:46-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Taschenrechner (2009 Remastered Version)",
+    "artist": "Kraftwerk",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kraftwerk_-_Taschenrechner_(2009_Remastered_Version).jpg",
+    "started_at": "2026-12-17T01:16:42Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
