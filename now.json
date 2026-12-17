@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T17:35:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T17:36:49-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Wicked Game",
+    "artist": "Chris Isaak",
+    "album": "Wicked Game",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chris_Isaak_-_Wicked_Game.jpg",
+    "started_at": "2026-12-17T23:36:43Z",
+    "duration_seconds": 289
+  },
   "next_poll_seconds": 10
 }
