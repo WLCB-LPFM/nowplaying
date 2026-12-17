@@ -1,25 +1,9 @@
 {
-  "generated": "2026-12-17T08:56:10-06:00",
-  "source": "autopost",
-  "mode": "live",
+  "generated": "2026-12-17T09:00:16-06:00",
+  "source": "fallback",
+  "mode": "music_block",
   "automation_on": null,
-  "show": {
-    "name": "The John and Heidi Show",
-    "hosts": [
-      "John and Heidi Small"
-    ],
-    "automated": false,
-    "starts": "07:00",
-    "ends": "09:00",
-    "genre": null
-  },
-  "track": {
-    "title": "Kiss on My List",
-    "artist": "Daryl Hall & John Oates",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Daryl_Hall_&_John_Oates_-_Kiss_On_My_List.jpg",
-    "started_at": "2026-12-17T14:55:58Z",
-    "duration_seconds": 264
-  },
+  "show": null,
+  "track": null,
   "next_poll_seconds": 10
 }
