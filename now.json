@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:49:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-16T20:52:15-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Shattered Dreams",
-    "artist": "Johnny Hates Jazz",
-    "album": "Turn Back the Clock (Remastered)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Johnny_Hates_Jazz_-_Shattered_Dreams.jpg",
-    "started_at": "2026-12-17T02:49:26Z",
-    "duration_seconds": 175
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
