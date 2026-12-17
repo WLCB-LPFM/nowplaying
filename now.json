@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T20:08:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T20:09:15-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Beautiful Star of Bethlehem (feat. Brandi Carlile & Steve Martin)",
+    "artist": "Alanis Morissette",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Alanis_Morissette.jpg",
+    "started_at": "2026-12-17T02:08:48Z",
+    "duration_seconds": 265
+  },
   "next_poll_seconds": 10
 }
