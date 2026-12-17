@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-16T23:22:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-16T23:22:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dancing In The Dark (Remastered 2012)",
+    "artist": "Cannonball Adderley",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Cannonball_Adderley.jpg",
+    "started_at": "2026-12-17T05:22:15Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
