@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T02:38:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T02:39:04-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dreamer",
+    "artist": "Laufey",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Laufey_-_Dreamer.jpg",
+    "started_at": "2026-12-17T08:38:54Z",
+    "duration_seconds": 211
+  },
   "next_poll_seconds": 10
 }
