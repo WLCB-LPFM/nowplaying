@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-17T06:18:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T06:22:21-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Mr. Jones",
-    "artist": "Counting Crows",
-    "album": "August and Everything After",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Counting_Crows_-_Mr._Jones.jpg",
-    "started_at": "2026-12-17T12:18:21Z",
-    "duration_seconds": 251
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
