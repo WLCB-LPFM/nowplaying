@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T07:04:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T07:08:25-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Maniac (Flashdance Version) (Re-Recorded  feat.  Remastered)",
-    "artist": "Michael Sembello",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/Michael_Sembello.jpg",
-    "started_at": "2026-12-18T13:04:16Z",
-    "duration_seconds": 259
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
