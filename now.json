@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T08:24:23-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T08:30:03-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Doowutchyalike",
-    "artist": "Digital Underground",
-    "album": "Sex Packets",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Digital_Underground_-_Doowutchyalike.jpg",
-    "started_at": "2026-12-18T14:23:57Z",
-    "duration_seconds": 531
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
