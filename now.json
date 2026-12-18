@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T21:05:59-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T21:11:31-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Lover Man",
-    "artist": "Jos\u00e9 James",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jos\u00e9_James.jpg",
-    "started_at": "2026-12-18T03:05:39Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
