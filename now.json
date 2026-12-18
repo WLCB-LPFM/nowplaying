@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T04:18:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T04:23:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Samba de uma Nota So",
+    "artist": "Charlie Byrd & Stan Getz",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Charlie_Byrd_&_Stan_Getz.jpg",
+    "started_at": "2026-12-18T10:23:24Z",
+    "duration_seconds": 370
+  },
   "next_poll_seconds": 10
 }
