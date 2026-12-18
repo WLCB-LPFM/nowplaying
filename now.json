@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T19:31:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T19:43:26-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I'm Gonna Leave You (feat. Marco Mendoza, Gregg Rolie, Deen Castronovo & John Varn) [Live]",
+    "artist": "Neal Schon",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/n/Neal_Schon.jpg",
+    "started_at": "2026-12-18T01:43:09Z",
+    "duration_seconds": 267
+  },
   "next_poll_seconds": 10
 }
