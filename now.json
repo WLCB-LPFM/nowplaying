@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T13:35:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T13:41:40-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Hi Fi Mama",
+    "artist": "ZZ Top",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/z/Zz_Top_-_Hi_Fi_Mama.jpg",
+    "started_at": "2026-12-18T19:41:33Z",
+    "duration_seconds": 145
+  },
   "next_poll_seconds": 10
 }
