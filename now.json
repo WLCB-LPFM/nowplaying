@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T01:51:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T01:52:05-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Quiet Nights",
+    "artist": "Diana Krall",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Diana_Krall_-_Quiet_Nights.jpg",
+    "started_at": "2026-12-18T07:51:47Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
