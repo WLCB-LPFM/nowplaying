@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T00:45:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T00:46:15-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Tennessee Waltz",
+    "artist": "Holly Cole Trio",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Holly_Cole_Trio_-_The_Tennessee_Waltz.jpg",
+    "started_at": "2026-12-18T06:46:04Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
