@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T09:00:12-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T09:00:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "I Wanna Dance with Somebody (Who Loves Me) [Original Merrill and Rubicam Demo  feat.  Single Version Excerpts]",
-    "artist": "Whitney Houston, Shannon Rubicam & George Merrill",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-18T14:56:23Z",
-    "duration_seconds": 254
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
