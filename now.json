@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T22:20:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T22:21:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "'Round Midnight (Mono Version)",
+    "artist": "Miles Davis",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Miles_Davis.jpg",
+    "started_at": "2026-12-18T04:21:07Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
