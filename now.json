@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T04:50:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T04:53:11-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Ideal",
+    "artist": "Chet Baker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chet_Baker_-_My_Ideal.jpg",
+    "started_at": "2026-12-18T10:52:53Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
