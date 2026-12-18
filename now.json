@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:09:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:13:04-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Ask the Lonely (2024 Remaster)",
-    "artist": "Journey",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/j/Journey.jpg",
-    "started_at": "2026-12-18T02:09:13Z",
-    "duration_seconds": 234
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
