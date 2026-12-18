@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:51:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T11:55:17-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Patience",
-    "artist": "Chris Cornell",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chris_Cornell_-_Patience.jpg",
-    "started_at": "2026-12-18T17:51:19Z",
-    "duration_seconds": 253
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
