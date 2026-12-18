@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:12:45-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T11:15:36-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Get Closer",
-    "artist": "Seals & Crofts",
-    "album": "Get Closer",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Seals_&_Crofts_-_Get_Closer.jpg",
-    "started_at": "2026-12-18T17:12:18Z",
-    "duration_seconds": 203
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
