@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T19:08:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T19:08:19-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Sicko Mode",
+    "artist": "Trapp Tarell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/Trapp_Tarell.jpg",
+    "started_at": "2026-12-18T01:08:07Z",
+    "duration_seconds": 266
+  },
   "next_poll_seconds": 10
 }
