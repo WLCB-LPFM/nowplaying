@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:28:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T18:29:17-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Karn Evil 9 1st Impression, Pt. 2 (2014 Remaster)",
-    "artist": "Emerson, Lake & Palmer",
-    "album": "Brain Salad Surgery",
-    "artwork_url": "https://cdn.autopo.st/images/artists/e/Emerson,_Lake_&_Palmer.jpg",
-    "started_at": "2026-12-18T00:28:15Z",
-    "duration_seconds": 286
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
