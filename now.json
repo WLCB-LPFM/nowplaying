@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:27:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T16:29:55-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "On the Road Again",
-    "artist": "Canned Heat",
-    "album": "Boogie With Canned Heat",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Canned_Heat_-_On_The_Road_Again.jpg",
-    "started_at": "2026-12-18T22:27:08Z",
-    "duration_seconds": 181
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
