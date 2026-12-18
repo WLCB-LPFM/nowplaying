@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:55:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T11:55:48-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Killer Queen",
+    "artist": "Queen",
+    "album": "Greatest Hits I, II & III: The Platinum Collection",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/q/Queen_-_Killer_Queen.jpg",
+    "started_at": "2026-12-18T17:55:42Z",
+    "duration_seconds": 175
+  },
   "next_poll_seconds": 10
 }
