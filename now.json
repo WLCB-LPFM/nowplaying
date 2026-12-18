@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:32:44-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:36:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Girl Can't Help It",
-    "artist": "Journey",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_Girl_Can't_Help_It.jpg",
-    "started_at": "2026-12-18T02:32:41Z",
-    "duration_seconds": 231
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
