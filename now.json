@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:28:23-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T17:29:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "The Man With All The Toys (1991 Remix)",
-    "artist": "The Beach Boys",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beach_Boys_-_The_Man_With_All_The_Toys_(1991_Remix).jpg",
-    "started_at": "2026-12-18T23:28:20Z",
-    "duration_seconds": 92
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
