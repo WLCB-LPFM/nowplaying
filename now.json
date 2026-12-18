@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:01:53-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:05:54-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "I'll Be Alright Without You",
-    "artist": "Journey",
-    "album": "Raised On Radio",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_I'll_Be_Alright_Without_You.jpg",
-    "started_at": "2026-12-18T02:01:24Z",
-    "duration_seconds": 274
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
