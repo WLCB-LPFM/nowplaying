@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:58:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T15:59:06-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": null,
+  "track": {
+    "title": "Eight Days a Week",
+    "artist": "The Beatles",
+    "album": "The Beatles 1962 - 1966 (Remastered)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Beatles_-_Eight_Days_A_Week.jpg",
+    "started_at": "2026-12-18T21:58:39Z",
+    "duration_seconds": 165
+  },
   "next_poll_seconds": 10
 }
