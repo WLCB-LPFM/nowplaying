@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T19:51:20-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T19:54:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Don't Stop Believing",
-    "artist": "Journey",
-    "album": "Eishockey Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_Don't_Stop_Believing.jpg",
-    "started_at": "2026-12-18T01:50:53Z",
-    "duration_seconds": 249
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
