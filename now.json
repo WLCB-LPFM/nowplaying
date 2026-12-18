@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:15:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T11:16:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Star Star",
+    "artist": "The Black Crowes & Whiskey Myers",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-18T17:16:22Z",
+    "duration_seconds": 238
+  },
   "next_poll_seconds": 10
 }
