@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:24:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T11:25:35-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Angel Eyes",
+    "artist": "The Jeff Healey Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Jeff_Healey_Band_-_Angel_Eyes.jpg",
+    "started_at": "2026-12-18T17:25:21Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
