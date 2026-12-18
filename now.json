@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:44:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T18:46:56-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Groan",
+    "artist": "Dazey and the Scouts",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dazey_And_The_Scouts_-_Groan.jpg",
+    "started_at": "2026-12-18T00:46:30Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
