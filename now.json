@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:50:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T16:51:11-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": null,
+  "track": {
+    "title": "Last Train to Nowhere",
+    "artist": "Ghost Hounds",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Ghost_Hounds_-_Last_Train_To_Nowhere.jpg",
+    "started_at": "2026-12-18T22:51:06Z",
+    "duration_seconds": 218
+  },
   "next_poll_seconds": 10
 }
