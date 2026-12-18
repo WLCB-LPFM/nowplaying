@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T00:07:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T00:07:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My One and Only Love",
+    "artist": "John Coltrane & Johnny Hartman",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Coltrane_&_Johnny_Hartman_-_My_One_And_Only_Love.jpg",
+    "started_at": "2026-12-18T06:07:30Z",
+    "duration_seconds": 296
+  },
   "next_poll_seconds": 10
 }
