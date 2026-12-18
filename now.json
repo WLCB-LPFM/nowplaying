@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:37:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T11:38:54-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Count on Me",
-    "artist": "Jefferson Starship",
-    "album": "Gold",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jefferson_Starship_-_Count_On_Me.jpg",
-    "started_at": "2026-12-18T17:37:09Z",
-    "duration_seconds": 110
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
