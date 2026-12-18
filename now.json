@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T01:58:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T02:04:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "What's New (At the Pershing Vol.1 - But Not for Me)",
+    "artist": "Ahmad Jamal",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Ahmad_Jamal.jpg",
+    "started_at": "2026-12-18T08:04:27Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
