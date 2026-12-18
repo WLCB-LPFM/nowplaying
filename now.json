@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:48:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T15:51:42-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "It's Five O' Clock Somewhere (with Jimmy Buffett)",
-    "artist": "Alan Jackson",
-    "album": "Greatest Hits, Vol. 2",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Alan_Jackson_-_It's_Five_O'_Clock_Somewhere_(With_Jimmy_Buffett).jpg",
-    "started_at": "2026-12-18T21:48:36Z",
-    "duration_seconds": 190
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
