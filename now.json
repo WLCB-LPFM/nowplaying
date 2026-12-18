@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T09:04:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T09:10:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Greyscale (APD Remix)",
-    "artist": "Sodality",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/s/Sodality.jpg",
-    "started_at": "2026-12-18T15:04:37Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
