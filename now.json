@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T08:40:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T08:42:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "One Thing Leads to Another",
+    "artist": "The Fixx",
+    "album": "Reach The Beach",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Fixx_-_One_Thing_Leads_To_Another.jpg",
+    "started_at": "2026-12-18T14:42:04Z",
+    "duration_seconds": 206
+  },
   "next_poll_seconds": 10
 }
