@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T13:16:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T13:20:59-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "By Your Side",
-    "artist": "Joanna Connor",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joanna_Connor_-_By_Your_Side.jpg",
-    "started_at": "2026-12-18T19:16:05Z",
-    "duration_seconds": 309
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
