@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T07:25:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T07:26:35-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Burning Heart",
+    "artist": "Survivor",
+    "album": "Rocky IV (Original Motion Picture Soundtrack)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Survivor_-_Burning_Heart.jpg",
+    "started_at": "2026-12-18T13:26:19Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
