@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:13:34-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:17:51-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Who's Crying Now (2022 Remaster)",
-    "artist": "Journey",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_Who's_Crying_Now_(2022_Remaster).jpg",
-    "started_at": "2026-12-18T02:13:05Z",
-    "duration_seconds": 300
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
