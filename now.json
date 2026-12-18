@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T22:42:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T22:42:57-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Nightmoves",
+    "artist": "Kurt Elling",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kurt_Elling_-_Nightmoves.jpg",
+    "started_at": "2026-12-18T04:42:51Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
