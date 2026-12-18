@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T09:58:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T10:01:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "China Grove (2016 Remastered)",
-    "artist": "The Doobie Brothers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Doobie_Brothers_-_China_Grove_(2016_Remastered).jpg",
-    "started_at": "2026-12-18T15:58:08Z",
-    "duration_seconds": 197
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
