@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:57:44-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T18:59:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Purpose",
-    "artist": "John Tartaglia & Avenue Q Ensemble",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-18T00:57:14Z",
-    "duration_seconds": 148
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
