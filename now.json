@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:29:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:32:29-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Open Arms",
-    "artist": "Journey",
-    "album": "Time3",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_Open_Arms.jpg",
-    "started_at": "2026-12-18T02:29:18Z",
-    "duration_seconds": 199
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
