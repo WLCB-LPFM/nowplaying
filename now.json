@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T07:59:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T08:00:10-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Lies",
+    "artist": "Evanescence",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Evanescence_-_Lies.jpg",
+    "started_at": "2026-12-18T14:00:01Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
