@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T11:21:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T11:24:51-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Are You Gonna Be My Girl (Alternate Version) [Demo]",
-    "artist": "Jet",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jet_-_Are_You_Gonna_Be_My_Girl_(Alternate_Version)_[demo].jpg",
-    "started_at": "2026-12-18T17:21:21Z",
-    "duration_seconds": 216
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
