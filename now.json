@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:13:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T15:16:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Millionaire",
-    "artist": "Chris Stapleton",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chris_Stapleton_-_Millionaire.jpg",
-    "started_at": "2026-12-18T21:12:56Z",
-    "duration_seconds": 210
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
