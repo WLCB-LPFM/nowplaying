@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T05:39:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T05:39:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Back In Time",
+    "artist": "Huey Lewis & The News",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Huey_Lewis_&_The_News_-_Back_In_Time.jpg",
+    "started_at": "2026-12-18T11:39:30Z",
+    "duration_seconds": 258
+  },
   "next_poll_seconds": 10
 }
