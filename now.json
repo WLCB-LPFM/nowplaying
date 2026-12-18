@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:20:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T17:20:28-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "The Love I Lost (Arr. by Bobby Martin)",
+    "artist": "Harold Melvin & The Blue Notes",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/h/Harold_Melvin_&_The_Blue_Notes.jpg",
+    "started_at": "2026-12-18T23:20:08Z",
+    "duration_seconds": 212
+  },
   "next_poll_seconds": 10
 }
