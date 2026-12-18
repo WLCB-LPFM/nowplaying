@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T12:21:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T12:21:56-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Let The Good Times Roll",
+    "artist": "Joe Bonamassa, Kenny Wayne Shepherd & Noah Hunt",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Joe_Bonamassa,_Kenny_Wayne_Shepherd_&_Noah_Hunt.jpg",
+    "started_at": "2026-12-18T18:21:29Z",
+    "duration_seconds": 297
+  },
   "next_poll_seconds": 10
 }
