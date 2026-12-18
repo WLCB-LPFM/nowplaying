@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:54:49-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T15:58:22-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Seven Nation Army",
-    "artist": "The White Stripes",
-    "album": "Elephant",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_White_Stripes_-_Seven_Nation_Army.jpg",
-    "started_at": "2026-12-18T21:54:43Z",
-    "duration_seconds": 226
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
