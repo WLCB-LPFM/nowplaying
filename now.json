@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:54:50-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T17:56:30-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Santa Bring My Baby Back (To Me)",
-    "artist": "Elvis Presley",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Elvis_Presley_-_Santa_Bring_My_Baby_Back_(To_Me).jpg",
-    "started_at": "2026-12-18T23:54:39Z",
-    "duration_seconds": 115
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
