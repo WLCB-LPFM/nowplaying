@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T05:26:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T05:27:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Humps",
+    "artist": "Black Eyed Peas",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Black_Eyed_Peas_-_My_Humps.jpg",
+    "started_at": "2026-12-18T11:26:25Z",
+    "duration_seconds": 327
+  },
   "next_poll_seconds": 10
 }
