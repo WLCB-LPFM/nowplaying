@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:23:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T17:23:49-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Blue Christmas",
+    "artist": "Elvis Presley",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Elvis_Presley_-_Blue_Christmas.jpg",
+    "started_at": "2026-12-18T23:23:35Z",
+    "duration_seconds": 127
+  },
   "next_poll_seconds": 10
 }
