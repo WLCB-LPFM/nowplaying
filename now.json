@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T03:54:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T03:55:37-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Mr. Blue",
+    "artist": "Michael Franks",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Franks_-_Mr._Blue.jpg",
+    "started_at": "2026-12-18T09:55:20Z",
+    "duration_seconds": 242
+  },
   "next_poll_seconds": 10
 }
