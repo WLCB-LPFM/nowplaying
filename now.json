@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T00:04:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T00:04:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In Between Dreams (International E Snippet)",
+    "artist": "Jack Johnson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jack_Johnson_-_In_Between_Dreams_(International_E_Snippet).jpg",
+    "started_at": "2026-12-18T06:04:36Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
