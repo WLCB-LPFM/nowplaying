@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:32:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T16:38:17-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Soundtrack of Life",
-    "artist": "Mynd Reader",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mynd_Reader_-_Soundtrack_Of_Life.jpg",
-    "started_at": "2026-12-18T22:32:32Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
