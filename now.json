@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:52:43-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T18:55:34-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "It Roars",
-    "artist": "Erika Henningsen & Original Broadway Cast of Mean Girls",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-18T00:52:08Z",
-    "duration_seconds": 211
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
