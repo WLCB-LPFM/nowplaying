@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T10:51:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T10:53:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Distance",
+    "artist": "Mammoth",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Mammoth.jpg",
+    "started_at": "2026-12-18T16:52:46Z",
+    "duration_seconds": 254
+  },
   "next_poll_seconds": 10
 }
