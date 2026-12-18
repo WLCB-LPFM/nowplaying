@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T13:54:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T14:00:04-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Sex Machine",
-    "artist": "Little Jimmy King & Memphis Soul Survivors",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-18T19:54:11Z",
-    "duration_seconds": 358
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
