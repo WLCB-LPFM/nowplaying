@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T03:43:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T03:49:18-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Here's To Life",
+    "artist": "Shirley Horn",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shirley_Horn_-_Here's_To_Life.jpg",
+    "started_at": "2026-12-18T09:49:13Z",
+    "duration_seconds": 336
+  },
   "next_poll_seconds": 10
 }
