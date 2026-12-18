@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T02:11:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T02:12:05-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Home At Last",
+    "artist": "Steely Dan",
+    "album": "Aja",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Steely_Dan_-_Home_At_Last.jpg",
+    "started_at": "2026-12-18T08:11:54Z",
+    "duration_seconds": 291
+  },
   "next_poll_seconds": 10
 }
