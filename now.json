@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T12:06:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T12:14:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Empty Chairs",
+    "artist": "Spencer Mackenzie",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Spencer_Mackenzie_-_Empty_Chairs.jpg",
+    "started_at": "2026-12-18T18:13:33Z",
+    "duration_seconds": 269
+  },
   "next_poll_seconds": 10
 }
