@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:30:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T15:32:41-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": null,
+  "track": {
+    "title": "One of These Nights",
+    "artist": "Eagles",
+    "album": "Their Greatest Hits 1971-1975",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Eagles_-_One_Of_These_Nights.jpg",
+    "started_at": "2026-12-18T21:32:31Z",
+    "duration_seconds": 243
+  },
   "next_poll_seconds": 10
 }
