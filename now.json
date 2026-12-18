@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T06:35:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T06:36:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Bring Em Out Rediscovered",
+    "artist": "DJ Bakester",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-18T12:36:22Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
