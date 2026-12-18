@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:12:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T18:14:54-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Folsom Prison Blues (Live)",
-    "artist": "Johnny Cash",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Johnny_Cash_-_Folsom_Prison_Blues_(Live).jpg",
-    "started_at": "2026-12-18T00:12:23Z",
-    "duration_seconds": 162
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
