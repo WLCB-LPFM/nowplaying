@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:34:36-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T17:39:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Time Has Come Today (Single Version)",
-    "artist": "The Chambers Brothers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Chambers_Brothers_-_Time_Has_Come_Today_(Single_Version).jpg",
-    "started_at": "2026-12-18T23:34:27Z",
-    "duration_seconds": 291
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
