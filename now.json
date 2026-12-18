@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T21:31:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T21:38:25-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Chelsea Bridge",
-    "artist": "Gerry Mulligan & Ben Webster",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/g/Gerry_Mulligan_&_Ben_Webster.jpg",
-    "started_at": "2026-12-18T03:31:10Z",
-    "duration_seconds": 437
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
