@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T13:04:03-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T13:07:23-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Should've Never Gotten Out Of Bed",
-    "artist": "Selwyn Birchwood",
-    "album": "Electric Swamp Funkin' Blues",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Selwyn_Birchwood_-_Should've_Never_Gotten_Out_Of_Bed.jpg",
-    "started_at": "2026-12-18T19:03:57Z",
-    "duration_seconds": 221
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
