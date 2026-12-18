@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T21:38:41-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T21:42:58-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Slip Slidin' Away",
-    "artist": "Paul Simon",
-    "album": "Negotiations And Love Songs 1971-1986",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Simon_-_Slip_Slidin'_Away.jpg",
-    "started_at": "2026-12-18T03:38:27Z",
-    "duration_seconds": 283
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
