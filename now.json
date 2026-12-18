@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:31:58-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T17:34:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "All Strung Out Over You",
-    "artist": "The Chambers Brothers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Chambers_Brothers_-_All_Strung_Out_Over_You.jpg",
-    "started_at": "2026-12-18T23:31:52Z",
-    "duration_seconds": 149
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
