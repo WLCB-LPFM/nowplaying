@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T22:49:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T22:50:29-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Thousand Years",
+    "artist": "Sting",
+    "album": "Brand New Day",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sting_-_A_Thousand_Years.jpg",
+    "started_at": "2026-12-18T04:50:21Z",
+    "duration_seconds": 358
+  },
   "next_poll_seconds": 10
 }
