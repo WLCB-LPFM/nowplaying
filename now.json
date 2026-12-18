@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:36:34-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:40:22-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Send Her My Love",
-    "artist": "Journey",
-    "album": "Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_Send_Her_My_Love.jpg",
-    "started_at": "2026-12-18T02:36:32Z",
-    "duration_seconds": 235
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
