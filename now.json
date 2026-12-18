@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:13:27-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T16:17:43-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Graceland",
-    "artist": "Paul Simon",
-    "album": "Graceland 25th Anniversary Edition",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Simon_-_Graceland.jpg",
-    "started_at": "2026-12-18T22:13:08Z",
-    "duration_seconds": 290
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
