@@ -1,16 +1,18 @@
 {
-  "generated": "2026-12-18T06:56:17-06:00",
-  "source": "autopost",
-  "mode": "music_block",
+  "generated": "2026-12-18T07:00:17-06:00",
+  "source": "fallback",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
-  "track": {
-    "title": "Runnin' Down a Dream",
-    "artist": "Tom Petty",
-    "album": "Full Moon Fever",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tom_Petty_-_Runnin'_Down_A_Dream.jpg",
-    "started_at": "2026-12-18T12:56:12Z",
-    "duration_seconds": 251
+  "show": {
+    "name": "The John and Heidi Show",
+    "hosts": [
+      "John and Heidi Small"
+    ],
+    "automated": false,
+    "starts": "07:00",
+    "ends": "09:00",
+    "genre": null
   },
+  "track": null,
   "next_poll_seconds": 10
 }
