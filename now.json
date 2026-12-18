@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T10:03:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T10:06:58-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "September",
-    "artist": "Earth, Wind & Fire",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Earth,_Wind_&_Fire_-_September.jpg",
-    "started_at": "2026-12-18T16:03:27Z",
-    "duration_seconds": 215
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
