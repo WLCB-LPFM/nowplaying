@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T08:30:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T08:33:37-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "C'mon Rudeboy Rock The Funky Beat",
+    "artist": "DJ Jasper Weeda",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-18T14:33:23Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
