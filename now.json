@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T14:41:38-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T14:48:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Heartbreak City",
-    "artist": "Larry McCray",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Larry_Mccray_-_Heartbreak_City.jpg",
-    "started_at": "2026-12-18T20:41:24Z",
-    "duration_seconds": 444
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
