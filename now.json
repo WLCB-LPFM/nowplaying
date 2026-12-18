@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:10:48-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T16:12:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Stand By Me (Live from the Late Show with David Letterman)",
-    "artist": "Tracy Chapman",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/Tracy_Chapman.jpg",
-    "started_at": "2026-12-18T22:10:20Z",
-    "duration_seconds": 169
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
