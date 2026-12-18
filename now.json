@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T21:12:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T21:16:17-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "The Promise",
-    "artist": "Tracy Chapman",
-    "album": "Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tracy_Chapman_-_The_Promise.jpg",
-    "started_at": "2026-12-18T03:12:40Z",
-    "duration_seconds": 227
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
