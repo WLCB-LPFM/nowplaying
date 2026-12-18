@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:12:50-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T17:15:55-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "(You Gotta) Fight for Your Right (To Party)",
-    "artist": "Beastie Boys",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Beastie_Boys_-_(You_Gotta)_Fight_For_Your_Right_(To_Party).jpg",
-    "started_at": "2026-12-18T23:12:40Z",
-    "duration_seconds": 209
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
