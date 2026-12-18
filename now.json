@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:23:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T18:28:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Born On the Bayou",
-    "artist": "Creedence Clearwater Revival",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Creedence_Clearwater_Revival_-_Born_On_The_Bayou.jpg",
-    "started_at": "2026-12-18T00:23:08Z",
-    "duration_seconds": 315
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
