@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T12:00:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T12:01:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": {
-    "title": "Lift Me Up (feat. Kelly Hansen)",
-    "artist": "The Dead Daisies",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Dead_Daisies.jpg",
-    "started_at": "2026-12-18T17:58:13Z",
-    "duration_seconds": 192
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
