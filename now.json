@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T18:29:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T18:33:27-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "NOT CUTE ANYMORE",
+    "artist": "ILLIT",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Illit_-_Not_Cute_Anymore.jpg",
+    "started_at": "2026-12-18T00:33:21Z",
+    "duration_seconds": 132
+  },
   "next_poll_seconds": 10
 }
