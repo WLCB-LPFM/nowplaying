@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T07:37:03-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T07:40:08-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Shake It Off",
-    "artist": "Taylor Swift",
-    "album": "1989 (Deluxe Edition)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Taylor_Swift_-_Shake_It_Off.jpg",
-    "started_at": "2026-12-18T13:36:40Z",
-    "duration_seconds": 221
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
