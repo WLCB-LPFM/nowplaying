@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-17T23:31:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-17T23:32:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Have a Heart",
+    "artist": "Bonnie Raitt",
+    "album": "Nick Of Time",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bonnie_Raitt_-_Have_A_Heart.jpg",
+    "started_at": "2026-12-18T05:32:21Z",
+    "duration_seconds": 289
+  },
   "next_poll_seconds": 10
 }
