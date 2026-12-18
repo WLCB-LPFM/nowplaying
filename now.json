@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:23:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T20:26:27-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Lights",
-    "artist": "Journey",
-    "album": "Journey's Greatest Hits",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Journey_-_Lights.jpg",
-    "started_at": "2026-12-18T02:23:28Z",
-    "duration_seconds": 191
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
