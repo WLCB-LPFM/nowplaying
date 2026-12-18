@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T16:46:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T16:50:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Hello Stranger",
-    "artist": "Samantha Fish",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Samantha_Fish_-_Hello_Stranger.jpg",
-    "started_at": "2026-12-18T22:46:25Z",
-    "duration_seconds": 262
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
