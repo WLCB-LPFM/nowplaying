@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T17:56:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T17:57:14-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+    "artist": "Elvis Presley & LeAnn Rimes",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Elvis_Presley_&_Leann_Rimes.jpg",
+    "started_at": "2026-12-18T23:56:45Z",
+    "duration_seconds": 116
+  },
   "next_poll_seconds": 10
 }
