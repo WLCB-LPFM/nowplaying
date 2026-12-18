@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T15:41:43-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T15:45:59-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "17:00",
     "genre": "Country"
   },
-  "track": {
-    "title": "Gimme Three Steps",
-    "artist": "Lynyrd Skynyrd",
-    "album": "The Essential Lynyrd Skynyrd",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lynyrd_Skynyrd_-_Gimme_Three_Steps.jpg",
-    "started_at": "2026-12-18T21:41:41Z",
-    "duration_seconds": 267
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
