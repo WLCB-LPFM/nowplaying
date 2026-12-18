@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T19:03:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T19:08:03-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "(Don't Fear) The Reaper",
-    "artist": "Blue \u00d6yster Cult",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Blue_\u00d6yster_Cult_-_(Don't_Fear)_The_Reaper.jpg",
-    "started_at": "2026-12-18T01:03:02Z",
-    "duration_seconds": 308
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
