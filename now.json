@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T21:23:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-17T21:26:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "From The Start",
-    "artist": "Laufey",
-    "album": "From The Start",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Laufey_-_From_The_Start.jpg",
-    "started_at": "2026-12-18T03:23:33Z",
-    "duration_seconds": 169
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
