@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T13:43:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T13:44:19-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "15:00",
     "genre": "Blues"
   },
-  "track": null,
+  "track": {
+    "title": "Rockin Horse Ride (feat. Christone 'Kingfish' Ingram)",
+    "artist": "Eric Gales",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Eric_Gales.jpg",
+    "started_at": "2026-12-18T19:43:57Z",
+    "duration_seconds": 245
+  },
   "next_poll_seconds": 10
 }
