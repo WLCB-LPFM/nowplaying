@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T10:24:20-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T10:27:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "After the Love Has Gone (Single Version)",
-    "artist": "Earth, Wind & Fire",
-    "album": "Radio 10 Gold Top 4000 - box",
-    "artwork_url": "https://cdn.autopo.st/images/artists/e/Earth,_Wind_&_Fire.jpg",
-    "started_at": "2026-12-18T16:24:03Z",
-    "duration_seconds": 236
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
