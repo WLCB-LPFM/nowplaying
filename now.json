@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:38:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T18:38:41-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Across 110th Street",
+    "artist": "Bobby Womack",
+    "album": "Midnight Mover: The Bobby Womack Story",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bobby_Womack_-_Across_110th_Street.jpg",
+    "started_at": "2026-12-19T00:38:25Z",
+    "duration_seconds": 227
+  },
   "next_poll_seconds": 10
 }
