@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:25:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T21:29:14-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Ethereal Horizons",
+    "artist": "Metizone",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Metizone.jpg",
+    "started_at": "2026-12-19T03:29:01Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
