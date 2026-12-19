@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T03:36:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T03:39:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Everglow (Piano Version)",
+    "artist": "Milo Grande",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Milo_Grande.jpg",
+    "started_at": "2026-12-19T09:39:24Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
