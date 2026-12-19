@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T13:19:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T13:20:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cold Hearted (7'Edit)",
+    "artist": "Paula Abdul",
+    "album": "Greatest Hits",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Paula_Abdul.jpg",
+    "started_at": "2026-12-19T19:19:46Z",
+    "duration_seconds": 210
+  },
   "next_poll_seconds": 10
 }
