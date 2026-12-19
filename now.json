@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T03:10:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T03:16:14-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "We Have All the Time In the World (From \u201cOn Her Majesty\u2019s Secret Service\u201d Soundtrack  feat.  Remastered 2015)",
+    "artist": "Louis Armstrong",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/l/Louis_Armstrong.jpg",
+    "started_at": "2026-12-19T09:15:50Z",
+    "duration_seconds": 195
+  },
   "next_poll_seconds": 10
 }
