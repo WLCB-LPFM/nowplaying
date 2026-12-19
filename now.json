@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T06:42:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T06:44:37-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Way You Move (feat. Sleepy Brown)",
+    "artist": "Outkast",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/o/Outkast_-_The_Way_You_Move_(Feat._Sleepy_Brown).jpg",
+    "started_at": "2026-12-19T12:44:08Z",
+    "duration_seconds": 237
+  },
   "next_poll_seconds": 10
 }
