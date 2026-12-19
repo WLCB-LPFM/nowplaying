@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T02:55:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T02:55:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Tenderly (feat. Oscar Peterson Quartet)",
+    "artist": "Anita O'Day",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Anita_O'day.jpg",
+    "started_at": "2026-12-19T08:55:35Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
