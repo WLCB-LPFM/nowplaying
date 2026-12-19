@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-19T00:53:21-06:00",
-  "source": "autopost",
-  "mode": "live",
+  "generated": "2026-12-19T01:00:15-06:00",
+  "source": "fallback",
+  "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Bewitched, Bothered, And Bewildered",
-    "artist": "Ella Fitzgerald",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Ella_Fitzgerald_-_Bewitched,_Bothered,_And_Bewildered.jpg",
-    "started_at": "2026-12-19T06:53:17Z",
-    "duration_seconds": 425
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
