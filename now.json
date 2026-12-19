@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T22:52:55-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T22:58:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Night Train (feat. Louisiana's LeRoux) [Live]",
-    "artist": "Tab Benoit",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/Tab_Benoit.jpg",
-    "started_at": "2026-12-19T04:52:37Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
