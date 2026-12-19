@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T19:22:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T19:25:56-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Last Christmas (Single Version)",
-    "artist": "Wham!",
-    "album": "538 Hitzone Christmas",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Wham!_-_Last_Christmas_(Single_Version).jpg",
-    "started_at": "2026-12-19T01:21:44Z",
-    "duration_seconds": 264
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
