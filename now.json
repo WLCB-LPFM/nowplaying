@@ -1,19 +1,9 @@
 {
-  "generated": "2026-12-19T12:06:49-06:00",
+  "generated": "2026-12-19T13:00:11-06:00",
   "source": "fallback",
-  "mode": "live",
+  "mode": "music_block",
   "automation_on": null,
-  "show": {
-    "name": "Now and Then Talk Radio",
-    "hosts": [
-      "Denny Farrell",
-      "Bill Mackie"
-    ],
-    "automated": false,
-    "starts": "12:00",
-    "ends": "13:00",
-    "genre": null
-  },
+  "show": null,
   "track": null,
   "next_poll_seconds": 10
 }
