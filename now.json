@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T22:41:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T22:47:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Make It Back To Memphis (Live)",
-    "artist": "Tommy Castro & The Painkillers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/Tommy_Castro_&_The_Painkillers.jpg",
-    "started_at": "2026-12-19T04:41:23Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
