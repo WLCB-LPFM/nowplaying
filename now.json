@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T19:14:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T19:17:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Do They Know It's Christmas? (1984 Version)",
-    "artist": "Band Aid",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Band_Aid_-_Do_They_Know_It's_Christmas?_(1984_Version).jpg",
-    "started_at": "2026-12-19T01:14:15Z",
-    "duration_seconds": 227
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
