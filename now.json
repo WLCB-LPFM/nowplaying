@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:13:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T20:17:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "Tarkio Road",
-    "artist": "Brewer & Shipley",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Brewer_&_Shipley_-_Tarkio_Road.jpg",
-    "started_at": "2026-12-19T02:13:08Z",
-    "duration_seconds": 273
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
