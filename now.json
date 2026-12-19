@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T02:13:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T02:14:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Beautiful Mess",
+    "artist": "Jason Mraz",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jason_Mraz_-_A_Beautiful_Mess.jpg",
+    "started_at": "2026-12-19T08:14:09Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
