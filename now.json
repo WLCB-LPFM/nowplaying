@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T11:34:01-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T11:36:52-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "My First Love (feat. KeKe Wyatt)",
-    "artist": "Avant",
-    "album": "Best of Avant",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Avant_-_My_First_Love_(Feat._Keke_Wyatt).jpg",
-    "started_at": "2026-12-19T17:33:52Z",
-    "duration_seconds": 193
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
