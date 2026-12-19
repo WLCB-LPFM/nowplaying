@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T07:40:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T07:40:43-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Celebration (Single Version)",
+    "artist": "Kool & The Gang",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kool_&_The_Gang_-_Celebration_(Single_Version).jpg",
+    "started_at": "2026-12-19T13:40:37Z",
+    "duration_seconds": 260
+  },
   "next_poll_seconds": 10
 }
