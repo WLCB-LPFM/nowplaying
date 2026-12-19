@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:43:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T18:45:50-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "It Don't Come Easy (Bonus Track)",
-    "artist": "Ringo Starr",
-    "album": "Very Best Of",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Ringo_Starr_-_It_Don't_Come_Easy_(Bonus_Track).jpg",
-    "started_at": "2026-12-19T00:43:02Z",
-    "duration_seconds": 182
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
