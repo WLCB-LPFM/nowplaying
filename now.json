@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T11:53:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T11:56:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "I Want You",
-    "artist": "Modern Christian",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/Modern_Christian.jpg",
-    "started_at": "2026-12-19T17:53:09Z",
-    "duration_seconds": 212
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
