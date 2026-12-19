@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:44:23-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T21:49:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Nobody's Fault But Mine (Live)",
-    "artist": "Led Zeppelin",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/l/Led_Zeppelin.jpg",
-    "started_at": "2026-12-19T03:44:01Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
