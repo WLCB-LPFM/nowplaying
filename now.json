@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T10:05:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T10:31:24-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": null,
+  "track": {
+    "title": "Take Five",
+    "artist": "Dave Brubeck",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dave_Brubeck_-_Take_Five.jpg",
+    "started_at": "2026-12-19T16:31:09Z",
+    "duration_seconds": 326
+  },
   "next_poll_seconds": 10
 }
