@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T19:47:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T19:48:06-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I Am One",
+    "artist": "The Smashing Pumpkins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Smashing_Pumpkins_-_I_Am_One.jpg",
+    "started_at": "2026-12-19T01:47:31Z",
+    "duration_seconds": 246
+  },
   "next_poll_seconds": 10
 }
