@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T01:45:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T01:45:58-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Calling You",
+    "artist": "Holly Cole",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Holly_Cole_-_Calling_You.jpg",
+    "started_at": "2026-12-19T07:45:49Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
