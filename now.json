@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T16:34:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T16:35:15-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Party In the U.S.A.",
+    "artist": "Miley Cyrus",
+    "album": "Party In the U.S.A. - Single",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Miley_Cyrus_-_Party_In_The_U.s.a..jpg",
+    "started_at": "2026-12-19T22:35:08Z",
+    "duration_seconds": 188
+  },
   "next_poll_seconds": 10
 }
