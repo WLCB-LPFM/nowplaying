@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T14:25:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T14:26:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Temperature",
+    "artist": "Sean Paul",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sean_Paul_-_Temperature.jpg",
+    "started_at": "2026-12-19T20:26:35Z",
+    "duration_seconds": 216
+  },
   "next_poll_seconds": 10
 }
