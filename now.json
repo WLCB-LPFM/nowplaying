@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T11:12:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T11:13:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": null,
+  "track": {
+    "title": "Do For Love (R U Still Down?)",
+    "artist": "2Pac",
+    "album": "R U Still Down? [Remember Me]",
+    "artwork_url": "https://cdn.autopo.st/images/artists/2/2pac.jpg",
+    "started_at": "2026-12-19T17:13:02Z",
+    "duration_seconds": 282
+  },
   "next_poll_seconds": 10
 }
