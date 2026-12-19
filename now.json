@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T16:41:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T16:44:13-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Welcome To the Wild Wild West (DJ Mashup Mix, Pt. 11)",
+    "artist": "DJ Pimp",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dj_Pimp.jpg",
+    "started_at": "2026-12-19T22:43:52Z",
+    "duration_seconds": 266
+  },
   "next_poll_seconds": 10
 }
