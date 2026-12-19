@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T10:03:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T10:05:53-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Ruby Tuesday",
-    "artist": "The Rolling Stones",
-    "album": "Singles Collection: The London Years",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Ruby_Tuesday.jpg",
-    "started_at": "2026-12-19T16:02:47Z",
-    "duration_seconds": 199
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
