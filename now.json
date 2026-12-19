@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:39:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T20:39:31-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Metal Gods (Live)",
+    "artist": "Judas Priest",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Judas_Priest_-_Metal_Gods_(Live).jpg",
+    "started_at": "2026-12-19T02:39:10Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
