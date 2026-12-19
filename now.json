@@ -1,16 +1,19 @@
 {
-  "generated": "2026-12-19T07:55:59-06:00",
-  "source": "autopost",
-  "mode": "music_block",
+  "generated": "2026-12-19T08:00:14-06:00",
+  "source": "fallback",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
-  "track": {
-    "title": "And Fools Shine On",
-    "artist": "Brother Cane",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Brother_Cane_-_And_Fools_Shine_On.jpg",
-    "started_at": "2026-12-19T13:55:42Z",
-    "duration_seconds": 282
+  "show": {
+    "name": "Sports Weekly",
+    "hosts": [
+      "Pat Cameron",
+      "Matt Rosenberg"
+    ],
+    "automated": false,
+    "starts": "08:00",
+    "ends": "11:00",
+    "genre": "Sports"
   },
+  "track": null,
   "next_poll_seconds": 10
 }
