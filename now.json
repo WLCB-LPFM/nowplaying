@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T00:34:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T00:35:21-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Is That All There Is?",
+    "artist": "Peggy Lee",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Peggy_Lee_-_Is_That_All_There_Is?.jpg",
+    "started_at": "2026-12-19T06:35:02Z",
+    "duration_seconds": 262
+  },
   "next_poll_seconds": 10
 }
