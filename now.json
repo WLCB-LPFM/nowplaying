@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:17:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T20:18:33-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Hey, Hey, What Can I Do",
+    "artist": "Led Zeppelin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Led_Zeppelin_-_Hey,_Hey,_What_Can_I_Do.jpg",
+    "started_at": "2026-12-19T02:18:14Z",
+    "duration_seconds": 236
+  },
   "next_poll_seconds": 10
 }
