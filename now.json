@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T15:09:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T15:10:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Urgent",
+    "artist": "Foreigner",
+    "album": "4 (Expanded Version) [2002 Remaster]",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Foreigner_-_Urgent.jpg",
+    "started_at": "2026-12-19T21:09:48Z",
+    "duration_seconds": 266
+  },
   "next_poll_seconds": 10
 }
