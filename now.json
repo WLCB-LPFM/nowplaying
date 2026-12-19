@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T06:21:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T06:22:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Mysterious Ways",
+    "artist": "U2",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/u/U2_-_Mysterious_Ways.jpg",
+    "started_at": "2026-12-19T12:22:04Z",
+    "duration_seconds": 244
+  },
   "next_poll_seconds": 10
 }
