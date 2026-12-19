@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:45:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T18:46:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Jealous Guy (Live)",
+    "artist": "Donny Hathaway",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Donny_Hathaway_-_Jealous_Guy_(Live).jpg",
+    "started_at": "2026-12-19T00:46:27Z",
+    "duration_seconds": 189
+  },
   "next_poll_seconds": 10
 }
