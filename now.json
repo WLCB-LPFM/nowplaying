@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T07:22:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T07:23:04-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stayin' Alive (From 'Saturday Night Fever' Soundtrack)",
+    "artist": "Bee Gees",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bee_Gees.jpg",
+    "started_at": "2026-12-19T13:22:44Z",
+    "duration_seconds": 284
+  },
   "next_poll_seconds": 10
 }
