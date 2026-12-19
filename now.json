@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:34:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T21:43:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Kashmir (Live)",
-    "artist": "Led Zeppelin",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Led_Zeppelin_-_Kashmir_(Live).jpg",
-    "started_at": "2026-12-19T03:34:35Z",
-    "duration_seconds": 547
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
