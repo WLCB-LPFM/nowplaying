@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T04:19:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T04:19:48-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stardust",
+    "artist": "Samara Joy",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Samara_Joy_-_Stardust.jpg",
+    "started_at": "2026-12-19T10:19:37Z",
+    "duration_seconds": 234
+  },
   "next_poll_seconds": 10
 }
