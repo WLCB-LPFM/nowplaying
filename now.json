@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:03:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T20:03:36-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Don't Keep Me Wonderin'",
+    "artist": "The Allman Brothers Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Allman_Brothers_Band_-_Don't_Keep_Me_Wonderin'.jpg",
+    "started_at": "2026-12-19T02:03:31Z",
+    "duration_seconds": 220
+  },
   "next_poll_seconds": 10
 }
