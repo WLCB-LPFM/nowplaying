@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T19:44:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T19:47:51-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "There's No Other Way",
-    "artist": "Blur",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Blur_-_There's_No_Other_Way.jpg",
-    "started_at": "2026-12-19T01:44:28Z",
-    "duration_seconds": 205
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
