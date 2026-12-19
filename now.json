@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T09:33:04-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T09:38:01-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "It's Only Rock 'N' Roll (But I Like It)",
-    "artist": "The Rolling Stones",
-    "album": "It's Only Rock 'N' Roll",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_It's_Only_Rock_'n'_Roll_(But_I_Like_It).jpg",
-    "started_at": "2026-12-19T15:32:59Z",
-    "duration_seconds": 307
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
