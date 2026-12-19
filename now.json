@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T04:45:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T04:45:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Night Lights, Pt. 1",
+    "artist": "Gerry Mulligan",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gerry_Mulligan_-_Night_Lights,_Pt._1.jpg",
+    "started_at": "2026-12-19T10:45:33Z",
+    "duration_seconds": 298
+  },
   "next_poll_seconds": 10
 }
