@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T23:35:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T23:35:19-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Autumn In New York",
+    "artist": "Harry Connick, Jr.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Harry_Connick,_Jr._-_Autumn_In_New_York.jpg",
+    "started_at": "2026-12-19T05:35:09Z",
+    "duration_seconds": 170
+  },
   "next_poll_seconds": 10
 }
