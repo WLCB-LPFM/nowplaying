@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T02:25:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T02:25:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Foolish Heart",
+    "artist": "Bill Evans",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bill_Evans_-_My_Foolish_Heart.jpg",
+    "started_at": "2026-12-19T08:25:30Z",
+    "duration_seconds": 293
+  },
   "next_poll_seconds": 10
 }
