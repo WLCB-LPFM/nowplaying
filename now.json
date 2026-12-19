@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T23:56:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T23:57:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Know Why",
+    "artist": "Norah Jones",
+    "album": "Now That\uff07s What I Call Music!11",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Norah_Jones_-_Don't_Know_Why.jpg",
+    "started_at": "2026-12-19T05:57:24Z",
+    "duration_seconds": 190
+  },
   "next_poll_seconds": 10
 }
