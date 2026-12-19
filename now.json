@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T19:52:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T19:58:47-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": {
-    "title": "The Unforgiven",
-    "artist": "Metallica",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Metallica_-_The_Unforgiven.jpg",
-    "started_at": "2026-12-19T01:52:41Z",
-    "duration_seconds": 381
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
