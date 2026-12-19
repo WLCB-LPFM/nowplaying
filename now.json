@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:14:21-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T18:17:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "I Could Never Love Another (After Loving You)",
-    "artist": "The Temptations",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Temptations_-_I_Could_Never_Love_Another_(After_Loving_You).jpg",
-    "started_at": "2026-12-19T00:14:11Z",
-    "duration_seconds": 216
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
