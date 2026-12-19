@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T01:17:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T01:22:31-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cast Your Fate to the Wind",
+    "artist": "Vince Guaraldi Trio",
+    "album": "The Very Best of Vince Guaraldi",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Vince_Guaraldi_Trio_-_Cast_Your_Fate_To_The_Wind.jpg",
+    "started_at": "2026-12-19T07:22:14Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
