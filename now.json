@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T10:33:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T10:35:56-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Honky Tonk Women (Mono Version)",
-    "artist": "The Rolling Stones",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Honky_Tonk_Women_(Mono_Version).jpg",
-    "started_at": "2026-12-19T16:32:59Z",
-    "duration_seconds": 179
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
