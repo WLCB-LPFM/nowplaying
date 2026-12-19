@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T15:43:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T15:43:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Word Up! (Single Version)",
+    "artist": "Cameo",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cameo_-_Word_Up!_(Single_Version).jpg",
+    "started_at": "2026-12-19T21:43:22Z",
+    "duration_seconds": 260
+  },
   "next_poll_seconds": 10
 }
