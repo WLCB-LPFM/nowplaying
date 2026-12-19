@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-18T23:11:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T23:11:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Moonlight In Vermont",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_Moonlight_In_Vermont.jpg",
+    "started_at": "2026-12-19T05:11:06Z",
+    "duration_seconds": 247
+  },
   "next_poll_seconds": 10
 }
