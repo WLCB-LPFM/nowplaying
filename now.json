@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T11:36:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T11:38:19-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": null,
+  "track": {
+    "title": "Written All Over Your Face",
+    "artist": "Rude Boys",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rude_Boys_-_Written_All_Over_Your_Face.jpg",
+    "started_at": "2026-12-19T17:38:16Z",
+    "duration_seconds": 381
+  },
   "next_poll_seconds": 10
 }
