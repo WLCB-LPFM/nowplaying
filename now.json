@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T00:43:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T00:45:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Schruderbaft",
+    "artist": "Majed Salih",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Majed_Salih.jpg",
+    "started_at": "2026-12-19T06:45:18Z",
+    "duration_seconds": 296
+  },
   "next_poll_seconds": 10
 }
