@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:54:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T18:57:46-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Souled Out On You",
-    "artist": "Robert Finley",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Robert_Finley_-_Souled_Out_On_You.jpg",
-    "started_at": "2026-12-19T00:54:14Z",
-    "duration_seconds": 213
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
