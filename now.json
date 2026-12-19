@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T01:10:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T01:14:27-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Tonight I Celebrate My Love (feat. Roberta Flack)",
+    "artist": "Peabo Bryson & Roberta Flack",
+    "album": "Born To Love",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Peabo_Bryson_&_Roberta_Flack.jpg",
+    "started_at": "2026-12-19T07:14:08Z",
+    "duration_seconds": 183
+  },
   "next_poll_seconds": 10
 }
