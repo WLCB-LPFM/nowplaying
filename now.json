@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T06:06:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T06:11:01-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "What I Like About You",
+    "artist": "The Romantics",
+    "album": "The Romantics",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Romantics_-_What_I_Like_About_You.jpg",
+    "started_at": "2026-12-19T12:10:57Z",
+    "duration_seconds": 152
+  },
   "next_poll_seconds": 10
 }
