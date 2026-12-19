@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:07:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-18T21:11:26-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Whammer Jammer (Live)",
+    "artist": "The J. Geils Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_J._Geils_Band_-_Whammer_Jammer_(Live).jpg",
+    "started_at": "2026-12-19T03:11:17Z",
+    "duration_seconds": 169
+  },
   "next_poll_seconds": 10
 }
