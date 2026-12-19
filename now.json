@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T00:10:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T00:13:56-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "So Many Stars",
+    "artist": "Stacey Kent",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stacey_Kent_-_So_Many_Stars.jpg",
+    "started_at": "2026-12-19T06:13:43Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
