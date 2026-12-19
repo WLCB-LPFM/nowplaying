@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T13:26:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T13:27:15-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Control",
+    "artist": "Janet Jackson",
+    "album": "Control",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Janet_Jackson_-_Control.jpg",
+    "started_at": "2026-12-19T19:27:00Z",
+    "duration_seconds": 237
+  },
   "next_poll_seconds": 10
 }
