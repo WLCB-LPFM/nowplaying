@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:19:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T21:25:11-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "Deja Voodoo - Live",
-    "artist": "Kenny Wayne Shepherd",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/k/Kenny_Wayne_Shepherd.jpg",
-    "started_at": "2026-12-19T03:19:18Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
