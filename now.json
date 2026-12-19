@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T00:23:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T00:23:55-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Moon Over Bourbon Street",
+    "artist": "Sting",
+    "album": "...All This Time",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sting_-_Moon_Over_Bourbon_Street.jpg",
+    "started_at": "2026-12-19T06:23:43Z",
+    "duration_seconds": 175
+  },
   "next_poll_seconds": 10
 }
