@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T18:09:19-06:00",
-  "source": "autopost",
+  "generated": "2026-12-18T18:13:23-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "19:00",
     "genre": null
   },
-  "track": {
-    "title": "Lovely Day",
-    "artist": "Bill Withers",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bill_Withers_-_Lovely_Day.jpg",
-    "started_at": "2026-12-19T00:09:16Z",
-    "duration_seconds": 255
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
