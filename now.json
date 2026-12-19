@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T17:44:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T17:45:35-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Same Song",
+    "artist": "Digital Underground",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Digital_Underground_-_Same_Song.jpg",
+    "started_at": "2026-12-19T23:45:07Z",
+    "duration_seconds": 390
+  },
   "next_poll_seconds": 10
 }
