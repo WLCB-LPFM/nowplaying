@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T08:02:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T08:17:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dont Sit Under the Apple Tree",
+    "artist": "Glenn Miller",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Glenn_Miller_-_Dont_Sit_Under_The_Apple_Tree.jpg",
+    "started_at": "2026-12-20T14:17:12Z",
+    "duration_seconds": 194
+  },
   "next_poll_seconds": 10
 }
