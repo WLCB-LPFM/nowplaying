@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T23:23:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T23:32:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Humble & Kind",
+    "artist": "Lori McKenna",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/l/Lori_Mckenna.jpg",
+    "started_at": "2026-12-20T05:32:11Z",
+    "duration_seconds": 244
+  },
   "next_poll_seconds": 10
 }
