@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T01:01:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T01:02:29-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Nick of Time",
+    "artist": "Bonnie Raitt",
+    "album": "Nick Of Time",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bonnie_Raitt_-_Nick_Of_Time.jpg",
+    "started_at": "2026-12-20T07:02:20Z",
+    "duration_seconds": 232
+  },
   "next_poll_seconds": 10
 }
