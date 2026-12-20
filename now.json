@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T03:06:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T03:08:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Miss You at All",
+    "artist": "Norah Jones",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Norah_Jones_-_Don't_Miss_You_At_All.jpg",
+    "started_at": "2026-12-20T09:08:30Z",
+    "duration_seconds": 187
+  },
   "next_poll_seconds": 10
 }
