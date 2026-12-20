@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T14:25:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T14:31:12-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Jersey Bounce",
+    "artist": "Benny Goodman and His Orchestra, Marge Champion & Gower Champion",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-20T20:30:53Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
