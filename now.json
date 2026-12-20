@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T17:40:50-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T17:44:38-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "I Do Love You",
-    "artist": "G.Q.",
-    "album": "Disco Nights (Expanded Edition)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/G.q._-_I_Do_Love_You.jpg",
-    "started_at": "2026-12-20T23:40:24Z",
-    "duration_seconds": 262
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
