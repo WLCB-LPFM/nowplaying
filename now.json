@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-20T04:06:49-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T04:12:18-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "My Song",
-    "artist": "Keith Jarrett, Jan Garbarek, Palle Danielsson & Jon Christensen",
-    "album": "Keith Jarrett: A Celebration",
-    "artwork_url": "null",
-    "started_at": "2026-12-20T10:06:06Z",
-    "duration_seconds": 371
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
