@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T04:12:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T04:12:37-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Fools Rush In",
+    "artist": "Dean Martin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dean_Martin_-_Fools_Rush_In.jpg",
+    "started_at": "2026-12-20T10:12:31Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
