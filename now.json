@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T20:41:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T20:45:33-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Look into My Eyes",
-    "artist": "Bone Thugs-n-Harmony",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bone_Thugs-n-harmony_-_Look_Into_My_Eyes.jpg",
-    "started_at": "2026-12-20T02:41:18Z",
-    "duration_seconds": 260
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
