@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T22:16:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T22:21:44-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Winter Wonderland (feat. Russ Freeman) [Remastered]",
-    "artist": "Chet Baker Quartet",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/c/Chet_Baker_Quartet.jpg",
-    "started_at": "2026-12-20T04:15:50Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
