@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:23:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T21:28:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Bustin' Out (On Funk)",
-    "artist": "Rick James",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rick_James_-_Bustin'_Out_(On_Funk).jpg",
-    "started_at": "2026-12-20T03:23:05Z",
-    "duration_seconds": 319
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
