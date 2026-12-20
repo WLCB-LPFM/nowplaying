@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T09:16:19-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T09:18:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Baby, It's Cold Outside",
-    "artist": "Buddy Clark",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Buddy_Clark_-_Baby,_It's_Cold_Outside.jpg",
-    "started_at": "2026-12-20T15:16:17Z",
-    "duration_seconds": 142
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
