@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T18:52:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T18:53:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Sky Blue and Black",
+    "artist": "Jackson Browne",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jackson_Browne_-_Sky_Blue_And_Black.jpg",
+    "started_at": "2026-12-20T00:52:54Z",
+    "duration_seconds": 367
+  },
   "next_poll_seconds": 10
 }
