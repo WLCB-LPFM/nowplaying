@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T20:10:41-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T20:14:14-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Money In the Bank (feat. Young Buck)",
-    "artist": "Lil' Scrappy featuring Young Buck",
-    "album": "Money in the Bank (Remix) [feat. Young Buck]",
-    "artwork_url": "https://cdn.autopo.st/images/artists/l/Lil'_Scrappy_Featuring_Young_Buck.jpg",
-    "started_at": "2026-12-20T02:10:25Z",
-    "duration_seconds": 241
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
