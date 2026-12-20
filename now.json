@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T03:44:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T03:44:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Peace Piece",
+    "artist": "Bill Evans",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bill_Evans_-_Peace_Piece.jpg",
+    "started_at": "2026-12-20T09:44:27Z",
+    "duration_seconds": 404
+  },
   "next_poll_seconds": 10
 }
