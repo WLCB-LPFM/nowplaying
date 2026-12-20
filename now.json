@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T19:41:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T19:41:58-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blue Moon",
+    "artist": "Dean Martin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dean_Martin_-_Blue_Moon.jpg",
+    "started_at": "2026-12-20T01:41:40Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
