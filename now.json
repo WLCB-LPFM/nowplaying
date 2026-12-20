@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T05:59:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T06:08:35-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "New King Porter Stomp",
+    "artist": "Fletcher Henderson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Fletcher_Henderson_-_New_King_Porter_Stomp.jpg",
+    "started_at": "2026-12-20T12:08:32Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
