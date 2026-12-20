@@ -1,9 +1,18 @@
 {
-  "generated": "2026-12-20T08:57:20-06:00",
+  "generated": "2026-12-20T09:00:10-06:00",
   "source": "fallback",
-  "mode": "music_block",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
+  "show": {
+    "name": "The Original Big Band Showcase",
+    "hosts": [
+      "Denny Farrell"
+    ],
+    "automated": false,
+    "starts": "09:00",
+    "ends": "11:00",
+    "genre": "Big Band"
+  },
   "track": null,
   "next_poll_seconds": 10
 }
