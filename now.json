@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:51:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T21:51:49-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "This Gift of Life",
+    "artist": "Teddy Pendergrass",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Teddy_Pendergrass_-_This_Gift_Of_Life.jpg",
+    "started_at": "2026-12-20T03:51:46Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
