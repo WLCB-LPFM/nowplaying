@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T18:17:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T18:18:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "But Not for Me",
+    "artist": "Harry Connick, Jr.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Harry_Connick,_Jr._-_But_Not_For_Me.jpg",
+    "started_at": "2026-12-20T00:17:39Z",
+    "duration_seconds": 274
+  },
   "next_poll_seconds": 10
 }
