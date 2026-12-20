@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T06:29:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T06:39:14-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Little Things Mean a Lot",
+    "artist": "Kitty Kallen",
+    "album": "Little Things Mean a Lot (Remastered) - Single",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kitty_Kallen_-_Little_Things_Mean_A_Lot.jpg",
+    "started_at": "2026-12-20T12:39:05Z",
+    "duration_seconds": 159
+  },
   "next_poll_seconds": 10
 }
