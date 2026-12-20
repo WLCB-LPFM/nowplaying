@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T03:11:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T03:15:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Mood Indigo",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_Mood_Indigo.jpg",
+    "started_at": "2026-12-20T09:15:01Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
