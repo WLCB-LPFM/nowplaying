@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T22:35:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T22:38:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "The Christmas Song (Chestnuts Roasting On an Open Fire)",
-    "artist": "Nat 'King' Cole & John Legend",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/n/Nat_'king'_Cole_&_John_Legend.jpg",
-    "started_at": "2026-12-20T04:35:29Z",
-    "duration_seconds": 190
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
