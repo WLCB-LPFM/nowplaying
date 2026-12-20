@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T00:36:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T00:37:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Get Along Without You Very Well (Except Sometimes)",
+    "artist": "Chet Baker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chet_Baker_-_I_Get_Along_Without_You_Very_Well_(Except_Sometimes).jpg",
+    "started_at": "2026-12-20T06:36:51Z",
+    "duration_seconds": 179
+  },
   "next_poll_seconds": 10
 }
