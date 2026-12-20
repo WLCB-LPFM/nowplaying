@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T06:17:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T06:18:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It Don't Mean A Thing",
+    "artist": "Duke Ellington",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Duke_Ellington_-_It_Don't_Mean_A_Thing.jpg",
+    "started_at": "2026-12-20T12:17:57Z",
+    "duration_seconds": 238
+  },
   "next_poll_seconds": 10
 }
