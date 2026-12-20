@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T04:48:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T04:51:01-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Fountain of Sorrow (Remastered)",
+    "artist": "Jackson Browne",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jackson_Browne.jpg",
+    "started_at": "2026-12-20T10:49:12Z",
+    "duration_seconds": 412
+  },
   "next_poll_seconds": 10
 }
