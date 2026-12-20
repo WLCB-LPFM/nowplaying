@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T05:50:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T05:51:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "album": "Studio Brussel - Boitlyfe",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Eurythmics_-_Sweet_Dreams_(Are_Made_Of_This).jpg",
+    "started_at": "2026-12-20T11:50:40Z",
+    "duration_seconds": 216
+  },
   "next_poll_seconds": 10
 }
