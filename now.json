@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T07:56:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T07:57:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "How High the Moon",
+    "artist": "Les Paul & Mary Ford",
+    "album": "The Hit Makers!",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Les_Paul_&_Mary_Ford_-_How_High_The_Moon.jpg",
+    "started_at": "2026-12-20T13:57:47Z",
+    "duration_seconds": 205
+  },
   "next_poll_seconds": 10
 }
