@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T19:50:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T19:51:14-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hold You in My Arms",
+    "artist": "Ray LaMontagne",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Ray_Lamontagne_-_Hold_You_In_My_Arms.jpg",
+    "started_at": "2026-12-20T01:51:01Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
