@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-19T18:36:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T18:40:39-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Black Cow",
-    "artist": "Steely Dan",
-    "album": "Aja",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Steely_Dan_-_Black_Cow.jpg",
-    "started_at": "2026-12-20T00:35:45Z",
-    "duration_seconds": 309
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
