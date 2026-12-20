@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:47:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T21:51:33-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "A Dream",
-    "artist": "DeBarge",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Debarge_-_A_Dream.jpg",
-    "started_at": "2026-12-20T03:47:12Z",
-    "duration_seconds": 264
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
