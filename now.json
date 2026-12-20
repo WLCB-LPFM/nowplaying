@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T16:09:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T16:19:20-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Rock with You (Single Version)",
+    "artist": "Michael Jackson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Jackson_-_Rock_With_You_(Single_Version).jpg",
+    "started_at": "2026-12-20T22:19:17Z",
+    "duration_seconds": 220
+  },
   "next_poll_seconds": 10
 }
