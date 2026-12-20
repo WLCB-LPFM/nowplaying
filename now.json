@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T08:41:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T08:44:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Saturday Night (Is The Loneliest Night In The Week) [with The Bobby Tucker Singers] [78 rpm Version]",
+    "artist": "Frank Sinatra",
+    "album": "The Columbia Years (1943-1952): The Complete Recordings: Volume 1",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frank_Sinatra.jpg",
+    "started_at": "2026-12-20T14:44:44Z",
+    "duration_seconds": 163
+  },
   "next_poll_seconds": 10
 }
