@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T01:30:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T01:32:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Diamonds On the Inside",
+    "artist": "Ben Harper",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Ben_Harper_-_Diamonds_On_The_Inside.jpg",
+    "started_at": "2026-12-20T07:32:14Z",
+    "duration_seconds": 266
+  },
   "next_poll_seconds": 10
 }
