@@ -1,9 +1,18 @@
 {
-  "generated": "2026-12-20T15:57:16-06:00",
+  "generated": "2026-12-20T16:00:07-06:00",
   "source": "autopost",
-  "mode": "music_block",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
+  "show": {
+    "name": "Old School Throwbacks",
+    "hosts": [
+      "J. Cornelius"
+    ],
+    "automated": false,
+    "starts": "16:00",
+    "ends": "18:00",
+    "genre": "Hip-Hop"
+  },
   "track": {
     "title": "Sentemental Me",
     "artist": "The Ames Brothers",
