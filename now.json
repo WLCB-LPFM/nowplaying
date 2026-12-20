@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:56:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T21:59:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Friends and Lovers",
-    "artist": "Carl Anderson",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Carl_Anderson_-_Friends_And_Lovers.jpg",
-    "started_at": "2026-12-20T03:55:49Z",
-    "duration_seconds": 227
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
