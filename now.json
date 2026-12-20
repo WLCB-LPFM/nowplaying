@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T22:52:22-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T22:56:23-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "What Are You Doing New Year's Eve",
-    "artist": "Beegie Adair",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Beegie_Adair_-_What_Are_You_Doing_New_Year's_Eve.jpg",
-    "started_at": "2026-12-20T04:52:13Z",
-    "duration_seconds": 258
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
