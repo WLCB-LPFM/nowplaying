@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T19:34:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T19:37:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Weather Channel",
+    "artist": "Sheryl Crow",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sheryl_Crow_-_Weather_Channel.jpg",
+    "started_at": "2026-12-20T01:36:52Z",
+    "duration_seconds": 282
+  },
   "next_poll_seconds": 10
 }
