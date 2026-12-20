@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T22:40:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T22:46:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Twelve Variations on 'Ah, vous dirai-je maman', K. 265 feat. 300e",
-    "artist": "Stefano Ligoratti",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-20T04:40:22Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
