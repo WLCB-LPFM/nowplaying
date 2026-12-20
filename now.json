@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T00:21:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T00:27:14-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Coming Around Again",
+    "artist": "Carly Simon",
+    "album": "Reflections: Carly Simon's Greatest Hits",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Carly_Simon_-_Coming_Around_Again.jpg",
+    "started_at": "2026-12-20T06:26:56Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
