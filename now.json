@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-19T23:19:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T23:20:09-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Salt",
+    "artist": "Lizz Wright",
+    "album": "Selected Jazz 2007",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lizz_Wright_-_Salt.jpg",
+    "started_at": "2026-12-20T05:19:57Z",
+    "duration_seconds": 206
+  },
   "next_poll_seconds": 10
 }
