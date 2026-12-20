@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T04:19:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T04:24:27-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Take Ten",
+    "artist": "Paul Desmond",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Desmond_-_Take_Ten.jpg",
+    "started_at": "2026-12-20T10:24:11Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
