@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T22:25:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T22:26:31-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "I'll Be Home For Christmas",
+    "artist": "McCoy Tyner",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Mccoy_Tyner.jpg",
+    "started_at": "2026-12-20T04:26:14Z",
+    "duration_seconds": 409
+  },
   "next_poll_seconds": 10
 }
