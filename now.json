@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T01:05:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T01:06:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Explain",
+    "artist": "Cassandra Wilson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cassandra_Wilson_-_Don't_Explain.jpg",
+    "started_at": "2026-12-20T07:06:06Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
