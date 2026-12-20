@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T22:22:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T22:25:33-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Stairway To the Stars (feat. Chick Webb and His Orchestra)",
-    "artist": "Ella Fitzgerald",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/e/Ella_Fitzgerald.jpg",
-    "started_at": "2026-12-20T04:22:19Z",
-    "duration_seconds": 197
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
