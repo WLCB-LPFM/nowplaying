@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T01:56:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T01:57:09-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "These Arms Of Mine",
+    "artist": "Otis Redding",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/o/Otis_Redding_-_These_Arms_Of_Mine.jpg",
+    "started_at": "2026-12-20T07:56:54Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
