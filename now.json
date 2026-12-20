@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:40:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T21:40:24-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "My Pretending Days Are Over",
+    "artist": "The Dells",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Dells_-_My_Pretending_Days_Are_Over.jpg",
+    "started_at": "2026-12-20T03:40:09Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
