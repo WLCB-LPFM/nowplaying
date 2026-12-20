@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T16:22:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T16:28:20-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Get Down On It",
+    "artist": "Kool & The Gang",
+    "album": "smoothfm: Feel Good Favourites",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kool_&_The_Gang_-_Get_Down_On_It.jpg",
+    "started_at": "2026-12-20T22:28:13Z",
+    "duration_seconds": 208
+  },
   "next_poll_seconds": 10
 }
