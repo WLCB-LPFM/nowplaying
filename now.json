@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T15:08:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T15:08:29-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Fence Me In (feat. Vic Schoen and His Orchestra) [Single Version]",
+    "artist": "Bing Crosby & The Andrews Sisters",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bing_Crosby_&_The_Andrews_Sisters.jpg",
+    "started_at": "2026-12-20T21:08:10Z",
+    "duration_seconds": 186
+  },
   "next_poll_seconds": 10
 }
