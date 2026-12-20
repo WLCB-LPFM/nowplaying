@@ -1,18 +1,25 @@
 {
-  "generated": "2026-12-19T21:59:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-19T22:00:08-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
-    "name": "Legacy of the Wolf",
+    "name": "Late Night Chicago Radio",
     "hosts": [
-      "Cleveland \"Da\" Black Wolf"
+      "Denny Farrell"
     ],
     "automated": false,
-    "starts": "20:00",
-    "ends": "22:00",
-    "genre": null
+    "starts": "22:00",
+    "ends": "23:00",
+    "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "The Land smooth",
+    "artist": "Party Marty Ent",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Party_Marty_Ent.jpg",
+    "started_at": "2026-12-20T03:59:47Z",
+    "duration_seconds": 288
+  },
   "next_poll_seconds": 10
 }
