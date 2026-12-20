@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T10:08:44-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T10:14:25-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Besame Mucho (Remastered)",
-    "artist": "Nat 'King' Cole",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/n/Nat_'king'_Cole.jpg",
-    "started_at": "2026-12-20T16:08:34Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
