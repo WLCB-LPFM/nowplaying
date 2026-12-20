@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T10:52:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T10:57:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": null,
+  "track": {
+    "title": "In the Blue of Evening",
+    "artist": "Frank Sinatra & Tommy Dorsey",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frank_Sinatra_&_Tommy_Dorsey.jpg",
+    "started_at": "2026-12-20T16:57:16Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
