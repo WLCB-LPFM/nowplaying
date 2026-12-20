@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T21:07:07-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T21:10:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Double Dutch Bus",
-    "artist": "Frankie Smith",
-    "album": "Children Of Tomorrow",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frankie_Smith_-_Double_Dutch_Bus.jpg",
-    "started_at": "2026-12-20T03:07:02Z",
-    "duration_seconds": 230
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
