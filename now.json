@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T20:52:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-19T20:55:30-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "So Many Tears",
-    "artist": "2Pac",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/2/2pac_-_So_Many_Tears.jpg",
-    "started_at": "2026-12-20T02:52:02Z",
-    "duration_seconds": 239
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
