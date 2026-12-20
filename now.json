@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T07:41:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T07:46:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "\u041f\u043e\u0434\u043e\u0436\u0434\u0438, \u043d\u0435 \u0441\u043f\u0435\u0448\u0438 \u0443\u0445\u043e\u0434\u0438\u0442\u044c",
+    "artist": "\u0410\u043b\u0438\u043a \u0411\u0435\u043d\u0434\u0435\u0440\u0441\u043a\u0438\u0439",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-20T13:46:32Z",
+    "duration_seconds": 221
+  },
   "next_poll_seconds": 10
 }
