@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T04:36:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T04:36:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Bring It On Home To Me",
+    "artist": "Sam Cooke",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sam_Cooke_-_Bring_It_On_Home_To_Me.jpg",
+    "started_at": "2026-12-20T10:36:12Z",
+    "duration_seconds": 165
+  },
   "next_poll_seconds": 10
 }
