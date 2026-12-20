@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T05:35:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T05:35:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come on over Baby (All I Want Is You) [Radio Version]",
+    "artist": "Christina Aguilera",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Christina_Aguilera_-_Come_On_Over_Baby_(All_I_Want_Is_You)_[radio_Version].jpg",
+    "started_at": "2026-12-20T11:35:50Z",
+    "duration_seconds": 191
+  },
   "next_poll_seconds": 10
 }
