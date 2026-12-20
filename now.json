@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T03:51:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T03:51:29-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Lullaby Of Birdland",
+    "artist": "Sarah Vaughan",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sarah_Vaughan_-_Lullaby_Of_Birdland.jpg",
+    "started_at": "2026-12-20T09:51:10Z",
+    "duration_seconds": 241
+  },
   "next_poll_seconds": 10
 }
