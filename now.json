@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T01:32:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T01:34:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Misty",
+    "artist": "Samara Joy",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Samara_Joy_-_Misty.jpg",
+    "started_at": "2026-12-21T07:32:01Z",
+    "duration_seconds": 294
+  },
   "next_poll_seconds": 10
 }
