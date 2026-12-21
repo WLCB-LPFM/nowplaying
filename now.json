@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T19:10:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T19:13:12-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "How Blue Can You Get? (Live At The Regal Theatre feat. 1964)",
+    "artist": "B.B. King",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/B.b._King.jpg",
+    "started_at": "2026-12-21T01:13:00Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
