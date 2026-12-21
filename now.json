@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T00:40:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T00:40:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rikki Don't Lose That Number",
+    "artist": "Steely Dan",
+    "album": "Showbiz Kids: The Steely Dan Story 1972 - 1980",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Steely_Dan_-_Rikki_Don't_Lose_That_Number.jpg",
+    "started_at": "2026-12-21T06:40:42Z",
+    "duration_seconds": 273
+  },
   "next_poll_seconds": 10
 }
