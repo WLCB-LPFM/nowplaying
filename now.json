@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T16:06:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T16:08:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Glimpse of Us",
+    "artist": "Joji",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joji_-_Glimpse_Of_Us.jpg",
+    "started_at": "2026-12-21T22:08:23Z",
+    "duration_seconds": 234
+  },
   "next_poll_seconds": 10
 }
