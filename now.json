@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T16:02:36-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T16:06:10-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": null
   },
-  "track": {
-    "title": "JANE DOE",
-    "artist": "Kenshi Yonezu & Hikaru Utada",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-21T22:02:26Z",
-    "duration_seconds": 236
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
