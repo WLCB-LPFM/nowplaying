@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T03:00:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T03:07:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Everything I Know About Love",
+    "artist": "Laufey",
+    "album": "Everything I Know About Love",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Laufey_-_Everything_I_Know_About_Love.jpg",
+    "started_at": "2026-12-21T09:07:00Z",
+    "duration_seconds": 209
+  },
   "next_poll_seconds": 10
 }
