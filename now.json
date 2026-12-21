@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T19:50:29-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T19:52:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Blue Shadows (feat. Karen O)",
-    "artist": "The Avalanches",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Avalanches_-_Blue_Shadows_(Feat._Karen_O).jpg",
-    "started_at": "2026-12-21T01:49:57Z",
-    "duration_seconds": 160
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
