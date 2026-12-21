@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T10:57:05-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T11:00:40-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Time The Killer",
-    "artist": "Blacktop Mojo",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Blacktop_Mojo_-_Time_The_Killer.jpg",
-    "started_at": "2026-12-21T16:56:37Z",
-    "duration_seconds": 244
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
