@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:55:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T18:57:55-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Merry Christmas Emily",
-    "artist": "Cracker",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cracker_-_Merry_Christmas_Emily.jpg",
-    "started_at": "2026-12-21T00:54:10Z",
-    "duration_seconds": 236
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
