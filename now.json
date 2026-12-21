@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T08:06:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T08:10:45-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Don't You (Forget About Me)",
-    "artist": "Simple Minds",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Simple_Minds_-_Don't_You_(Forget_About_Me).jpg",
-    "started_at": "2026-12-21T14:06:35Z",
-    "duration_seconds": 261
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
