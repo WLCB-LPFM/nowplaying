@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T03:44:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T03:45:58-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Nancy (With The Laughing Face)",
+    "artist": "John Coltrane Quartet",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Coltrane_Quartet_-_Nancy_(With_The_Laughing_Face).jpg",
+    "started_at": "2026-12-21T09:45:51Z",
+    "duration_seconds": 197
+  },
   "next_poll_seconds": 10
 }
