@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T20:42:35-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T20:45:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "The Wall Street Shuffle",
-    "artist": "10cc",
-    "album": "Sheet Music",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/1/10cc_-_The_Wall_Street_Shuffle.jpg",
-    "started_at": "2026-12-21T02:42:27Z",
-    "duration_seconds": 208
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
