@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T04:57:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T04:57:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Anticipation",
+    "artist": "Carly Simon",
+    "album": "Songs from the Trees (A Musical Memoir Collection)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Carly_Simon_-_Anticipation.jpg",
+    "started_at": "2026-12-21T10:57:19Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
