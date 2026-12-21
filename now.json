@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T15:50:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T15:57:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "16:00",
     "genre": "Big Band"
   },
-  "track": null,
+  "track": {
+    "title": "Women of Gold",
+    "artist": "Soaking Music",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Soaking_Music.jpg",
+    "started_at": "2026-12-21T21:57:13Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
