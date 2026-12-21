@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:08:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T18:08:57-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "I Got Burned (feat. Tim Rogers)",
+    "artist": "The Bamboos",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Bamboos_-_I_Got_Burned_(Feat._Tim_Rogers).jpg",
+    "started_at": "2026-12-21T00:08:50Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
