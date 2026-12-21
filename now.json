@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:40:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T18:45:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Pimp My Sleigh",
+    "artist": "Houseman (from Galactic)",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Houseman_(from_Galactic)_-_Pimp_My_Sleigh.jpg",
+    "started_at": "2026-12-21T00:45:11Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
