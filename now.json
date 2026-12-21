@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T11:15:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T11:21:17-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Are You Gonna Be My Girl",
+    "artist": "Jet",
+    "album": "Get Born (Deluxe Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jet_-_Are_You_Gonna_Be_My_Girl.jpg",
+    "started_at": "2026-12-21T17:21:08Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
