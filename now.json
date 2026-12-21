@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:17:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T18:20:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Burn It Down",
-    "artist": "Los Lobos",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Los_Lobos_-_Burn_It_Down.jpg",
-    "started_at": "2026-12-21T00:17:07Z",
-    "duration_seconds": 220
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
