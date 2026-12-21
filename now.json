@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T19:45:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T19:48:20-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Moon So High",
+    "artist": "Remi Wolf & John Mayer",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-21T01:48:05Z",
+    "duration_seconds": 226
+  },
   "next_poll_seconds": 10
 }
