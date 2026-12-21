@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T05:43:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T05:44:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Glamorous (Remix)",
+    "artist": "Dj Cassius Clay",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-21T11:44:10Z",
+    "duration_seconds": 120
+  },
   "next_poll_seconds": 10
 }
