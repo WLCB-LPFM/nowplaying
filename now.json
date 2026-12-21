@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T10:27:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T10:30:38-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "It's Good to Be King",
-    "artist": "Mojo Morganfield",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/Mojo_Morganfield.jpg",
-    "started_at": "2026-12-21T16:26:50Z",
-    "duration_seconds": 232
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
