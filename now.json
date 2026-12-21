@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T21:55:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T22:04:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Son's Gonna Rise (feat. Carlos Santana)",
+    "artist": "Citizen Cope",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Citizen_Cope.jpg",
+    "started_at": "2026-12-21T04:04:33Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
