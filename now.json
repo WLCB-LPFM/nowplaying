@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T06:32:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T06:32:54-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come On Eileen (Single Edit)",
+    "artist": "Dexys Midnight Runners & Kevin Rowland",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dexys_Midnight_Runners_&_Kevin_Rowland.jpg",
+    "started_at": "2026-12-21T12:32:23Z",
+    "duration_seconds": 248
+  },
   "next_poll_seconds": 10
 }
