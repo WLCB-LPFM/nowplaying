@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T12:25:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T12:26:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ice Ice Baby (Radio Edit)",
+    "artist": "Vanilla Ice",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Vanilla_Ice_-_Ice_Ice_Baby_(Radio_Edit).jpg",
+    "started_at": "2026-12-21T18:25:48Z",
+    "duration_seconds": 232
+  },
   "next_poll_seconds": 10
 }
