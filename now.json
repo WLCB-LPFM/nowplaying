@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T06:45:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T06:46:31-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hot in Herre (Mixed)",
+    "artist": "Nelly",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nelly_-_Hot_In_Herre_(Mixed).jpg",
+    "started_at": "2026-12-21T12:45:18Z",
+    "duration_seconds": 228
+  },
   "next_poll_seconds": 10
 }
