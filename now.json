@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T00:05:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T00:06:22-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Waiting on an Angel",
+    "artist": "Ben Harper",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Ben_Harper_-_Waiting_On_An_Angel.jpg",
+    "started_at": "2026-12-21T06:06:20Z",
+    "duration_seconds": 233
+  },
   "next_poll_seconds": 10
 }
