@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T15:03:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T15:05:37-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It Could Happen to You",
+    "artist": "Jo Stafford & Paul Weston and His Orchestra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jo_Stafford_&_Paul_Weston_And_His_Orchestra.jpg",
+    "started_at": "2026-12-21T21:05:24Z",
+    "duration_seconds": 186
+  },
   "next_poll_seconds": 10
 }
