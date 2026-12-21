@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-21T00:25:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T00:30:18-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Moondance",
-    "artist": "Van Morrison",
-    "album": "Moondance (Expanded Edition)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Van_Morrison_-_Moondance.jpg",
-    "started_at": "2026-12-21T06:25:44Z",
-    "duration_seconds": 273
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
