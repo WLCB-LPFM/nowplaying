@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T21:09:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T21:10:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Taxi",
+    "artist": "Bryan Ferry",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bryan_Ferry_-_Taxi.jpg",
+    "started_at": "2026-12-21T03:10:08Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
