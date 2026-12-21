@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T15:45:30-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T15:50:42-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "16:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Take Five",
-    "artist": "The Dave Brubeck Quartet",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Dave_Brubeck_Quartet_-_Take_Five.jpg",
-    "started_at": "2026-12-21T21:45:18Z",
-    "duration_seconds": 329
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
