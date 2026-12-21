@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T12:06:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T12:07:20-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Walk This Way (feat. Aerosmith)",
+    "artist": "Run-DMC",
+    "album": "Raising Hell (Expanded Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Run-dmc_-_Walk_This_Way_(Feat._Aerosmith).jpg",
+    "started_at": "2026-12-21T18:06:58Z",
+    "duration_seconds": 291
+  },
   "next_poll_seconds": 10
 }
