@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T00:16:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T00:17:26-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Change Is Gonna Come",
+    "artist": "Sam Cooke",
+    "album": "Portrait of a Legend",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sam_Cooke_-_A_Change_Is_Gonna_Come.jpg",
+    "started_at": "2026-12-21T06:17:13Z",
+    "duration_seconds": 191
+  },
   "next_poll_seconds": 10
 }
