@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T07:42:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T07:46:47-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Billie Jean",
-    "artist": "Michael Jackson",
-    "album": "Michael Jackson 707 songs Remixes",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Jackson_-_Billie_Jean.jpg",
-    "started_at": "2026-12-21T13:42:05Z",
-    "duration_seconds": 293
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
