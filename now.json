@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:04:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T18:08:27-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Burning Down One Side",
-    "artist": "Robert Plant",
-    "album": "Burning down One Side (2006 Remaster)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Robert_Plant_-_Burning_Down_One_Side.jpg",
-    "started_at": "2026-12-21T00:04:40Z",
-    "duration_seconds": 237
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
