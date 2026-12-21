@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T19:33:21-06:00",
-  "source": "autopost",
+  "generated": "2026-12-20T19:35:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Get Away From Me (I Think I'll Love You Soon)",
-    "artist": "Julia Jacklin",
-    "album": "The Gem",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Julia_Jacklin_-_Get_Away_From_Me_(I_Think_I'll_Love_You_Soon).jpg",
-    "started_at": "2026-12-21T01:33:11Z",
-    "duration_seconds": 136
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
