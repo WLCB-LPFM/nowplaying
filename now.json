@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T10:32:20-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T10:38:02-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Why's It So Hard (Live At The Sydney Cricket Ground, Australia 1993)",
-    "artist": "Madonna",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/Madonna.jpg",
-    "started_at": "2026-12-21T16:32:11Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
