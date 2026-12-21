@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T01:45:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T01:46:48-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hey Laura",
+    "artist": "Gregory Porter",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gregory_Porter_-_Hey_Laura.jpg",
+    "started_at": "2026-12-21T07:46:30Z",
+    "duration_seconds": 199
+  },
   "next_poll_seconds": 10
 }
