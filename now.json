@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T12:29:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T12:34:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't You Want Me",
+    "artist": "The Human League",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Human_League_-_Don't_You_Want_Me.jpg",
+    "started_at": "2026-12-21T18:34:43Z",
+    "duration_seconds": 237
+  },
   "next_poll_seconds": 10
 }
