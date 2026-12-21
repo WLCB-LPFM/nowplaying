@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T07:22:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T07:26:22-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Weird Science",
+    "artist": "Oingo Boingo",
+    "album": "Dead Man's Party",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/o/Oingo_Boingo_-_Weird_Science.jpg",
+    "started_at": "2026-12-21T13:26:07Z",
+    "duration_seconds": 369
+  },
   "next_poll_seconds": 10
 }
