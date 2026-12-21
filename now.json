@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T17:45:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T17:54:43-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": null
   },
-  "track": {
-    "title": "Offering",
-    "artist": "Ravi Shankar, Fred Zlotkin, Peter Gordon, Tim Baker, Barry Finclair, Mayuki Fukuhara, Regis Iandiorio, Karen Karlsud, Sergiu Schwartz, Masako Yanagita, Al Brown, Richard Sortomme, Seymour Barab, Beverly Laudrisen, Joe Carver, Theresa Norris, Jack Kripl, Jon Gibson, Richard Peck, Lenny Pickett, Ron Sell, Keith O'Quinn, Alan Raph, Gorden Gottleib, Jeanie Gagne, Michael Riesman, S.P. Balasubrahmanyam, Madras Choir, Madras, Ronu Majumdar, Shubho Shankar, Partha Sarathy, T. Srinivasan & Abhiman Kaushal",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-21T23:45:03Z",
-    "duration_seconds": 582
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
