@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T22:12:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T22:13:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Love You Goodbye (2009 Remaster)",
+    "artist": "Thomas Dolby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/Thomas_Dolby.jpg",
+    "started_at": "2026-12-21T04:13:10Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
