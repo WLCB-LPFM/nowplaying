@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T22:29:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T22:34:56-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Field of Vision",
+    "artist": "King Gizzard & The Lizard Wizard",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/k/King_Gizzard_&_The_Lizard_Wizard.jpg",
+    "started_at": "2026-12-21T04:34:46Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
