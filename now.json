@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-20T22:19:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T22:21:06-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hyperbolicsyllabicsesquedalymistic",
+    "artist": "Isaac Hayes",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Isaac_Hayes_-_Hyperbolicsyllabicsesquedalymistic.jpg",
+    "started_at": "2026-12-21T04:20:02Z",
+    "duration_seconds": 577
+  },
   "next_poll_seconds": 10
 }
