@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-21T02:54:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T02:54:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Time After Time",
+    "artist": "Chet Baker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chet_Baker_-_Time_After_Time.jpg",
+    "started_at": "2026-12-21T08:54:16Z",
+    "duration_seconds": 167
+  },
   "next_poll_seconds": 10
 }
