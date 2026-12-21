@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-20T18:59:37-06:00",
-  "source": "fallback",
+  "generated": "2026-12-20T19:04:08-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Bour\u00e9e (2016 Steven Wilson Remix)",
+    "artist": "Jethro Tull",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jethro_Tull_-_Bour\u00e9e_(2016_Steven_Wilson_Remix).jpg",
+    "started_at": "2026-12-21T01:04:06Z",
+    "duration_seconds": 228
+  },
   "next_poll_seconds": 10
 }
