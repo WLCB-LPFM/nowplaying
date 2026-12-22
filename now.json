@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T23:53:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T23:58:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "24:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Kyrie",
-    "artist": "Mr. Mister",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mr._Mister_-_Kyrie.jpg",
-    "started_at": "2026-12-22T05:53:54Z",
-    "duration_seconds": 261
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
