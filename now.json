@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T03:06:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T03:07:05-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Taste of Honey",
+    "artist": "Patricia Barber",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Patricia_Barber.jpg",
+    "started_at": "2026-12-22T09:06:40Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
