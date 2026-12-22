@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T00:30:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T00:32:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Moonlight Serenade",
+    "artist": "Kurt Elling",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kurt_Elling_-_Moonlight_Serenade.jpg",
+    "started_at": "2026-12-22T06:31:56Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
