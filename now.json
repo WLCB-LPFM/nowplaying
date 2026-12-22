@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T08:37:41-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T08:41:29-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Mysterious Ways",
-    "artist": "U2",
-    "album": "The Best Of 1990-2000",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/u/U2_-_Mysterious_Ways.jpg",
-    "started_at": "2026-12-22T14:37:39Z",
-    "duration_seconds": 243
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
