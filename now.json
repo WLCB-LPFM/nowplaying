@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T12:36:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T12:37:31-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Bye Bye Bye",
+    "artist": "*NSYNC",
+    "album": "Crave Vol. 10: The Diamond Edition",
+    "artwork_url": "null",
+    "started_at": "2026-12-22T18:36:50Z",
+    "duration_seconds": 199
+  },
   "next_poll_seconds": 10
 }
