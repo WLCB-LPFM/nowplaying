@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T23:29:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T23:32:47-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "24:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "My Only Angel",
+    "artist": "Aerosmith & YUNGBLUD",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Aerosmith_&_Yungblud.jpg",
+    "started_at": "2026-12-22T05:32:37Z",
+    "duration_seconds": 256
+  },
   "next_poll_seconds": 10
 }
