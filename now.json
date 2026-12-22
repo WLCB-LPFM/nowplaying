@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T21:15:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-21T21:24:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Smile of Destiny",
+    "artist": "Kasbah",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/k/Kasbah.jpg",
+    "started_at": "2026-12-22T03:24:21Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
