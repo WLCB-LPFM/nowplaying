@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T08:25:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T08:26:02-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Get Busy",
+    "artist": "DJ Vlad",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dj_Vlad.jpg",
+    "started_at": "2026-12-22T14:25:54Z",
+    "duration_seconds": 169
+  },
   "next_poll_seconds": 10
 }
