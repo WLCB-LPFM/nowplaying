@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T17:09:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T17:10:28-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Karma Chameleon",
+    "artist": "Culture Club",
+    "album": "Best 80s Songs",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Culture_Club_-_Karma_Chameleon.jpg",
+    "started_at": "2026-12-22T23:10:01Z",
+    "duration_seconds": 238
+  },
   "next_poll_seconds": 10
 }
