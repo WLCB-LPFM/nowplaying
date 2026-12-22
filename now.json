@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T07:04:01-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T07:07:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Neutron Dance (12' Remix)",
-    "artist": "The Pointer Sisters",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Pointer_Sisters.jpg",
-    "started_at": "2026-12-22T13:03:35Z",
-    "duration_seconds": 333
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
