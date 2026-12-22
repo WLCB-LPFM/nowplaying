@@ -1,18 +1,16 @@
 {
-  "generated": "2026-12-22T10:58:06-06:00",
-  "source": "fallback",
-  "mode": "live",
+  "generated": "2026-12-22T11:00:18-06:00",
+  "source": "autopost",
+  "mode": "music_block",
   "automation_on": null,
-  "show": {
-    "name": "Rock of Ages",
-    "hosts": [
-      "Mark Ricky"
-    ],
-    "automated": false,
-    "starts": "09:00",
-    "ends": "11:00",
-    "genre": "Rock and Roll"
+  "show": null,
+  "track": {
+    "title": "Dancing On the Ceiling",
+    "artist": "Lionel Richie",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lionel_Richie_-_Dancing_On_The_Ceiling.jpg",
+    "started_at": "2026-12-22T17:00:13Z",
+    "duration_seconds": 271
   },
-  "track": null,
   "next_poll_seconds": 10
 }
