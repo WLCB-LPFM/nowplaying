@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T08:55:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T08:57:13-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Get Down Tonight",
+    "artist": "Kc & The Sunshine",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/k/Kc_&_The_Sunshine.jpg",
+    "started_at": "2026-12-22T14:56:56Z",
+    "duration_seconds": 194
+  },
   "next_poll_seconds": 10
 }
