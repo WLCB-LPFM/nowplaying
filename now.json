@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T12:56:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T12:57:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Heavy",
+    "artist": "Collective Soul",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Collective_Soul_-_Heavy.jpg",
+    "started_at": "2026-12-22T18:57:13Z",
+    "duration_seconds": 176
+  },
   "next_poll_seconds": 10
 }
