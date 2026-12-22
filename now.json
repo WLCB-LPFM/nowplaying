@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T03:32:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T03:33:31-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "So In Love (LP Version)",
+    "artist": "Curtis Mayfield",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Curtis_Mayfield.jpg",
+    "started_at": "2026-12-22T09:33:12Z",
+    "duration_seconds": 314
+  },
   "next_poll_seconds": 10
 }
