@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T08:21:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T08:22:13-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Warm It Up",
+    "artist": "Kris Kross",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kris_Kross_-_Warm_It_Up.jpg",
+    "started_at": "2026-12-22T14:22:05Z",
+    "duration_seconds": 229
+  },
   "next_poll_seconds": 10
 }
