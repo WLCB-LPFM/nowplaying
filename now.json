@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T10:18:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T10:22:05-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Satisfaction Guaranteed",
-    "artist": "The Firm",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Firm_-_Satisfaction_Guaranteed.jpg",
-    "started_at": "2026-12-22T16:18:09Z",
-    "duration_seconds": 249
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
