@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T03:24:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T03:25:22-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Misty",
+    "artist": "Erroll Garner",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Erroll_Garner_-_Misty.jpg",
+    "started_at": "2026-12-22T09:25:05Z",
+    "duration_seconds": 169
+  },
   "next_poll_seconds": 10
 }
