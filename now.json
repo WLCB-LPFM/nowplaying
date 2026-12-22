@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T04:05:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T04:11:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Violets for Your Furs",
+    "artist": "Billie Holiday",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Billie_Holiday_-_Violets_For_Your_Furs.jpg",
+    "started_at": "2026-12-22T10:10:48Z",
+    "duration_seconds": 206
+  },
   "next_poll_seconds": 10
 }
