@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T07:55:58-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T08:00:14-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Good Vibrations (feat. Loleatta Holloway)",
-    "artist": "Marky Mark and the Funky Bunch & Loleatta Holloway",
-    "album": "Music For The People",
-    "artwork_url": "https://cdn.autopo.st/images/artists/m/Marky_Mark_And_The_Funky_Bunch_&_Loleatta_Holloway.jpg",
-    "started_at": "2026-12-22T13:55:48Z",
-    "duration_seconds": 270
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
