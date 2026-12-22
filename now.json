@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T00:50:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T00:51:24-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Can You Believe (feat. Torin Brown & the Rude Boi)",
+    "artist": "Kofi Jenkins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/k/Kofi_Jenkins.jpg",
+    "started_at": "2026-12-22T06:51:07Z",
+    "duration_seconds": 285
+  },
   "next_poll_seconds": 10
 }
