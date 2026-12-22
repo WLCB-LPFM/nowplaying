@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T04:14:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T04:14:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "B'wana-He No Home",
+    "artist": "Michael Franks",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Franks_-_B'wana-he_No_Home.jpg",
+    "started_at": "2026-12-22T10:14:33Z",
+    "duration_seconds": 297
+  },
   "next_poll_seconds": 10
 }
