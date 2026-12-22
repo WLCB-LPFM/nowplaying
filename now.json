@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T11:36:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T11:36:23-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Circus",
+    "artist": "Britney Spears",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Britney_Spears_-_Circus.jpg",
+    "started_at": "2026-12-22T17:35:47Z",
+    "duration_seconds": 192
+  },
   "next_poll_seconds": 10
 }
