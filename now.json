@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T01:35:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T01:36:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "No Love Dying",
+    "artist": "Gregory Porter",
+    "album": "Liquid Spirit",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gregory_Porter_-_No_Love_Dying.jpg",
+    "started_at": "2026-12-22T07:36:35Z",
+    "duration_seconds": 237
+  },
   "next_poll_seconds": 10
 }
