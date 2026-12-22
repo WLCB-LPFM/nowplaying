@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T21:48:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-21T21:52:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": "Jazz"
   },
-  "track": {
-    "title": "Starboy (feat. Daft Punk)",
-    "artist": "The Weeknd",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Weeknd_-_Starboy_(Feat._Daft_Punk).jpg",
-    "started_at": "2026-12-22T03:48:28Z",
-    "duration_seconds": 237
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
