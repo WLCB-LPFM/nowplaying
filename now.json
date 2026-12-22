@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T14:50:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T14:52:08-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Out of Touch (Video Mix)",
+    "artist": "Daryl Hall & John Oates",
+    "album": "VH1 Music First: Behind The Music - The Daryl Hall & John Oates Collection",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Daryl_Hall_&_John_Oates_-_Out_Of_Touch_(Video_Mix).jpg",
+    "started_at": "2026-12-22T20:51:56Z",
+    "duration_seconds": 264
+  },
   "next_poll_seconds": 10
 }
