@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T05:12:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T05:13:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Uptown Funk (feat. Bruno Mars)",
+    "artist": "Mark Ronson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mark_Ronson_-_Uptown_Funk_(Feat._Bruno_Mars).jpg",
+    "started_at": "2026-12-22T11:13:14Z",
+    "duration_seconds": 270
+  },
   "next_poll_seconds": 10
 }
