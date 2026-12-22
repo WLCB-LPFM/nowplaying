@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T14:38:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T14:40:07-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "That's the Way (I Like It) [2004 Remaster]",
+    "artist": "KC and the Sunshine Band",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kc_And_The_Sunshine_Band_-_That's_The_Way_(I_Like_It)_[2004_Remaster].jpg",
+    "started_at": "2026-12-22T20:39:55Z",
+    "duration_seconds": 220
+  },
   "next_poll_seconds": 10
 }
