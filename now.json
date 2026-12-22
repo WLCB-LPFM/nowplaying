@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T12:22:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T12:22:54-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Need You Tonight",
+    "artist": "INXS",
+    "album": "Need You Tonight (2017 Remaster)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Inxs_-_Need_You_Tonight.jpg",
+    "started_at": "2026-12-22T18:22:37Z",
+    "duration_seconds": 181
+  },
   "next_poll_seconds": 10
 }
