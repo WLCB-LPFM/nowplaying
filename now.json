@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T14:00:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T14:02:43-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Holiday",
+    "artist": "Madonna",
+    "album": "Madonna",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Madonna_-_Holiday.jpg",
+    "started_at": "2026-12-22T20:02:35Z",
+    "duration_seconds": 215
+  },
   "next_poll_seconds": 10
 }
