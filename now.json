@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T14:29:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T14:36:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "CAN'T STOP THE FEELING! (Original Song From DreamWorks Animation's 'TROLLS')",
+    "artist": "Justin Timberlake",
+    "album": "TROLLS (Original Motion Picture Soundtrack)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Justin_Timberlake_-_Can't_Stop_The_Feeling!_(Original_Song_From_Dreamworks_Animation's_'trolls').jpg",
+    "started_at": "2026-12-22T20:36:03Z",
+    "duration_seconds": 136
+  },
   "next_poll_seconds": 10
 }
