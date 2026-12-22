@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T02:38:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T02:39:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Sweetest Taboo",
+    "artist": "Sade",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sade_-_The_Sweetest_Taboo.jpg",
+    "started_at": "2026-12-22T08:39:03Z",
+    "duration_seconds": 277
+  },
   "next_poll_seconds": 10
 }
