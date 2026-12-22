@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T11:24:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T11:27:20-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Magic Number",
+    "artist": "De La Soul",
+    "album": "3 Feet High and Rising",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/De_La_Soul_-_The_Magic_Number.jpg",
+    "started_at": "2026-12-22T17:27:02Z",
+    "duration_seconds": 197
+  },
   "next_poll_seconds": 10
 }
