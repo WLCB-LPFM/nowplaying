@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T15:18:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T15:18:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Survivor",
+    "artist": "Destiny's Child",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Destiny's_Child_-_Survivor.jpg",
+    "started_at": "2026-12-22T21:18:21Z",
+    "duration_seconds": 240
+  },
   "next_poll_seconds": 10
 }
