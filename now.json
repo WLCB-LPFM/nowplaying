@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T12:44:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T12:45:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Grab It",
+    "artist": "L'Trimm",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/L'trimm_-_Grab_It.jpg",
+    "started_at": "2026-12-22T18:44:24Z",
+    "duration_seconds": 282
+  },
   "next_poll_seconds": 10
 }
