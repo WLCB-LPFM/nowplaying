@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T03:50:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T03:50:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Embraceable You",
+    "artist": "Ella Fitzgerald",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Ella_Fitzgerald_-_Embraceable_You.jpg",
+    "started_at": "2026-12-22T09:50:34Z",
+    "duration_seconds": 293
+  },
   "next_poll_seconds": 10
 }
