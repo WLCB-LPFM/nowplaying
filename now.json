@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T16:35:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T16:36:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "California Gurls (feat. Snoop Dogg)",
+    "artist": "Katy Perry",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Katy_Perry_-_California_Gurls_(Feat._Snoop_Dogg).jpg",
+    "started_at": "2026-12-22T22:36:30Z",
+    "duration_seconds": 234
+  },
   "next_poll_seconds": 10
 }
