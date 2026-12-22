@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T15:25:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T15:25:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Don't Stop the Rock",
+    "artist": "Freestyle",
+    "album": "Don't Stop the Rock (Remastered)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Freestyle_-_Don't_Stop_The_Rock.jpg",
+    "started_at": "2026-12-22T21:24:56Z",
+    "duration_seconds": 293
+  },
   "next_poll_seconds": 10
 }
