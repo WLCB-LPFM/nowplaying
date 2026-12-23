@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T11:21:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T11:22:19-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Roadhouse Blues",
+    "artist": "The Black Moods, Robby Krieger & DIAMANTE",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-23T17:22:04Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
