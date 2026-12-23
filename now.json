@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T01:33:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T01:37:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "What a Diff'rence a Day Makes (Remastered)",
+    "artist": "Dinah Washington",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dinah_Washington.jpg",
+    "started_at": "2026-12-23T07:36:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
