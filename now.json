@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T07:51:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T07:57:21-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Barbie Girl",
+    "artist": "Aqua",
+    "album": "Barbie Girl - Single",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aqua_-_Barbie_Girl.jpg",
+    "started_at": "2026-12-23T13:57:17Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
