@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:07:37-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T09:10:14-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Shake Your Hips",
-    "artist": "The Rolling Stones",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Shake_Your_Hips.jpg",
-    "started_at": "2026-12-23T15:07:27Z",
-    "duration_seconds": 180
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
