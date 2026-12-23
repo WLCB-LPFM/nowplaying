@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:15:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T09:15:30-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Friends 2000 (Fridge Remix)",
+    "artist": "X-Trance",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/x/X-trance_-_Friends_2000_(Fridge_Remix).jpg",
+    "started_at": "2026-12-23T15:15:13Z",
+    "duration_seconds": 460
+  },
   "next_poll_seconds": 10
 }
