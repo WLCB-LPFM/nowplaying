@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T10:45:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T10:45:25-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Rock 'N' Roll Fantasy",
+    "artist": "Bad Company",
+    "album": "Desolation Angels",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bad_Company_-_Rock_'n'_Roll_Fantasy.jpg",
+    "started_at": "2026-12-23T16:44:51Z",
+    "duration_seconds": 197
+  },
   "next_poll_seconds": 10
 }
