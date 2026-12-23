@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T20:10:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T20:11:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Dream On",
+    "artist": "Aerosmith",
+    "album": "Aerosmith",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aerosmith_-_Dream_On.jpg",
+    "started_at": "2026-12-23T02:10:55Z",
+    "duration_seconds": 267
+  },
   "next_poll_seconds": 10
 }
