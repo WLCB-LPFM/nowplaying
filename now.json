@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T08:47:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T08:49:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Shake Ya Tailfeather (Radio Edit)",
+    "artist": "Murphy Lee",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Murphy_Lee.jpg",
+    "started_at": "2026-12-23T14:49:11Z",
+    "duration_seconds": 294
+  },
   "next_poll_seconds": 10
 }
