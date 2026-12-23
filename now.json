@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T11:31:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T11:42:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "End of the Line",
+    "artist": "Warren Haynes & Derek Trucks",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/w/Warren_Haynes_&_Derek_Trucks.jpg",
+    "started_at": "2026-12-23T17:41:46Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
