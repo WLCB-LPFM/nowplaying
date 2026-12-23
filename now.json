@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T16:31:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T16:32:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come On Eileen",
+    "artist": "Dexys Midnight Runners & Kevin Rowland",
+    "album": "One Hit Wonders",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dexys_Midnight_Runners_&_Kevin_Rowland_-_Come_On_Eileen.jpg",
+    "started_at": "2026-12-23T22:32:06Z",
+    "duration_seconds": 208
+  },
   "next_poll_seconds": 10
 }
