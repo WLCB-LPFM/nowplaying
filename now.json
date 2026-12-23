@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T10:17:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T10:17:52-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Hollywood",
+    "artist": "Shooting Star",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shooting_Star_-_Hollywood.jpg",
+    "started_at": "2026-12-23T16:17:25Z",
+    "duration_seconds": 252
+  },
   "next_poll_seconds": 10
 }
