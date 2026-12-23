@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:37:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:40:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I'd Rather Go Blind",
+    "artist": "Etta James",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Etta_James_-_I'd_Rather_Go_Blind.jpg",
+    "started_at": "2026-12-23T00:40:39Z",
+    "duration_seconds": 157
+  },
   "next_poll_seconds": 10
 }
