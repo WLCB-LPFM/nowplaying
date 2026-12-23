@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-23T01:46:31-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T01:49:59-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Georgia On My Mind",
-    "artist": "Ray Charles",
-    "album": "Songs For A Sunday Morning",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Ray_Charles_-_Georgia_On_My_Mind.jpg",
-    "started_at": "2026-12-23T07:46:25Z",
-    "duration_seconds": 218
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
