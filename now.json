@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T00:05:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T00:06:16-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Won't Give Up",
+    "artist": "Jason Mraz",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jason_Mraz_-_I_Won't_Give_Up.jpg",
+    "started_at": "2026-12-23T06:06:10Z",
+    "duration_seconds": 240
+  },
   "next_poll_seconds": 10
 }
