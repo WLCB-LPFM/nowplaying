@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T23:59:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T00:01:54-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Time After Time",
+    "artist": "Cassandra Wilson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cassandra_Wilson_-_Time_After_Time.jpg",
+    "started_at": "2026-12-23T06:01:50Z",
+    "duration_seconds": 248
+  },
   "next_poll_seconds": 10
 }
