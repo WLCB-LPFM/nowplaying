@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:45:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T09:46:12-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Christmas All Over Again",
+    "artist": "Tom Petty & The Heartbreakers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tom_Petty_&_The_Heartbreakers_-_Christmas_All_Over_Again.jpg",
+    "started_at": "2026-12-23T15:46:08Z",
+    "duration_seconds": 270
+  },
   "next_poll_seconds": 10
 }
