@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T13:14:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T13:22:44-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Spectral Remembrance, Pt. 1",
+    "artist": "David J Tuffley",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/David_J_Tuffley.jpg",
+    "started_at": "2026-12-23T19:22:14Z",
+    "duration_seconds": 2564
+  },
   "next_poll_seconds": 10
 }
