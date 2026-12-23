@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T17:59:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:01:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Free Man In Paris",
+    "artist": "Joni Mitchell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joni_Mitchell_-_Free_Man_In_Paris.jpg",
+    "started_at": "2026-12-23T00:01:23Z",
+    "duration_seconds": 183
+  },
   "next_poll_seconds": 10
 }
