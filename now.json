@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T19:30:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T19:30:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rock Me",
+    "artist": "Great White",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Great_White_-_Rock_Me.jpg",
+    "started_at": "2026-12-23T01:30:19Z",
+    "duration_seconds": 438
+  },
   "next_poll_seconds": 10
 }
