@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T11:05:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T11:05:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Shambala (Single Version)",
+    "artist": "Three Dog Night",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Three_Dog_Night_-_Shambala_(Single_Version).jpg",
+    "started_at": "2026-12-23T17:05:42Z",
+    "duration_seconds": 205
+  },
   "next_poll_seconds": 10
 }
