@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:46:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:46:36-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Teach Me Tonight",
+    "artist": "Dinah Washington",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dinah_Washington_-_Teach_Me_Tonight.jpg",
+    "started_at": "2026-12-23T00:46:24Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
