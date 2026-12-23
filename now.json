@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T03:23:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T03:32:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Ain't Got Nobody (06-11-37)",
+    "artist": "Fats Waller",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Fats_Waller_-_I_Ain't_Got_Nobody_(06-11-37).jpg",
+    "started_at": "2026-12-23T09:31:59Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
