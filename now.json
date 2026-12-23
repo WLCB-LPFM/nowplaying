@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T10:52:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T10:53:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Lido Shuffle ()",
+    "artist": "Boz Scaggs",
+    "album": "Put Your Foot Down And Drive",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Boz_Scaggs.jpg",
+    "started_at": "2026-12-23T16:52:52Z",
+    "duration_seconds": 221
+  },
   "next_poll_seconds": 10
 }
