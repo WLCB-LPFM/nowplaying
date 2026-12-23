@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T16:40:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T16:40:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Car Wash",
+    "artist": "Rose Royce",
+    "album": "Music For Seventies",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rose_Royce_-_Car_Wash.jpg",
+    "started_at": "2026-12-23T22:40:28Z",
+    "duration_seconds": 197
+  },
   "next_poll_seconds": 10
 }
