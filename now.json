@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:04:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:04:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Georgia On My Mind",
+    "artist": "Michael Bubl\u00e9",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Bubl\u00e9_-_Georgia_On_My_Mind.jpg",
+    "started_at": "2026-12-23T00:04:44Z",
+    "duration_seconds": 188
+  },
   "next_poll_seconds": 10
 }
