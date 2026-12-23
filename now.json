@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T01:58:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T02:04:07-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blue (Da Ba Dee;Piano Version)",
+    "artist": "Various Artists, I'm Blue & Blue (Da Ba Dee)",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/v/Various_Artists,_I'm_Blue_&_Blue_(da_Ba_Dee).jpg",
+    "started_at": "2026-12-23T08:03:50Z",
+    "duration_seconds": 226
+  },
   "next_poll_seconds": 10
 }
