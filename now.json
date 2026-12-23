@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T20:30:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T20:33:36-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "The Answer",
+    "artist": "Frank & Mahogany Rush Marino",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frank_&_Mahogany_Rush_Marino.jpg",
+    "started_at": "2026-12-23T02:33:14Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
