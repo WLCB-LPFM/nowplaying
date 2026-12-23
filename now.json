@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T04:46:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T04:46:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Midnight Secrets",
+    "artist": "Jonathan Fritz\u00e9n",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-23T10:46:24Z",
+    "duration_seconds": 361
+  },
   "next_poll_seconds": 10
 }
