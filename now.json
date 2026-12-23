@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:55:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T09:59:31-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Roll Me Away",
-    "artist": "Bob Seger & The Silver Bullet Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bob_Seger_&_The_Silver_Bullet_Band_-_Roll_Me_Away.jpg",
-    "started_at": "2026-12-23T15:54:55Z",
-    "duration_seconds": 280
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
