@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T16:58:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T17:01:12-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Upside Down (Single Version)",
+    "artist": "Diana Ross",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Diana_Ross_-_Upside_Down_(Single_Version).jpg",
+    "started_at": "2026-12-23T23:00:55Z",
+    "duration_seconds": 219
+  },
   "next_poll_seconds": 10
 }
