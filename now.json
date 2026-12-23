@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T22:48:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T22:52:28-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Life Is a Carnival",
-    "artist": "The Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Band_-_Life_Is_A_Carnival.jpg",
-    "started_at": "2026-12-23T04:48:15Z",
-    "duration_seconds": 266
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
