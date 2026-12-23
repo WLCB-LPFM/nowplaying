@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T08:16:53-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T08:19:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Wannabe",
-    "artist": "Spice Girls",
-    "album": "Now That's What I Call 1996",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Spice_Girls_-_Wannabe.jpg",
-    "started_at": "2026-12-23T14:16:32Z",
-    "duration_seconds": 172
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
