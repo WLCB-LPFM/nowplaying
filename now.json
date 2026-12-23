@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T07:47:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T07:51:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Ice Ice Baby",
-    "artist": "Vanilla Ice",
-    "album": "Ice Ice Baby",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Vanilla_Ice_-_Ice_Ice_Baby.jpg",
-    "started_at": "2026-12-23T13:47:26Z",
-    "duration_seconds": 267
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
