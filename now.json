@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T19:40:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T19:40:23-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Get Along Without You Very Well",
+    "artist": "Billie Holiday",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Billie_Holiday_-_I_Get_Along_Without_You_Very_Well.jpg",
+    "started_at": "2026-12-23T01:40:18Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
