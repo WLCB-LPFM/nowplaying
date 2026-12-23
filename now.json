@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:32:11-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T09:35:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Rock And Roll Christmas",
-    "artist": "George Thorogood & The Destroyers",
-    "album": "101 Christmas Songs",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/George_Thorogood_&_The_Destroyers_-_Rock_And_Roll_Christmas.jpg",
-    "started_at": "2026-12-23T15:31:57Z",
-    "duration_seconds": 203
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
