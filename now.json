@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:28:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:28:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Naked As We Came",
+    "artist": "Iron & Wine",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Iron_&_Wine_-_Naked_As_We_Came.jpg",
+    "started_at": "2026-12-23T00:28:38Z",
+    "duration_seconds": 153
+  },
   "next_poll_seconds": 10
 }
