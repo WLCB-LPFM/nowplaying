@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T07:06:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T07:08:55-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Two of Hearts",
+    "artist": "Stacey Q",
+    "album": "Rhino Hi-Five: Valentine's Day Songs 3",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stacey_Q_-_Two_Of_Hearts.jpg",
+    "started_at": "2026-12-23T13:07:55Z",
+    "duration_seconds": 308
+  },
   "next_poll_seconds": 10
 }
