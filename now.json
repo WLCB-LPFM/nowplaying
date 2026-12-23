@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T12:07:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T12:16:13-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "14:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Ahmad's Blues",
+    "artist": "Red Garland",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Red_Garland.jpg",
+    "started_at": "2026-12-23T18:15:49Z",
+    "duration_seconds": 449
+  },
   "next_poll_seconds": 10
 }
