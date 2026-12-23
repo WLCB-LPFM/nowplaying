@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T20:00:04-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T20:00:20-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Gatekeeper",
-    "artist": "Feist",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Feist_-_Gatekeeper.jpg",
-    "started_at": "2026-12-23T01:58:13Z",
-    "duration_seconds": 138
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
