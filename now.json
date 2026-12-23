@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T22:02:27-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T22:18:59-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Dogs",
-    "artist": "Pink Floyd",
-    "album": "Animals",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Pink_Floyd_-_Dogs.jpg",
-    "started_at": "2026-12-23T04:02:03Z",
-    "duration_seconds": 1024
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
