@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T16:17:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T16:17:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Gettin' Jiggy Wit It",
+    "artist": "Will Smith",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Will_Smith_-_Gettin'_Jiggy_Wit_It.jpg",
+    "started_at": "2026-12-23T22:17:47Z",
+    "duration_seconds": 229
+  },
   "next_poll_seconds": 10
 }
