@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T06:20:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T06:21:01-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ah ah ah ah nom de dieu (Cover)",
+    "artist": "O'Brothers",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-23T12:20:40Z",
+    "duration_seconds": 208
+  },
   "next_poll_seconds": 10
 }
