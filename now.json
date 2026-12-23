@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T00:46:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T00:46:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Warm and Tender Love",
+    "artist": "Percy Sledge",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Percy_Sledge_-_Warm_And_Tender_Love.jpg",
+    "started_at": "2026-12-23T06:46:34Z",
+    "duration_seconds": 202
+  },
   "next_poll_seconds": 10
 }
