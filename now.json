@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:43:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:43:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "J'ai Deux Amours",
+    "artist": "Madeleine Peyroux",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Madeleine_Peyroux_-_J'ai_Deux_Amours.jpg",
+    "started_at": "2026-12-23T00:43:14Z",
+    "duration_seconds": 176
+  },
   "next_poll_seconds": 10
 }
