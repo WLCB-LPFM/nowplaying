@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T03:43:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T03:44:27-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Moon Rays",
+    "artist": "Horace Silver Quintet",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Horace_Silver_Quintet_-_Moon_Rays.jpg",
+    "started_at": "2026-12-23T09:44:26Z",
+    "duration_seconds": 655
+  },
   "next_poll_seconds": 10
 }
