@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T17:24:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T17:24:59-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "No Parking (On the Dance Floor) [12' Version]",
+    "artist": "Midnight Star",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Midnight_Star.jpg",
+    "started_at": "2026-12-23T23:24:34Z",
+    "duration_seconds": 269
+  },
   "next_poll_seconds": 10
 }
