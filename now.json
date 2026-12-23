@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T07:29:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T07:33:45-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Walk This Way (Single Version)",
+    "artist": "RUN DMC, Aerosmith",
+    "album": "NOW That's What I Call Running 2017",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Run_Dmc,_Aerosmith.jpg",
+    "started_at": "2026-12-23T13:33:14Z",
+    "duration_seconds": 220
+  },
   "next_poll_seconds": 10
 }
