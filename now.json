@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:07:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:07:59-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Where Is the Love (Remastered Version)",
+    "artist": "Roberta Flack & Donny Hathaway",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Roberta_Flack_&_Donny_Hathaway.jpg",
+    "started_at": "2026-12-23T00:07:45Z",
+    "duration_seconds": 164
+  },
   "next_poll_seconds": 10
 }
