@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T17:55:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T17:56:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Connected",
+    "artist": "Stereo MC's",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stereo_Mc's_-_Connected.jpg",
+    "started_at": "2026-12-23T23:56:14Z",
+    "duration_seconds": 242
+  },
   "next_poll_seconds": 10
 }
