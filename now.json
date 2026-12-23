@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T10:48:32-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T10:52:47-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Little Bit Crazy",
-    "artist": "Blackberry Smoke",
-    "album": "Little Bit Crazy",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Blackberry_Smoke_-_Little_Bit_Crazy.jpg",
-    "started_at": "2026-12-23T16:48:13Z",
-    "duration_seconds": 286
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
