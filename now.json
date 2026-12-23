@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T16:54:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T16:55:42-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Unbelievable",
+    "artist": "EMF",
+    "album": "Schubert Dip",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Emf_-_Unbelievable.jpg",
+    "started_at": "2026-12-23T22:55:25Z",
+    "duration_seconds": 210
+  },
   "next_poll_seconds": 10
 }
