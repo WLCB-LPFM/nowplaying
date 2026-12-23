@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T11:57:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T11:58:15-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Velvet Sleep",
+    "artist": "Synth Factory",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Synth_Factory.jpg",
+    "started_at": "2026-12-23T17:58:07Z",
+    "duration_seconds": 178
+  },
   "next_poll_seconds": 10
 }
