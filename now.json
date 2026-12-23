@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T04:05:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T04:11:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Folks Who Live on the Hill",
+    "artist": "Peggy Lee",
+    "album": "Peggy Lee, Vol. 2",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Peggy_Lee_-_The_Folks_Who_Live_On_The_Hill.jpg",
+    "started_at": "2026-12-23T10:11:08Z",
+    "duration_seconds": 218
+  },
   "next_poll_seconds": 10
 }
