@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T09:50:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T09:50:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Caught Up In You",
+    "artist": "38 Special",
+    "album": "Special Forces",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/3/38_Special_-_Caught_Up_In_You.jpg",
+    "started_at": "2026-12-23T15:50:28Z",
+    "duration_seconds": 221
+  },
   "next_poll_seconds": 10
 }
