@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:51:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:52:34-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Changing Lights",
+    "artist": "Stacey Kent",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stacey_Kent_-_The_Changing_Lights.jpg",
+    "started_at": "2026-12-23T00:52:03Z",
+    "duration_seconds": 389
+  },
   "next_poll_seconds": 10
 }
