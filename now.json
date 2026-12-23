@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T04:40:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T04:40:53-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Tupelo Honey feat. Angel",
+    "artist": "Cassandra Wilson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Cassandra_Wilson.jpg",
+    "started_at": "2026-12-23T10:40:44Z",
+    "duration_seconds": 338
+  },
   "next_poll_seconds": 10
 }
