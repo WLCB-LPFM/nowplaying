@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T20:07:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-22T20:10:51-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": {
-    "title": "Somebody (2024 Remaster)",
-    "artist": "Aerosmith",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aerosmith_-_Somebody_(2024_Remaster).jpg",
-    "started_at": "2026-12-23T02:07:10Z",
-    "duration_seconds": 226
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
