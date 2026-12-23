@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-22T18:10:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T18:10:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Once Upon a Summertime",
+    "artist": "Blossom Dearie",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Blossom_Dearie_-_Once_Upon_A_Summertime.jpg",
+    "started_at": "2026-12-23T00:10:42Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
