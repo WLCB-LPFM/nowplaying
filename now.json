@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T20:02:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-22T20:03:57-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Funk"
   },
-  "track": null,
+  "track": {
+    "title": "Make It",
+    "artist": "Aerosmith",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aerosmith_-_Make_It.jpg",
+    "started_at": "2026-12-23T02:03:50Z",
+    "duration_seconds": 221
+  },
   "next_poll_seconds": 10
 }
