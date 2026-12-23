@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T00:26:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T00:28:57-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cry Me A River",
+    "artist": "Diana Krall",
+    "album": "The Look of Love",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Diana_Krall_-_Cry_Me_A_River.jpg",
+    "started_at": "2026-12-23T06:28:39Z",
+    "duration_seconds": 280
+  },
   "next_poll_seconds": 10
 }
