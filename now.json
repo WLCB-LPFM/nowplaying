@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T10:56:39-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T11:00:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Right Next Door (Because of Me)",
-    "artist": "Robert Cray",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Robert_Cray_-_Right_Next_Door_(Because_Of_Me).jpg",
-    "started_at": "2026-12-23T16:56:30Z",
-    "duration_seconds": 259
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
