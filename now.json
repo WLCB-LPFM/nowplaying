@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T06:50:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T06:51:59-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Love Shack",
+    "artist": "The B-52's",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_B-52's_-_Love_Shack.jpg",
+    "started_at": "2026-12-23T12:51:47Z",
+    "duration_seconds": 321
+  },
   "next_poll_seconds": 10
 }
