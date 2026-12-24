@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:18:38-06:00",
-  "source": "autopost",
+  "generated": "2026-12-24T17:20:19-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Double Shot (Of My Baby's Love) [Rerecorded]",
-    "artist": "Swingin' Medallions",
-    "album": "60's Jukebox Hits - Vol. 2",
-    "artwork_url": "https://cdn.autopo.st/images/artists/s/Swingin'_Medallions.jpg",
-    "started_at": "2026-12-24T23:18:30Z",
-    "duration_seconds": 115
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
