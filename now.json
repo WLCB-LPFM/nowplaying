@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T03:43:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T04:09:28-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "FESTIVAL",
+    "artist": "Gorilla Record's",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-24T10:09:11Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
