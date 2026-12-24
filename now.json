@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:59:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:59:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Jingle Bells (with The Ken Lane Singers)",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_Jingle_Bells_(With_The_Ken_Lane_Singers).jpg",
+    "started_at": "2026-12-24T01:59:51Z",
+    "duration_seconds": 155
+  },
   "next_poll_seconds": 10
 }
