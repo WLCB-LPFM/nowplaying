@@ -1,9 +1,19 @@
 {
-  "generated": "2026-12-23T18:59:49-06:00",
+  "generated": "2026-12-23T19:00:04-06:00",
   "source": "fallback",
-  "mode": "music_block",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
+  "show": {
+    "name": "The Mix",
+    "hosts": [
+      "Tony Young",
+      "Carolyn Carmody"
+    ],
+    "automated": false,
+    "starts": "19:00",
+    "ends": "22:00",
+    "genre": "Variety"
+  },
   "track": null,
   "next_poll_seconds": 10
 }
