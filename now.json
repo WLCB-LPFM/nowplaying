@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T20:26:22-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T20:31:35-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Same Old Lang Syne",
-    "artist": "Dan Fogelberg",
-    "album": "The Innocent Age",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dan_Fogelberg_-_Same_Old_Lang_Syne.jpg",
-    "started_at": "2026-12-24T02:26:19Z",
-    "duration_seconds": 319
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
