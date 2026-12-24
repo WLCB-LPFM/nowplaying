@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:13:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T19:15:38-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Glasgow Love Theme",
-    "artist": "Craig Armstrong",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Craig_Armstrong_-_Glasgow_Love_Theme.jpg",
-    "started_at": "2026-12-24T01:13:46Z",
-    "duration_seconds": 125
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
