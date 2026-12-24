@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:23:57-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:27:29-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "I'll Be Home For Christmas",
-    "artist": "Carpenters",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Carpenters_-_I'll_Be_Home_For_Christmas.jpg",
-    "started_at": "2026-12-24T03:23:45Z",
-    "duration_seconds": 229
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
