@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T23:05:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T23:06:15-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Landslide",
+    "artist": "Stacey Kent",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Stacey_Kent_-_Landslide.jpg",
+    "started_at": "2026-12-24T05:06:08Z",
+    "duration_seconds": 228
+  },
   "next_poll_seconds": 10
 }
