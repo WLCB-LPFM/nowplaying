@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:41:17-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:45:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Calico Christmas",
-    "artist": "Lana Del Rey",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lana_Del_Rey_-_Calico_Christmas.jpg",
-    "started_at": "2026-12-24T03:41:07Z",
-    "duration_seconds": 258
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
