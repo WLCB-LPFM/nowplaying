@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:49:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:51:15-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Peace On Earth  feat.  The Little Drummer Boy",
-    "artist": "Bing Crosby, David Bowie & London Symphony Orchestra",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bing_Crosby,_David_Bowie_&_London_Symphony_Orchestra.jpg",
-    "started_at": "2026-12-24T03:48:48Z",
-    "duration_seconds": 159
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
