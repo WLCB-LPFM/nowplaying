@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T15:33:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T15:42:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dokhtar Tajik",
+    "artist": "Rukhsar Naaz",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-24T21:41:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
