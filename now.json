@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:48:27-06:00",
-  "source": "autopost",
+  "generated": "2026-12-24T17:51:03-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "If I Get Home On Christmas Day",
-    "artist": "Elvis Presley",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Elvis_Presley_-_If_I_Get_Home_On_Christmas_Day.jpg",
-    "started_at": "2026-12-24T23:48:19Z",
-    "duration_seconds": 173
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
