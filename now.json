@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:40:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-24T17:42:27-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "(i'm getting) nuttin' for christmas",
-    "artist": "Barry Gordon & Art Mooney & His Orchestra",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-24T23:40:05Z",
-    "duration_seconds": 154
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
