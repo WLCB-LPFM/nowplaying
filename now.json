@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T07:00:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T08:55:24-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Have Yourself a Merry Little Christmas",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_Have_Yourself_A_Merry_Little_Christmas.jpg",
+    "started_at": "2026-12-24T14:55:19Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
