@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:27:18-06:00",
-  "source": "autopost",
+  "generated": "2026-12-24T17:30:38-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "I Believe In Father Christmas",
-    "artist": "Greg Lake",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Greg_Lake_-_I_Believe_In_Father_Christmas.jpg",
-    "started_at": "2026-12-24T23:27:13Z",
-    "duration_seconds": 212
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
