@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:19:00-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T19:22:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "River",
-    "artist": "Joni Mitchell",
-    "album": "River",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joni_Mitchell_-_River.jpg",
-    "started_at": "2026-12-24T01:18:56Z",
-    "duration_seconds": 245
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
