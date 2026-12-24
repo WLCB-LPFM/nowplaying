@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T04:54:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T05:06:11-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A' campagnola a modo mio (Base in SOL)",
+    "artist": "Anthony e Mario Productions",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/a/Anthony_E_Mario_Productions.jpg",
+    "started_at": "2026-12-24T11:05:57Z",
+    "duration_seconds": 189
+  },
   "next_poll_seconds": 10
 }
