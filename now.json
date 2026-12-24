@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:45:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:46:06-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Twelve Days of Christmas",
+    "artist": "John Denver & The Muppets",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Denver_&_The_Muppets_-_Twelve_Days_Of_Christmas.jpg",
+    "started_at": "2026-12-24T01:45:36Z",
+    "duration_seconds": 258
+  },
   "next_poll_seconds": 10
 }
