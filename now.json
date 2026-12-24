@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T06:21:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T06:27:17-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Juhi Re Juhi",
+    "artist": "Nirmal Das",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-24T12:27:01Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
