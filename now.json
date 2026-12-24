@@ -1,9 +1,18 @@
 {
-  "generated": "2026-12-24T16:57:52-06:00",
+  "generated": "2026-12-24T17:00:08-06:00",
   "source": "autopost",
-  "mode": "music_block",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
+  "show": {
+    "name": "Brick's Rockheads",
+    "hosts": [
+      "Brick Brecker"
+    ],
+    "automated": false,
+    "starts": "17:00",
+    "ends": "18:00",
+    "genre": "Rock and Roll"
+  },
   "track": {
     "title": "I Want You for Christmas! (Remastered)",
     "artist": "Mae Questel (Betty Boop)",
