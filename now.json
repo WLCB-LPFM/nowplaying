@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:04:42-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:07:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Mary, Did You Know? (Duet With Wynonna Judd)",
-    "artist": "Kenny Rogers with Wynonna Judd",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-24T03:04:24Z",
-    "duration_seconds": 213
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
