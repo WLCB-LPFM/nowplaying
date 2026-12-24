@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T20:20:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T20:20:25-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Santa Baby",
+    "artist": "Emma Bunton",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Emma_Bunton_-_Santa_Baby.jpg",
+    "started_at": "2026-12-24T02:20:16Z",
+    "duration_seconds": 195
+  },
   "next_poll_seconds": 10
 }
