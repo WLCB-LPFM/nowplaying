@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T00:43:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T00:54:14-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blue Christmas",
+    "artist": "Doye O'Dell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Doye_O'dell.jpg",
+    "started_at": "2026-12-24T06:53:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
