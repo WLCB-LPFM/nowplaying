@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T20:45:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T20:48:31-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "O Come, O Come Emmanuel",
-    "artist": "Enya",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/e/Enya.jpg",
-    "started_at": "2026-12-24T02:45:06Z",
-    "duration_seconds": 220
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
