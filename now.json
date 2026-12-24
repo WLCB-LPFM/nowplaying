@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T22:30:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T22:31:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come Spring",
+    "artist": "Megan Wofford",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Megan_Wofford.jpg",
+    "started_at": "2026-12-24T04:30:53Z",
+    "duration_seconds": 184
+  },
   "next_poll_seconds": 10
 }
