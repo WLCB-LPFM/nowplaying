@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:56:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:59:05-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "two queens in a king sized bed",
-    "artist": "girl in red",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Girl_In_Red_-_Two_Queens_In_A_King_Sized_Bed.jpg",
-    "started_at": "2026-12-24T03:56:02Z",
-    "duration_seconds": 191
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
