@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T18:30:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T18:32:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Social Call",
+    "artist": "Samara Joy",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Samara_Joy_-_Social_Call.jpg",
+    "started_at": "2026-12-24T00:32:18Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
