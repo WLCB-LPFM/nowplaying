@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T06:33:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T06:48:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Jingling Red Balls",
+    "artist": "C-Netik",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/C-netik.jpg",
+    "started_at": "2026-12-24T12:48:23Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
