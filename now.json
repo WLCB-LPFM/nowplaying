@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:26:40-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T19:30:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "O Holy Night",
-    "artist": "Josh Groban",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Josh_Groban_-_O_Holy_Night.jpg",
-    "started_at": "2026-12-24T01:26:18Z",
-    "duration_seconds": 289
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
