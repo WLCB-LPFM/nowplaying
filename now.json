@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T20:16:50-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T20:20:09-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Pretty Paper",
-    "artist": "Dolly Parton & Willie Nelson",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dolly_Parton_&_Willie_Nelson.jpg",
-    "started_at": "2026-12-24T02:16:41Z",
-    "duration_seconds": 214
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
