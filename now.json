@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:07:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T21:10:25-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Christmas Eve  feat.  Sarajevo 12 feat. 24 (Narrated Version)",
+    "artist": "Trans-Siberian Orchestra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/Trans-siberian_Orchestra.jpg",
+    "started_at": "2026-12-24T03:10:11Z",
+    "duration_seconds": 259
+  },
   "next_poll_seconds": 10
 }
