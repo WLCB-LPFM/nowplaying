@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:12:48-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:16:06-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "When a Child Is Born",
-    "artist": "Johnny Mathis",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Johnny_Mathis_-_When_A_Child_Is_Born.jpg",
-    "started_at": "2026-12-24T03:12:30Z",
-    "duration_seconds": 224
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
