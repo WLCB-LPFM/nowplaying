@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:41:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:42:59-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "The Christians and the Pagans",
+    "artist": "Dar Williams",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dar_Williams_-_The_Christians_And_The_Pagans.jpg",
+    "started_at": "2026-12-24T01:42:46Z",
+    "duration_seconds": 186
+  },
   "next_poll_seconds": 10
 }
