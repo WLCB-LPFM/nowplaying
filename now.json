@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:15:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:15:54-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Snow Miser vs. Heat Miser",
+    "artist": "Rich Chambers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rich_Chambers_-_Snow_Miser_Vs._Heat_Miser.jpg",
+    "started_at": "2026-12-24T01:15:38Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
