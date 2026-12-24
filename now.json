@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:22:29-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T17:23:14-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Wild Thing",
+    "artist": "The Troggs",
+    "album": "The Troggs - Wild Thing",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Troggs_-_Wild_Thing.jpg",
+    "started_at": "2026-12-24T23:22:39Z",
+    "duration_seconds": 122
+  },
   "next_poll_seconds": 10
 }
