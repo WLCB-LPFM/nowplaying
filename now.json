@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:36:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:37:12-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Medley: The Holly and the Ivy  feat.  Traditions of Christmas",
+    "artist": "Mannheim Steamroller",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Mannheim_Steamroller.jpg",
+    "started_at": "2026-12-24T01:36:59Z",
+    "duration_seconds": 392
+  },
   "next_poll_seconds": 10
 }
