@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T20:57:21-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T21:01:08-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "It Came Upon a Midnight Clear",
-    "artist": "Aaron Neville",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aaron_Neville_-_It_Came_Upon_A_Midnight_Clear.jpg",
-    "started_at": "2026-12-24T02:57:15Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
