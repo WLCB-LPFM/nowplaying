@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T22:13:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T22:13:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Left My Heart in San Francisco (Single Version)",
+    "artist": "Tony Bennett",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tony_Bennett_-_I_Left_My_Heart_In_San_Francisco_(Single_Version).jpg",
+    "started_at": "2026-12-24T04:13:27Z",
+    "duration_seconds": 170
+  },
   "next_poll_seconds": 10
 }
