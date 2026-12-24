@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-23T22:55:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T22:59:49-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Waters of March",
-    "artist": "Cassandra Wilson",
-    "album": "Music For Wedding Party",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cassandra_Wilson_-_Waters_Of_March.jpg",
-    "started_at": "2026-12-24T04:55:37Z",
-    "duration_seconds": 266
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
