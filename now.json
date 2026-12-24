@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T23:57:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T23:57:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Love Letters",
+    "artist": "Nat 'King' Cole",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/n/Nat_'king'_Cole.jpg",
+    "started_at": "2026-12-24T05:57:41Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
