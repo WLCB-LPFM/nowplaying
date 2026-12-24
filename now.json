@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:33:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T19:36:14-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Winter Wonderland",
-    "artist": "Eurythmics",
-    "album": "A Very Special Christmas",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Eurythmics_-_Winter_Wonderland.jpg",
-    "started_at": "2026-12-24T01:32:51Z",
-    "duration_seconds": 215
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
