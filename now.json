@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T22:02:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T22:03:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stille Nacht (Silent Night)",
+    "artist": "Mannheim Steamroller",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mannheim_Steamroller_-_Stille_Nacht_(Silent_Night).jpg",
+    "started_at": "2026-12-24T04:03:06Z",
+    "duration_seconds": 329
+  },
   "next_poll_seconds": 10
 }
