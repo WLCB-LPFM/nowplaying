@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T04:20:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T04:27:57-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "There\u2019s A Christmas Tree In Heaven",
+    "artist": "The Four Aces",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Four_Aces.jpg",
+    "started_at": "2026-12-24T10:27:47Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
