@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-23T18:39:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T18:39:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I've Got Dreams To Remember (Alternate Take)",
+    "artist": "Otis Redding",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/o/Otis_Redding_-_I've_Got_Dreams_To_Remember_(Alternate_Take).jpg",
+    "started_at": "2026-12-24T00:39:39Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
