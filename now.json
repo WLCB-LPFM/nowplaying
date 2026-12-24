@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:51:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T21:52:41-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "I Want a Hippopotamus for Christmas (feat. Lauren Tyler Scott)",
+    "artist": "Scott Bradlee's Postmodern Jukebox & Postmodern Jukebox",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-24T03:52:27Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
