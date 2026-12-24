@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T02:57:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T03:02:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Jingle Bells",
+    "artist": "The Revelers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Revelers.jpg",
+    "started_at": "2026-12-24T09:02:28Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
