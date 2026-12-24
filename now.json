@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:49:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:56:37-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "2000 Miles",
+    "artist": "Pretenders",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Pretenders_-_2000_Miles.jpg",
+    "started_at": "2026-12-24T01:56:15Z",
+    "duration_seconds": 212
+  },
   "next_poll_seconds": 10
 }
