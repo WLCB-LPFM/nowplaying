@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:06:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-23T19:07:42-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "The First No\u00ebl",
+    "artist": "Andy Williams",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Andy_Williams_-_The_First_No\u00ebl.jpg",
+    "started_at": "2026-12-24T01:07:36Z",
+    "duration_seconds": 157
+  },
   "next_poll_seconds": 10
 }
