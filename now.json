@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:57:03-06:00",
-  "source": "autopost",
+  "generated": "2026-12-24T17:59:11-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Mony Mony",
-    "artist": "Tommy James & The Shondells",
-    "album": "60's Summer Pop",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tommy_James_&_The_Shondells_-_Mony_Mony.jpg",
-    "started_at": "2026-12-24T23:56:56Z",
-    "duration_seconds": 145
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
