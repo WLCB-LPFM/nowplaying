@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T17:51:03-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T17:52:01-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "The Letter",
+    "artist": "The Box Tops",
+    "album": "Best Of Music - Oldies",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Box_Tops_-_The_Letter.jpg",
+    "started_at": "2026-12-24T23:51:41Z",
+    "duration_seconds": 118
+  },
   "next_poll_seconds": 10
 }
