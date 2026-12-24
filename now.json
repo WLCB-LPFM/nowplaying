@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T19:39:51-06:00",
-  "source": "autopost",
+  "generated": "2026-12-23T19:41:46-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Christmas (Baby Please Come Home)",
-    "artist": "U2",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/u/U2_-_Christmas_(Baby_Please_Come_Home).jpg",
-    "started_at": "2026-12-24T01:39:37Z",
-    "duration_seconds": 140
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
