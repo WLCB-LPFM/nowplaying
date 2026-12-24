@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T16:55:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T16:57:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Want You for Christmas! (Remastered)",
+    "artist": "Mae Questel (Betty Boop)",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-24T22:57:39Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
