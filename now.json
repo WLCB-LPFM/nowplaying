@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:58:01-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T11:00:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Christmas Is the Time to Say 'I Love You'",
-    "artist": "Billy Squier",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Billy_Squier_-_Christmas_Is_The_Time_To_Say_'i_Love_You'.jpg",
-    "started_at": "2026-12-25T16:57:44Z",
-    "duration_seconds": 174
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
