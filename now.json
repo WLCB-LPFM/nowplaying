@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:27:52-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T09:30:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Happy Xmas (War Is Over) [feat. The Harlem Community Choir]",
-    "artist": "John Lennon & The Plastic Ono Band",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/j/John_Lennon_&_The_Plastic_Ono_Band.jpg",
-    "started_at": "2026-12-25T15:27:38Z",
-    "duration_seconds": 214
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
