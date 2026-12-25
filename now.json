@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T01:57:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T02:11:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I\u2019ll Be Home for Christmas",
+    "artist": "Bull Moose Jackson & His Buffalo Bearcats",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-25T08:11:22Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
