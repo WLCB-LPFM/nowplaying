@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T00:27:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T01:03:09-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "(There's No Place Like) Home for the Holidays (1959 Version)",
+    "artist": "Perry Como",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Perry_Como.jpg",
+    "started_at": "2026-12-25T07:02:55Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
