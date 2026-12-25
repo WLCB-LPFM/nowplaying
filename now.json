@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:43:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T10:43:49-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "A Winters Tale",
+    "artist": "The Moody Blues",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Moody_Blues.jpg",
+    "started_at": "2026-12-25T16:43:37Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
