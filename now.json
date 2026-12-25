@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T17:15:38-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T17:18:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Get Off of My Cloud",
-    "artist": "The Rolling Stones",
-    "album": "Hot Rocks 1964-1971",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Get_Off_Of_My_Cloud.jpg",
-    "started_at": "2026-12-25T23:15:25Z",
-    "duration_seconds": 177
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
