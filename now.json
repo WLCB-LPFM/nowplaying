@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T11:00:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T11:02:46-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Jingle Bell Blues",
+    "artist": "Billy F Gibbons",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Billy_F_Gibbons_-_Jingle_Bell_Blues.jpg",
+    "started_at": "2026-12-25T17:02:33Z",
+    "duration_seconds": 235
+  },
   "next_poll_seconds": 10
 }
