@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T05:29:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T05:35:53-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I'll Be Home For Christmas",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_I'll_Be_Home_For_Christmas.jpg",
+    "started_at": "2026-12-25T11:35:21Z",
+    "duration_seconds": 178
+  },
   "next_poll_seconds": 10
 }
