@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:00:55-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T10:04:59-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "All I Want for Christmas Is You",
-    "artist": "Foghat",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Foghat_-_All_I_Want_For_Christmas_Is_You.jpg",
-    "started_at": "2026-12-25T16:00:53Z",
-    "duration_seconds": 251
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
