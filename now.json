@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:40:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T09:42:23-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Your a Mean One Mr Grinch",
-    "artist": "Allan Sherman",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/a/Allan_Sherman.jpg",
-    "started_at": "2026-12-25T15:39:35Z",
-    "duration_seconds": 171
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
