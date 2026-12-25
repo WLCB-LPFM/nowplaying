@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:09:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T09:09:17-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Back Door Santa",
+    "artist": "B.B. King",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/B.b._King_-_Back_Door_Santa.jpg",
+    "started_at": "2026-12-25T15:08:43Z",
+    "duration_seconds": 205
+  },
   "next_poll_seconds": 10
 }
