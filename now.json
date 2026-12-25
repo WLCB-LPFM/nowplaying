@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T11:52:25-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T11:56:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "That Spirit Of Christmas (Remastered)",
-    "artist": "Ray Charles",
-    "album": "The Spirit Of Christmas",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Ray_Charles_-_That_Spirit_Of_Christmas_(Remastered).jpg",
-    "started_at": "2026-12-25T17:52:12Z",
-    "duration_seconds": 271
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
