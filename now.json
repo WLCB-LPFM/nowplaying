@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:00:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T09:04:46-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Merry, Merry Christmas",
+    "artist": "Keb' Mo'",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Keb'_Mo'_-_Merry,_Merry_Christmas.jpg",
+    "started_at": "2026-12-25T15:04:32Z",
+    "duration_seconds": 275
+  },
   "next_poll_seconds": 10
 }
