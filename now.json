@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T07:15:27-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T07:16:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Here We Come a-Caroling  feat.  We Wish You a Merry Christmas",
-    "artist": "Perry Como",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/p/Perry_Como.jpg",
-    "started_at": "2026-12-25T13:15:03Z",
-    "duration_seconds": 98
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
