@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:38:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T10:39:59-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Thank God It's Christmas... Again!",
+    "artist": "Queen",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/q/Queen_-_Thank_God_It's_Christmas..._Again!.jpg",
+    "started_at": "2026-12-25T16:39:33Z",
+    "duration_seconds": 248
+  },
   "next_poll_seconds": 10
 }
