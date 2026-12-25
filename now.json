@@ -1,17 +1,18 @@
 {
-  "generated": "2026-12-24T17:59:11-06:00",
+  "generated": "2026-12-24T18:00:09-06:00",
   "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
-    "name": "Brick's Rockheads",
+    "name": "Red-Pill",
     "hosts": [
-      "Brick Brecker"
+      "Dino Gradisca",
+      "Rocco Martinelli"
     ],
     "automated": false,
-    "starts": "17:00",
-    "ends": "18:00",
-    "genre": "Rock and Roll"
+    "starts": "18:00",
+    "ends": "22:00",
+    "genre": null
   },
   "track": null,
   "next_poll_seconds": 10
