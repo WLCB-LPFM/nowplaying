@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T23:31:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T23:31:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Want My Baby for Christmas",
+    "artist": "Jimmy Liggins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jimmy_Liggins_-_I_Want_My_Baby_For_Christmas.jpg",
+    "started_at": "2026-12-25T05:31:28Z",
+    "duration_seconds": 161
+  },
   "next_poll_seconds": 10
 }
