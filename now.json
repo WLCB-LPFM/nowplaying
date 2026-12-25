@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T00:22:07-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T00:25:00-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Have Yourself a Merry Little Christmas",
+    "artist": "Judy Garland",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Judy_Garland_-_Have_Yourself_A_Merry_Little_Christmas.jpg",
+    "started_at": "2026-12-25T06:24:57Z",
+    "duration_seconds": 164
+  },
   "next_poll_seconds": 10
 }
