@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T11:16:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T11:17:02-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Gettin' in the Mood (For Christmas)",
+    "artist": "The Brian Setzer Orchestra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Brian_Setzer_Orchestra_-_Gettin'_In_The_Mood_(For_Christmas).jpg",
+    "started_at": "2026-12-25T17:17:01Z",
+    "duration_seconds": 214
+  },
   "next_poll_seconds": 10
 }
