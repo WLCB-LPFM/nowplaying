@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T11:35:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T11:38:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Christmas in Dixie",
-    "artist": "Alabama",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Alabama_-_Christmas_In_Dixie.jpg",
-    "started_at": "2026-12-25T17:34:54Z",
-    "duration_seconds": 215
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
