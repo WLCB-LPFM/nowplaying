@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:24:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T09:25:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "White Christmas",
+    "artist": "Eric Clapton",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Eric_Clapton_-_White_Christmas.jpg",
+    "started_at": "2026-12-25T15:24:47Z",
+    "duration_seconds": 178
+  },
   "next_poll_seconds": 10
 }
