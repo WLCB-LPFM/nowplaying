@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:14:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T10:17:21-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Leroy the Redneck Reindeer",
-    "artist": "Joe Diffie",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joe_Diffie_-_Leroy_The_Redneck_Reindeer.jpg",
-    "started_at": "2026-12-25T16:14:12Z",
-    "duration_seconds": 197
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
