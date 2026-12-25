@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T04:46:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T04:55:49-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Merry Christmas Baby",
+    "artist": "Johnny Moore's Three Blazers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Johnny_Moore's_Three_Blazers_-_Merry_Christmas_Baby.jpg",
+    "started_at": "2026-12-25T10:55:39Z",
+    "duration_seconds": 169
+  },
   "next_poll_seconds": 10
 }
