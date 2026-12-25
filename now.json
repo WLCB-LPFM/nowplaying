@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T07:11:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T07:12:22-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I\u2019ll Be Home for Christmas",
+    "artist": "Eddy Howard",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Eddy_Howard.jpg",
+    "started_at": "2026-12-25T13:12:08Z",
+    "duration_seconds": 209
+  },
   "next_poll_seconds": 10
 }
