@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T02:44:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T02:44:27-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Hark! The Herald Angels Sing (1907)",
+    "artist": "Hendry Burr",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-25T08:44:04Z",
+    "duration_seconds": 157
+  },
   "next_poll_seconds": 10
 }
