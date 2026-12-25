@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T21:50:34-06:00",
-  "source": "autopost",
+  "generated": "2026-12-24T21:53:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Adeste Fideles",
-    "artist": "Bing Crosby",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_Adeste_Fideles.jpg",
-    "started_at": "2026-12-25T03:50:28Z",
-    "duration_seconds": 193
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
