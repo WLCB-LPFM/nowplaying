@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:42:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T09:43:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "I Want You for Christmas",
+    "artist": "Cheap Trick",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Cheap_Trick_-_I_Want_You_For_Christmas.jpg",
+    "started_at": "2026-12-25T15:42:55Z",
+    "duration_seconds": 246
+  },
   "next_poll_seconds": 10
 }
