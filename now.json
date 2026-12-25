@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T02:52:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T03:00:35-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Gonna Have a Merry Christmas",
+    "artist": "The Robins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Robins.jpg",
+    "started_at": "2026-12-25T09:00:11Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
