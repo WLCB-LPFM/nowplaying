@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T05:54:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T05:58:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "vintage oldies playing in another room part 4",
+    "artist": "Oldies Playing in another room",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-25T11:57:48Z",
+    "duration_seconds": 1198
+  },
   "next_poll_seconds": 10
 }
