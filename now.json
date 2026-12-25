@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T09:31:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T09:34:18-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Blues For Christmas",
-    "artist": "John Lee Hooker",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/j/John_Lee_Hooker_-_Blues_For_Christmas.jpg",
-    "started_at": "2026-12-25T15:31:04Z",
-    "duration_seconds": 200
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
