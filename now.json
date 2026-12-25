@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T03:24:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T03:24:18-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Snow Man Rock",
+    "artist": "Big Bud",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Big_Bud_-_Snow_Man_Rock.jpg",
+    "started_at": "2026-12-25T09:24:03Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
