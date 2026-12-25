@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-25T02:41:15-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T02:44:08-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "The Christmas Waltz",
-    "artist": "Frank Sinatra",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_The_Christmas_Waltz.jpg",
-    "started_at": "2026-12-25T08:41:00Z",
-    "duration_seconds": 192
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
