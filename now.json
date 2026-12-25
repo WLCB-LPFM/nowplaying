@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-24T22:06:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-24T22:55:09-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Medley: Deck the Halls; Away In a Manger; I Saw Three Ships; Good King Wenceslas; We Three Kings of Orient Are; Angels We Have Heard On High",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Bing_Crosby.jpg",
+    "started_at": "2026-12-25T04:55:01Z",
+    "duration_seconds": 201
+  },
   "next_poll_seconds": 10
 }
