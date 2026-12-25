@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T05:05:58-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T05:14:01-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rock Around the Christmas Tree",
+    "artist": "Big Bud",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Big_Bud_-_Rock_Around_The_Christmas_Tree.jpg",
+    "started_at": "2026-12-25T11:13:49Z",
+    "duration_seconds": 152
+  },
   "next_poll_seconds": 10
 }
