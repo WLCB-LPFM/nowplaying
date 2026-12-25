@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T10:24:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T10:24:31-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Old Toy Trains (Single Version)",
+    "artist": "Roger Miller",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Roger_Miller.jpg",
+    "started_at": "2026-12-25T16:24:13Z",
+    "duration_seconds": 123
+  },
   "next_poll_seconds": 10
 }
