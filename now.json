@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T04:36:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T04:37:24-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It's Christmas Once Again",
+    "artist": "Frankie Lymon & The Teenagers",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Frankie_Lymon_&_The_Teenagers.jpg",
+    "started_at": "2026-12-25T10:37:11Z",
+    "duration_seconds": 143
+  },
   "next_poll_seconds": 10
 }
