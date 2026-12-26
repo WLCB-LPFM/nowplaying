@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T16:04:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T16:05:04-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Rock You Like a Hurricane (2015 - Remaster)",
+    "artist": "Scorpions",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Scorpions_-_Rock_You_Like_A_Hurricane_(2015_-_Remaster).jpg",
+    "started_at": "2026-12-26T22:04:51Z",
+    "duration_seconds": 253
+  },
   "next_poll_seconds": 10
 }
