@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:00:05-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T11:04:06-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": null,
+  "track": {
+    "title": "If You Want It",
+    "artist": "Niteflyte",
+    "album": "Niteflyte",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Niteflyte_-_If_You_Want_It.jpg",
+    "started_at": "2026-12-26T17:03:38Z",
+    "duration_seconds": 271
+  },
   "next_poll_seconds": 10
 }
