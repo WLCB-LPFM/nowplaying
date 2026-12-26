@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:54:50-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T11:58:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "You're Making Me High",
-    "artist": "Toni Braxton",
-    "album": "R&B Slowjamz 2",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Toni_Braxton_-_You're_Making_Me_High.jpg",
-    "started_at": "2026-12-26T17:54:44Z",
-    "duration_seconds": 247
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
