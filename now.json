@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T13:35:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T13:35:54-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Boy Is Mine",
+    "artist": "Brandy feat Monica",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Brandy_Feat_Monica_-_The_Boy_Is_Mine.jpg",
+    "started_at": "2026-12-26T19:35:40Z",
+    "duration_seconds": 295
+  },
   "next_poll_seconds": 10
 }
