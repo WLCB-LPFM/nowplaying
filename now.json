@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-26T01:48:26-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T01:52:46-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Something So Right",
-    "artist": "Paul Simon",
-    "album": "Dinner with My Darling",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paul_Simon_-_Something_So_Right.jpg",
-    "started_at": "2026-12-26T07:48:10Z",
-    "duration_seconds": 277
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
