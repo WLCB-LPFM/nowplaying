@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T03:56:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T03:58:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "(What A) Wonderful World",
+    "artist": "Sam Cooke",
+    "album": "The Best of Sam Cooke",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sam_Cooke_-_(What_A)_Wonderful_World.jpg",
+    "started_at": "2026-12-26T09:58:11Z",
+    "duration_seconds": 129
+  },
   "next_poll_seconds": 10
 }
