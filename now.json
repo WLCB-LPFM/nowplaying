@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T01:13:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T01:14:07-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I've Been Loving You Too Long (To Stop Now) [2020 Remaster]",
+    "artist": "Otis Redding",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/o/Otis_Redding.jpg",
+    "started_at": "2026-12-26T07:13:49Z",
+    "duration_seconds": 179
+  },
   "next_poll_seconds": 10
 }
