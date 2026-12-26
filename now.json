@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T20:46:57-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T20:47:27-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Santa Claus Is Comin' to Town (1959 Version)",
+    "artist": "Perry Como",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Perry_Como_-_Santa_Claus_Is_Comin'_To_Town_(1959_Version).jpg",
+    "started_at": "2026-12-26T02:47:16Z",
+    "duration_seconds": 162
+  },
   "next_poll_seconds": 10
 }
