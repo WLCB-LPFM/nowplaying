@@ -1,16 +1,19 @@
 {
-  "generated": "2026-12-26T07:56:45-06:00",
-  "source": "autopost",
-  "mode": "music_block",
+  "generated": "2026-12-26T08:00:10-06:00",
+  "source": "fallback",
+  "mode": "live",
   "automation_on": null,
-  "show": null,
-  "track": {
-    "title": "When I Hear Music",
-    "artist": "Debbie Deb",
-    "album": "She's Back",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Debbie_Deb_-_When_I_Hear_Music.jpg",
-    "started_at": "2026-12-26T13:56:29Z",
-    "duration_seconds": 226
+  "show": {
+    "name": "Sports Weekly",
+    "hosts": [
+      "Pat Cameron",
+      "Matt Rosenberg"
+    ],
+    "automated": false,
+    "starts": "08:00",
+    "ends": "11:00",
+    "genre": "Sports"
   },
+  "track": null,
   "next_poll_seconds": 10
 }
