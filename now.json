@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:39:06-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T11:41:29-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Try Again",
-    "artist": "Aaliyah",
-    "album": "Aaliyah",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aaliyah_-_Try_Again.jpg",
-    "started_at": "2026-12-26T17:38:50Z",
-    "duration_seconds": 173
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
