@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T15:30:35-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T15:32:37-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Redneck Woman",
+    "artist": "Gretchen Wilson",
+    "album": "Here for the Party",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gretchen_Wilson_-_Redneck_Woman.jpg",
+    "started_at": "2026-12-26T21:32:24Z",
+    "duration_seconds": 200
+  },
   "next_poll_seconds": 10
 }
