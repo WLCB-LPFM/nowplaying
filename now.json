@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T20:12:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T20:14:58-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Winter Wonderland",
+    "artist": "Johnny Long",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Johnny_Long.jpg",
+    "started_at": "2026-12-26T02:14:49Z",
+    "duration_seconds": 190
+  },
   "next_poll_seconds": 10
 }
