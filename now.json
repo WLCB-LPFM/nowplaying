@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-26T00:26:09-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T00:28:46-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Monkey See-Monkey Do",
-    "artist": "Michael Franks",
-    "album": "The Art of Tea",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Franks_-_Monkey_See-monkey_Do.jpg",
-    "started_at": "2026-12-26T06:25:56Z",
-    "duration_seconds": 180
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
