@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T08:35:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T09:02:41-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": null,
+  "track": {
+    "title": "Big Girls Don't Cry",
+    "artist": "Frankie Valli & The Four Seasons",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frankie_Valli_&_The_Four_Seasons_-_Big_Girls_Don't_Cry.jpg",
+    "started_at": "2026-12-26T15:02:26Z",
+    "duration_seconds": 146
+  },
   "next_poll_seconds": 10
 }
