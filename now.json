@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T00:20:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T00:22:22-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Exit Music (For a Film)",
+    "artist": "Brad Mehldau",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Brad_Mehldau_-_Exit_Music_(For_A_Film).jpg",
+    "started_at": "2026-12-26T06:22:08Z",
+    "duration_seconds": 500
+  },
   "next_poll_seconds": 10
 }
