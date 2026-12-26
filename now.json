@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T16:12:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T16:13:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Music",
+    "artist": "Madonna",
+    "album": "Music",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Madonna_-_Music.jpg",
+    "started_at": "2026-12-26T22:13:29Z",
+    "duration_seconds": 266
+  },
   "next_poll_seconds": 10
 }
