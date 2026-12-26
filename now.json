@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T13:06:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T13:06:39-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "1 Thing",
+    "artist": "Amerie",
+    "album": "Touch",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Amerie_-_1_Thing.jpg",
+    "started_at": "2026-12-26T19:06:15Z",
+    "duration_seconds": 243
+  },
   "next_poll_seconds": 10
 }
