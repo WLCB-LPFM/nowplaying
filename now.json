@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T14:56:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T14:57:00-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cyclone (feat. T-Pain)",
+    "artist": "Baby Bash",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Baby_Bash_-_Cyclone_(Feat._T-pain).jpg",
+    "started_at": "2026-12-26T20:56:49Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
