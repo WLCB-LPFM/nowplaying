@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T06:18:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T06:18:46-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "All That She Wants (Extended Dub)",
+    "artist": "Ace of Base",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Ace_Of_Base_-_All_That_She_Wants_(Extended_Dub).jpg",
+    "started_at": "2026-12-26T12:18:24Z",
+    "duration_seconds": 460
+  },
   "next_poll_seconds": 10
 }
