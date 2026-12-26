@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T02:48:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T02:49:15-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Blue",
+    "artist": "Joni Mitchell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joni_Mitchell_-_Blue.jpg",
+    "started_at": "2026-12-26T08:49:01Z",
+    "duration_seconds": 181
+  },
   "next_poll_seconds": 10
 }
