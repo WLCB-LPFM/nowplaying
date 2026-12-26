@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-25T23:27:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T23:33:28-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The First Noel",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_The_First_Noel.jpg",
+    "started_at": "2026-12-26T05:33:23Z",
+    "duration_seconds": 268
+  },
   "next_poll_seconds": 10
 }
