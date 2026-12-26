@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T21:05:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T21:23:05-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_White_Christmas.jpg",
+    "started_at": "2026-12-26T03:22:54Z",
+    "duration_seconds": 184
+  },
   "next_poll_seconds": 10
 }
