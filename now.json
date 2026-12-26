@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T14:29:46-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T14:31:48-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Way You Make Me Feel (2012 Remaster)",
+    "artist": "Michael Jackson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Jackson_-_The_Way_You_Make_Me_Feel_(2012_Remaster).jpg",
+    "started_at": "2026-12-26T20:31:32Z",
+    "duration_seconds": 298
+  },
   "next_poll_seconds": 10
 }
