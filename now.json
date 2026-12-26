@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T02:43:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T02:44:20-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Django",
+    "artist": "The Modern Jazz Quartet",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Modern_Jazz_Quartet_-_Django.jpg",
+    "started_at": "2026-12-26T08:44:01Z",
+    "duration_seconds": 275
+  },
   "next_poll_seconds": 10
 }
