@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T16:34:22-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T16:34:58-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come Baby Come",
+    "artist": "K7",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/K7_-_Come_Baby_Come.jpg",
+    "started_at": "2026-12-26T22:34:42Z",
+    "duration_seconds": 238
+  },
   "next_poll_seconds": 10
 }
