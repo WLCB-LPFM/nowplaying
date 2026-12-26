@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T06:39:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T06:40:26-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Can't Get You out of My Head",
+    "artist": "Kylie Minogue",
+    "album": "Fever (Deluxe Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kylie_Minogue_-_Can't_Get_You_Out_Of_My_Head.jpg",
+    "started_at": "2026-12-26T12:40:05Z",
+    "duration_seconds": 230
+  },
   "next_poll_seconds": 10
 }
