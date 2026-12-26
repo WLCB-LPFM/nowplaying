@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T14:36:09-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T14:37:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Boom! Shake the Room",
+    "artist": "DJ Jazzy Jeff & The Fresh Prince",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dj_Jazzy_Jeff_&_The_Fresh_Prince_-_Boom!_Shake_The_Room.jpg",
+    "started_at": "2026-12-26T20:36:45Z",
+    "duration_seconds": 226
+  },
   "next_poll_seconds": 10
 }
