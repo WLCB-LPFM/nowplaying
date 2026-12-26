@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T03:43:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T03:44:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Italia",
+    "artist": "Chris Botti & Andrea Bocelli",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-26T09:43:40Z",
+    "duration_seconds": 335
+  },
   "next_poll_seconds": 10
 }
