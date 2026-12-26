@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T22:37:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T22:39:44-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "The Fairy On the Christmas Tree",
-    "artist": "The Three Sisters",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Three_Sisters_-_The_Fairy_On_The_Christmas_Tree.jpg",
-    "started_at": "2026-12-26T04:37:04Z",
-    "duration_seconds": 173
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
