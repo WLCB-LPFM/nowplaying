@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T21:25:56-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T21:29:15-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Gonna Have A Merry Xmas (with Mickey Champion)",
+    "artist": "The Nic Nacs",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/t/The_Nic_Nacs.jpg",
+    "started_at": "2026-12-26T03:29:05Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
