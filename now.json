@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T02:51:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T02:52:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "It Was a Very Good Year",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_It_Was_A_Very_Good_Year.jpg",
+    "started_at": "2026-12-26T08:52:00Z",
+    "duration_seconds": 270
+  },
   "next_poll_seconds": 10
 }
