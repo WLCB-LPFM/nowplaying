@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T22:12:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T22:16:07-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Rudolph the Red-Nosed Reindeer",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_Rudolph_The_Red-nosed_Reindeer.jpg",
+    "started_at": "2026-12-26T04:15:52Z",
+    "duration_seconds": 136
+  },
   "next_poll_seconds": 10
 }
