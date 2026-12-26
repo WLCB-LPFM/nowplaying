@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:34:07-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T11:37:54-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Give Your Baby A Standing Ovation",
-    "artist": "The Dells",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Dells_-_Give_Your_Baby_A_Standing_Ovation.jpg",
-    "started_at": "2026-12-26T17:33:29Z",
-    "duration_seconds": 274
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
