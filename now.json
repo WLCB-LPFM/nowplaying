@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T09:04:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T09:32:42-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": null,
+  "track": {
+    "title": "Rag Doll",
+    "artist": "The Four Seasons",
+    "album": "Rag Doll",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Four_Seasons_-_Rag_Doll.jpg",
+    "started_at": "2026-12-26T15:32:31Z",
+    "duration_seconds": 310
+  },
   "next_poll_seconds": 10
 }
