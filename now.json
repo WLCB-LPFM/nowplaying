@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T06:13:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T06:14:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Atomic Dog",
+    "artist": "George Clinton",
+    "album": "Greatest Funkin' Hits (Remixes)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/George_Clinton_-_Atomic_Dog.jpg",
+    "started_at": "2026-12-26T12:13:58Z",
+    "duration_seconds": 264
+  },
   "next_poll_seconds": 10
 }
