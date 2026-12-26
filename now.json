@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T03:00:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T03:02:33-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Slow Dancer ()",
+    "artist": "Boz Scaggs",
+    "album": "Hits!",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Boz_Scaggs.jpg",
+    "started_at": "2026-12-26T09:02:14Z",
+    "duration_seconds": 160
+  },
   "next_poll_seconds": 10
 }
