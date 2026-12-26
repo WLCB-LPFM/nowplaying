@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T19:00:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T20:01:55-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "20:30",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Silent Night",
+    "artist": "The Ravens",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Ravens_-_Silent_Night.jpg",
+    "started_at": "2026-12-26T02:01:42Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
