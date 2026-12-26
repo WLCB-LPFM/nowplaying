@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T00:15:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T00:17:37-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Caught Up in the Rapture",
+    "artist": "Anita Baker",
+    "album": "Rapture",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Anita_Baker_-_Caught_Up_In_The_Rapture.jpg",
+    "started_at": "2026-12-26T06:17:17Z",
+    "duration_seconds": 199
+  },
   "next_poll_seconds": 10
 }
