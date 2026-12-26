@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:44:22-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T11:47:41-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "The Other Woman",
-    "artist": "Ray Parker Junior",
-    "album": "Lo Mejor De LOS 80",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Ray_Parker_Junior_-_The_Other_Woman.jpg",
-    "started_at": "2026-12-26T17:44:00Z",
-    "duration_seconds": 226
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
