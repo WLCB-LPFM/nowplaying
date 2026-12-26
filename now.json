@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T01:06:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T01:06:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Crazy Love",
+    "artist": "Michael Bubl\u00e9",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Bubl\u00e9_-_Crazy_Love.jpg",
+    "started_at": "2026-12-26T07:06:45Z",
+    "duration_seconds": 211
+  },
   "next_poll_seconds": 10
 }
