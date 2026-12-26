@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T16:08:49-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T16:09:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Forgot About Dre (feat. Eminem)",
+    "artist": "Dr. Dre",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dr._Dre_-_Forgot_About_Dre_(Feat._Eminem).jpg",
+    "started_at": "2026-12-26T22:09:06Z",
+    "duration_seconds": 222
+  },
   "next_poll_seconds": 10
 }
