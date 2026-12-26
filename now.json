@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T05:21:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T05:22:21-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Feel for You",
+    "artist": "Chaka Khan",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chaka_Khan_-_I_Feel_For_You.jpg",
+    "started_at": "2026-12-26T11:22:08Z",
+    "duration_seconds": 343
+  },
   "next_poll_seconds": 10
 }
