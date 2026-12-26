@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T16:38:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T16:38:44-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Bootylicious",
+    "artist": "Destiny's Child",
+    "album": "Survivor (International Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Destiny's_Child_-_Bootylicious.jpg",
+    "started_at": "2026-12-26T22:38:39Z",
+    "duration_seconds": 193
+  },
   "next_poll_seconds": 10
 }
