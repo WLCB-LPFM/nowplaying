@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T05:55:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T05:56:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Come Go With Me",
+    "artist": "Expos\u00e9",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Expos\u00e9_-_Come_Go_With_Me.jpg",
+    "started_at": "2026-12-26T11:56:04Z",
+    "duration_seconds": 258
+  },
   "next_poll_seconds": 10
 }
