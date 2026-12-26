@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:11:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T11:11:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": null,
+  "track": {
+    "title": "I'll Do 4 U",
+    "artist": "Father MC",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Father_Mc_-_I'll_Do_4_U.jpg",
+    "started_at": "2026-12-26T17:11:02Z",
+    "duration_seconds": 246
+  },
   "next_poll_seconds": 10
 }
