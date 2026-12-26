@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T03:49:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T03:49:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Skylark",
+    "artist": "Ella Fitzgerald",
+    "album": "100 Songs For A Centennial",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Ella_Fitzgerald_-_Skylark.jpg",
+    "started_at": "2026-12-26T09:49:27Z",
+    "duration_seconds": 187
+  },
   "next_poll_seconds": 10
 }
