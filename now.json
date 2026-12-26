@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T05:05:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T05:06:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Strike It Up",
+    "artist": "Black Box",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Black_Box_-_Strike_It_Up.jpg",
+    "started_at": "2026-12-26T11:06:21Z",
+    "duration_seconds": 299
+  },
   "next_poll_seconds": 10
 }
