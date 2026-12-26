@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T15:50:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T15:51:45-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cotton Eye Joe (Line Dance Remix)",
+    "artist": "Rednex",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Rednex_-_Cotton_Eye_Joe_(Line_Dance_Remix).jpg",
+    "started_at": "2026-12-26T21:50:55Z",
+    "duration_seconds": 255
+  },
   "next_poll_seconds": 10
 }
