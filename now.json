@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T21:38:02-06:00",
-  "source": "autopost",
+  "generated": "2026-12-25T21:43:42-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": {
-    "title": "All Around the Christmas Tree",
-    "artist": "Mark Warnow & Dick Todd",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-26T03:37:46Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
