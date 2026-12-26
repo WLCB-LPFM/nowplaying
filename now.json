@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T10:03:13-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T10:06:32-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,13 +14,6 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": {
-    "title": "Shock the Monkey",
-    "artist": "Peter Gabriel",
-    "album": "Peter Gabriel 4: Security (Remastered)",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Peter_Gabriel_-_Shock_The_Monkey.jpg",
-    "started_at": "2026-12-26T16:03:03Z",
-    "duration_seconds": 214
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
