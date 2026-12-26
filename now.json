@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T15:25:39-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T15:26:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Welcome To Atlanta (feat. P. Diddy, Snoop Dogg & Murphy Lee) [Coast 2 Coast Radio Remix]",
+    "artist": "Jermaine Dupri",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jermaine_Dupri.jpg",
+    "started_at": "2026-12-26T21:26:21Z",
+    "duration_seconds": 261
+  },
   "next_poll_seconds": 10
 }
