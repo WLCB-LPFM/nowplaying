@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T07:44:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T07:44:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ghostbusters",
+    "artist": "Ray Parker Jr.",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Ray_Parker_Jr._-_Ghostbusters.jpg",
+    "started_at": "2026-12-26T13:44:08Z",
+    "duration_seconds": 245
+  },
   "next_poll_seconds": 10
 }
