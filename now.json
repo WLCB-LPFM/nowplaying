@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T05:51:48-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T05:52:41-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "One Night in Bangkok",
+    "artist": "Murray Head",
+    "album": "One Night In Bangkok (From \u201cChess\u201d) - Single",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Murray_Head_-_One_Night_In_Bangkok.jpg",
+    "started_at": "2026-12-26T11:52:28Z",
+    "duration_seconds": 171
+  },
   "next_poll_seconds": 10
 }
