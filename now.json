@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T10:06:32-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T10:33:25-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -14,6 +14,13 @@
     "ends": "11:00",
     "genre": "Sports"
   },
-  "track": null,
+  "track": {
+    "title": "Solsbury Hill",
+    "artist": "Peter Gabriel",
+    "album": "Solsbury Hill",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Peter_Gabriel_-_Solsbury_Hill.jpg",
+    "started_at": "2026-12-26T16:33:18Z",
+    "duration_seconds": 262
+  },
   "next_poll_seconds": 10
 }
