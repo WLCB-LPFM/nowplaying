@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T00:09:04-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T00:10:30-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Strangers In the Night",
+    "artist": "Frank Sinatra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Frank_Sinatra_-_Strangers_In_The_Night.jpg",
+    "started_at": "2026-12-26T06:10:28Z",
+    "duration_seconds": 284
+  },
   "next_poll_seconds": 10
 }
