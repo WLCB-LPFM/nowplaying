@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:47:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T11:48:39-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": null,
+  "track": {
+    "title": "Sincerely",
+    "artist": "The Moonglows",
+    "album": "50's for Free Spirits, Vol. 5",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Moonglows_-_Sincerely.jpg",
+    "started_at": "2026-12-26T17:48:12Z",
+    "duration_seconds": 192
+  },
   "next_poll_seconds": 10
 }
