@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:07:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T11:08:10-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": null,
+  "track": {
+    "title": "Save Me",
+    "artist": "Aretha Franklin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Aretha_Franklin_-_Save_Me.jpg",
+    "started_at": "2026-12-26T17:08:06Z",
+    "duration_seconds": 175
+  },
   "next_poll_seconds": 10
 }
