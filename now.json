@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T17:39:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T17:39:56-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Dip It Low (feat. Fabolous) [Remix]",
+    "artist": "Christina Milian",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/c/Christina_Milian.jpg",
+    "started_at": "2026-12-26T23:39:32Z",
+    "duration_seconds": 220
+  },
   "next_poll_seconds": 10
 }
