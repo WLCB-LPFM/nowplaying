@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:25:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T11:29:23-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Scream",
-    "artist": "Michael Jackson & Janet Jackson",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Jackson_&_Janet_Jackson_-_Scream.jpg",
-    "started_at": "2026-12-26T17:24:58Z",
-    "duration_seconds": 279
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
