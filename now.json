@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T22:00:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-25T22:10:11-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "I'd Like To Hitch A Ride With Santa Claus",
+    "artist": "The Andrews Sisters",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Andrews_Sisters_-_I'd_Like_To_Hitch_A_Ride_With_Santa_Claus.jpg",
+    "started_at": "2026-12-26T04:09:59Z",
+    "duration_seconds": 180
+  },
   "next_poll_seconds": 10
 }
