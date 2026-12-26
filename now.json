@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T11:18:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T11:20:51-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "R&B"
   },
-  "track": {
-    "title": "Johnny B. Goode",
-    "artist": "Chuck Berry",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Chuck_Berry_-_Johnny_B._Goode.jpg",
-    "started_at": "2026-12-26T17:18:21Z",
-    "duration_seconds": 164
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
