@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T06:35:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T06:42:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Piano Concerto in B Flat Minor",
+    "artist": "Freddy Martin",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/f/Freddy_Martin.jpg",
+    "started_at": "2026-12-27T12:42:23Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
