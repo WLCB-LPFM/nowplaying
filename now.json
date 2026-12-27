@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T05:17:53-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T05:18:12-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Like To Move It (feat. The Mad Stuntman) [Erick 'More' Album Mix]",
+    "artist": "Reel 2 Real",
+    "album": "Move It!",
+    "artwork_url": "https://cdn.autopo.st/images/artists/r/Reel_2_Real.jpg",
+    "started_at": "2026-12-27T11:17:51Z",
+    "duration_seconds": 205
+  },
   "next_poll_seconds": 10
 }
