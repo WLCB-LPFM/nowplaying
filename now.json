@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T17:49:34-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T17:52:12-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Take Your Time (Do It Right)",
-    "artist": "The S.O.S. Band",
-    "album": "S.O.S.",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_S.o.s._Band_-_Take_Your_Time_(Do_It_Right).jpg",
-    "started_at": "2026-12-27T23:49:26Z",
-    "duration_seconds": 179
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
