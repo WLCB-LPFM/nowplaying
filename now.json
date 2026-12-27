@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T17:52:12-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T17:57:10-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Fantastic Voyage",
+    "artist": "Lakeside",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lakeside_-_Fantastic_Voyage.jpg",
+    "started_at": "2026-12-27T23:57:03Z",
+    "duration_seconds": 370
+  },
   "next_poll_seconds": 10
 }
