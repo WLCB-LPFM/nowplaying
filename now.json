@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T14:54:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T14:54:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Planet Rock",
+    "artist": "Afrika Bambaataa & The Soulsonic Force",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Afrika_Bambaataa_&_The_Soulsonic_Force_-_Planet_Rock.jpg",
+    "started_at": "2026-12-27T20:54:17Z",
+    "duration_seconds": 320
+  },
   "next_poll_seconds": 10
 }
