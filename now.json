@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T20:54:14-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T20:57:48-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Blood Hound (feat. Young Buck) [feat. Young Buck]",
-    "artist": "50 Cent",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/5/50_Cent.jpg",
-    "started_at": "2026-12-27T02:53:59Z",
-    "duration_seconds": 240
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
