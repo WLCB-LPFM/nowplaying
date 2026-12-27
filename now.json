@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T01:55:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T01:56:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Tonight I Celebrate My Love",
+    "artist": "Peabo Bryson",
+    "album": "Love To Love",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Peabo_Bryson_-_Tonight_I_Celebrate_My_Love.jpg",
+    "started_at": "2026-12-27T07:55:56Z",
+    "duration_seconds": 212
+  },
   "next_poll_seconds": 10
 }
