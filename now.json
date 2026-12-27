@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T08:23:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T08:23:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "IT\u00b4S BEEN a LONG, LONG TIME",
+    "artist": "Harry James",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/h/Harry_James.jpg",
+    "started_at": "2026-12-27T14:23:29Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
