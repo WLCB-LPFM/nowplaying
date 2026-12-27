@@ -1,16 +1,9 @@
 {
-  "generated": "2026-12-27T03:06:49-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T03:10:51-06:00",
+  "source": "fallback",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": {
-    "title": "Mona Lisa",
-    "artist": "Gregory Porter",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gregory_Porter_-_Mona_Lisa.jpg",
-    "started_at": "2026-12-27T09:06:35Z",
-    "duration_seconds": 259
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
