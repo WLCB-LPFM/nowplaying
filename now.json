@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T02:31:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T02:32:18-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Because Of You",
+    "artist": "Tony Bennett",
+    "album": "The Classics (Deluxe Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tony_Bennett_-_Because_Of_You.jpg",
+    "started_at": "2026-12-27T08:32:11Z",
+    "duration_seconds": 141
+  },
   "next_poll_seconds": 10
 }
