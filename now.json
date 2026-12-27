@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T20:09:16-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T20:09:59-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Sky High",
+    "artist": "Jigsaw",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jigsaw_-_Sky_High.jpg",
+    "started_at": "2026-12-27T02:09:52Z",
+    "duration_seconds": 172
+  },
   "next_poll_seconds": 10
 }
