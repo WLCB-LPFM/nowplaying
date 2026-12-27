@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T02:13:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T02:15:30-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Case of You",
+    "artist": "Joni Mitchell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Joni_Mitchell_-_A_Case_Of_You.jpg",
+    "started_at": "2026-12-27T08:15:12Z",
+    "duration_seconds": 263
+  },
   "next_poll_seconds": 10
 }
