@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T02:19:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T02:21:01-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Can See Clearly Now",
+    "artist": "Holly Cole Trio",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/h/Holly_Cole_Trio_-_I_Can_See_Clearly_Now.jpg",
+    "started_at": "2026-12-27T08:20:55Z",
+    "duration_seconds": 254
+  },
   "next_poll_seconds": 10
 }
