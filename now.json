@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T01:05:28-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T01:05:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Fragile",
+    "artist": "Laufey",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Laufey_-_Fragile.jpg",
+    "started_at": "2026-12-27T07:05:31Z",
+    "duration_seconds": 241
+  },
   "next_poll_seconds": 10
 }
