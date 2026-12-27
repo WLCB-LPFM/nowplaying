@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T17:18:38-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T17:21:44-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Kiss",
-    "artist": "Prince & The Revolution",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Prince_&_The_Revolution_-_Kiss.jpg",
-    "started_at": "2026-12-27T23:18:09Z",
-    "duration_seconds": 226
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
