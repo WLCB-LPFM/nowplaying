@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T20:58:45-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T21:00:54-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "OUT THE ROOF (feat. Young Ray & Chip)",
-    "artist": "Paper Chase",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/p/Paper_Chase.jpg",
-    "started_at": "2026-12-27T02:58:25Z",
-    "duration_seconds": 258
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
