@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T19:17:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T19:17:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cantaloop (Flip Fantasia)",
+    "artist": "Us3",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/u/Us3_-_Cantaloop_(Flip_Fantasia).jpg",
+    "started_at": "2026-12-27T01:17:38Z",
+    "duration_seconds": 279
+  },
   "next_poll_seconds": 10
 }
