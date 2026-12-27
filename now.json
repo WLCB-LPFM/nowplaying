@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T15:35:11-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T15:35:47-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Want You",
+    "artist": "Savage Garden",
+    "album": "Savage Garden",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Savage_Garden_-_I_Want_You.jpg",
+    "started_at": "2026-12-27T21:35:19Z",
+    "duration_seconds": 176
+  },
   "next_poll_seconds": 10
 }
