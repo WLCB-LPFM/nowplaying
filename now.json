@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T00:15:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T00:16:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Someday We'll All Be Free",
+    "artist": "Donny Hathaway",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Donny_Hathaway_-_Someday_We'll_All_Be_Free.jpg",
+    "started_at": "2026-12-27T06:15:59Z",
+    "duration_seconds": 251
+  },
   "next_poll_seconds": 10
 }
