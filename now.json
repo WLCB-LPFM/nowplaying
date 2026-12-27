@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T22:21:26-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T22:32:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Tempus Fugit",
+    "artist": "Bud Powell",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bud_Powell_-_Tempus_Fugit.jpg",
+    "started_at": "2026-12-27T04:32:13Z",
+    "duration_seconds": 150
+  },
   "next_poll_seconds": 10
 }
