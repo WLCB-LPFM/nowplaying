@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T18:08:19-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T18:08:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/k/Kanye_West_-_Stronger.jpg",
+    "started_at": "2026-12-27T00:08:47Z",
+    "duration_seconds": 312
+  },
   "next_poll_seconds": 10
 }
