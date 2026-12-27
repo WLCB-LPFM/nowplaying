@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T09:41:13-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T09:52:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": null,
+  "track": {
+    "title": "A String of Pearls",
+    "artist": "Glenn Miller and His Orchestra",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Glenn_Miller_And_His_Orchestra_-_A_String_Of_Pearls.jpg",
+    "started_at": "2026-12-27T15:52:33Z",
+    "duration_seconds": 192
+  },
   "next_poll_seconds": 10
 }
