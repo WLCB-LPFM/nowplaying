@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T21:56:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T21:57:43-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "God (Love Theme from 'Purple Rain') [U.K. 12' B-Side] [2017 Remaster]",
+    "artist": "Prince & The Revolution",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/p/Prince_&_The_Revolution.jpg",
+    "started_at": "2026-12-27T03:57:26Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
