@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T08:05:42-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T08:09:10-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Please",
+    "artist": "Bing Crosby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bing_Crosby_-_Please.jpg",
+    "started_at": "2026-12-27T14:08:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
