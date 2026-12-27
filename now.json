@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T09:35:33-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T09:41:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Ain't Misbehavin'",
-    "artist": "Fats Waller",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/f/Fats_Waller_-_Ain't_Misbehavin'.jpg",
-    "started_at": "2026-12-27T15:35:25Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
