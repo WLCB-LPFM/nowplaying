@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T16:40:47-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T16:44:49-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "When Love Calls",
-    "artist": "Atlantic Starr",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Atlantic_Starr_-_When_Love_Calls.jpg",
-    "started_at": "2026-12-27T22:40:20Z",
-    "duration_seconds": 273
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
