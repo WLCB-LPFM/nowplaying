@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T23:45:00-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T23:45:36-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Flake",
+    "artist": "Jack Johnson",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jack_Johnson_-_Flake.jpg",
+    "started_at": "2026-12-27T05:45:24Z",
+    "duration_seconds": 281
+  },
   "next_poll_seconds": 10
 }
