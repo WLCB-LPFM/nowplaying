@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T14:47:52-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T14:49:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "My Prerogative",
+    "artist": "Bobby Brown",
+    "album": "NOW That's What I Call 80s Hits (Deluxe Edition)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bobby_Brown_-_My_Prerogative.jpg",
+    "started_at": "2026-12-27T20:48:11Z",
+    "duration_seconds": 289
+  },
   "next_poll_seconds": 10
 }
