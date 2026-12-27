@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T16:00:08-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T16:00:24-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Fantastic Voyage",
-    "artist": "Coolio",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Coolio_-_Fantastic_Voyage.jpg",
-    "started_at": "2026-12-27T21:54:53Z",
-    "duration_seconds": 334
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
