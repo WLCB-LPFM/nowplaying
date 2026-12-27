@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T00:54:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T00:55:19-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "You Don't Know What Love Is",
+    "artist": "Dinah Washington",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dinah_Washington_-_You_Don't_Know_What_Love_Is.jpg",
+    "started_at": "2026-12-27T06:55:03Z",
+    "duration_seconds": 245
+  },
   "next_poll_seconds": 10
 }
