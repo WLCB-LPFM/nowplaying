@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T05:35:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T05:35:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Strut",
+    "artist": "Sheena Easton",
+    "album": "A Private Heaven (Remastered)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sheena_Easton_-_Strut.jpg",
+    "started_at": "2026-12-27T11:35:46Z",
+    "duration_seconds": 214
+  },
   "next_poll_seconds": 10
 }
