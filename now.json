@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T19:45:44-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T19:46:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Too Legit to Quit",
+    "artist": "MC Hammer",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mc_Hammer_-_Too_Legit_To_Quit.jpg",
+    "started_at": "2026-12-27T01:45:56Z",
+    "duration_seconds": 336
+  },
   "next_poll_seconds": 10
 }
