@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T18:17:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T18:18:12-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Gin & Juice",
+    "artist": "Snoop Doggy Dogg",
+    "album": "Doggystyle",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Snoop_Doggy_Dogg_-_Gin_&_Juice.jpg",
+    "started_at": "2026-12-27T00:18:01Z",
+    "duration_seconds": 211
+  },
   "next_poll_seconds": 10
 }
