@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T07:51:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T07:59:57-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "What Child Is This? (Arr. for Piano by Matt Foster)",
+    "artist": "Matt Foster",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/m/Matt_Foster.jpg",
+    "started_at": "2026-12-27T13:59:49Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
