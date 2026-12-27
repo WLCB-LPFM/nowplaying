@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T18:47:10-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T18:47:46-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Creep",
+    "artist": "TLC",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tlc_-_Creep.jpg",
+    "started_at": "2026-12-27T00:47:29Z",
+    "duration_seconds": 269
+  },
   "next_poll_seconds": 10
 }
