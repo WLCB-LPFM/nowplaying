@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T21:52:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T21:56:59-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "I Will Always Love You",
-    "artist": "Troop",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Troop_-_I_Will_Always_Love_You.jpg",
-    "started_at": "2026-12-27T03:52:03Z",
-    "duration_seconds": 306
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
