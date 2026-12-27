@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T10:33:38-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T10:50:49-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": null,
+  "track": {
+    "title": "Tangerine",
+    "artist": "Bob Eberly & Helen O'Connell",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-27T16:50:32Z",
+    "duration_seconds": 192
+  },
   "next_poll_seconds": 10
 }
