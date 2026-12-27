@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T09:08:56-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T09:14:37-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": {
-    "title": "Incredible Emotions",
-    "artist": "Findike",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/f/Findike.jpg",
-    "started_at": "2026-12-27T15:08:45Z",
-    "duration_seconds": null
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
