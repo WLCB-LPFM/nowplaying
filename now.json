@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T02:50:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T02:50:52-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "\uac00\uc744 \ubc14\ub78c \ub099\uc5fd Fallen Leaves in Autumn Wind",
+    "artist": "Baby Lion Nana",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/b/Baby_Lion_Nana.jpg",
+    "started_at": "2026-12-27T08:50:35Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
