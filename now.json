@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T22:34:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T22:41:03-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "23:00",
     "genre": "Jazz"
   },
-  "track": null,
+  "track": {
+    "title": "Salty Papa Blues",
+    "artist": "Dinah Washington",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/d/Dinah_Washington_-_Salty_Papa_Blues.jpg",
+    "started_at": "2026-12-27T04:40:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
