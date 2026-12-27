@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T00:20:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T00:20:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Autumn Leaves",
+    "artist": "Erroll Garner",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Erroll_Garner_-_Autumn_Leaves.jpg",
+    "started_at": "2026-12-27T06:20:07Z",
+    "duration_seconds": 394
+  },
   "next_poll_seconds": 10
 }
