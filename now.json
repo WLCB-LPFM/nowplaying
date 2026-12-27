@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T14:25:50-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T14:27:00-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Ballroom Blitz (Rough Mix)",
+    "artist": "Sweet",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/s/Sweet.jpg",
+    "started_at": "2026-12-27T20:26:42Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
