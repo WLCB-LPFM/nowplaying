@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T21:42:20-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T21:47:59-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "For Lovers Only",
+    "artist": "General Caine",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/General_Caine_-_For_Lovers_Only.jpg",
+    "started_at": "2026-12-27T03:47:56Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
