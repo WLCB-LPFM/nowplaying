@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T16:09:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T16:16:18-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": null,
+  "track": {
+    "title": "Happy Feelin's (feat. Frankie Beverly) [Remastered 2004]",
+    "artist": "MAZE",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Maze_-_Happy_Feelin's_(Feat._Frankie_Beverly)_[remastered_2004].jpg",
+    "started_at": "2026-12-27T22:16:12Z",
+    "duration_seconds": 431
+  },
   "next_poll_seconds": 10
 }
