@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T16:23:41-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T16:27:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "18:00",
     "genre": "Hip-Hop"
   },
-  "track": {
-    "title": "Love's Holiday",
-    "artist": "Earth, Wind & Fire",
-    "album": "All 'N All",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Earth,_Wind_&_Fire_-_Love's_Holiday.jpg",
-    "started_at": "2026-12-27T22:23:37Z",
-    "duration_seconds": 262
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
