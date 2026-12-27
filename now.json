@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T18:43:41-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T18:44:00-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "All 4 Love",
+    "artist": "Color Me Badd",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/c/Color_Me_Badd_-_All_4_Love.jpg",
+    "started_at": "2026-12-27T00:43:45Z",
+    "duration_seconds": 212
+  },
   "next_poll_seconds": 10
 }
