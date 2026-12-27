@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T15:07:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T15:09:03-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Sound Of The Culture (feat. MC Best) [Ol Skul Mix]",
+    "artist": "Who is the best",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/w/Who_Is_The_Best_-_Sound_Of_The_Culture_(Feat._Mc_Best)_[ol_Skul_Mix].jpg",
+    "started_at": "2026-12-27T21:08:47Z",
+    "duration_seconds": 259
+  },
   "next_poll_seconds": 10
 }
