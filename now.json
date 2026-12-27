@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T03:18:25-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T03:19:53-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Paradise",
+    "artist": "Al Blast",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-27T09:19:38Z",
+    "duration_seconds": 3184
+  },
   "next_poll_seconds": 10
 }
