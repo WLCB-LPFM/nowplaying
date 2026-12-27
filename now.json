@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T07:42:40-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T07:45:51-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "The Whistler and His Dog",
+    "artist": "Ronald Corp, New London Orchestra & Jennifer Welch",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-27T13:45:30Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
