@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T20:05:28-06:00",
-  "source": "autopost",
+  "generated": "2026-12-26T20:09:16-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "22:00",
     "genre": null
   },
-  "track": {
-    "title": "Magic City Monday (feat. Future & 2 Chainz)",
-    "artist": "Jeezy",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jeezy.jpg",
-    "started_at": "2026-12-27T02:05:16Z",
-    "duration_seconds": 250
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
