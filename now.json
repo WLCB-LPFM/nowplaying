@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T06:26:30-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T06:27:06-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Loud Neighbours",
+    "artist": "Irratix",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/i/Irratix_-_Loud_Neighbours.jpg",
+    "started_at": "2026-12-27T12:26:56Z",
+    "duration_seconds": 249
+  },
   "next_poll_seconds": 10
 }
