@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-26T19:51:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-26T19:52:42-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Humpin' Around",
+    "artist": "Bobby Brown",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Bobby_Brown_-_Humpin'_Around.jpg",
+    "started_at": "2026-12-27T01:52:29Z",
+    "duration_seconds": 226
+  },
   "next_poll_seconds": 10
 }
