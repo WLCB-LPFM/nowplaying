@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T14:38:18-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T14:39:11-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "In My House (Single Version)",
+    "artist": "Mary Jane Girls",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Mary_Jane_Girls_-_In_My_House_(Single_Version).jpg",
+    "started_at": "2026-12-27T20:38:42Z",
+    "duration_seconds": 237
+  },
   "next_poll_seconds": 10
 }
