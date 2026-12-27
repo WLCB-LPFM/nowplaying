@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T09:21:59-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T09:22:29-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "11:00",
     "genre": "Big Band"
   },
-  "track": null,
+  "track": {
+    "title": "IF DREAMS COME TRUE",
+    "artist": "Ella Fitzgerald",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/e/Ella_Fitzgerald.jpg",
+    "started_at": "2026-12-27T15:22:22Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
