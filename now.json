@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T19:08:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T19:26:39-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Iron",
+    "artist": "Jean-Marc Alexandre",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jean-marc_Alexandre.jpg",
+    "started_at": "2026-12-28T01:26:33Z",
+    "duration_seconds": 221
+  },
   "next_poll_seconds": 10
 }
