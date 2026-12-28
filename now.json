@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T07:11:06-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T07:12:32-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "South Side",
+    "artist": "Moby",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Moby_-_South_Side.jpg",
+    "started_at": "2026-12-28T13:12:26Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
