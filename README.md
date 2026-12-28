@@ -1,6 +1,10 @@
 # nowplaying
 
-WLCB now-playing processor. Runs on LXC 161 (10.101.0.161) on proxmox1, hostname `nowplaying`.
+> **Stopped 2026-12-28.** Auricast (VM 102) now sends the stream title, the website's file and the RDS text.
+> LXC 161 is off, with start at boot off, kept until about 2027-01-11. Then it, its deploy key and its old files go
+> (ask Chris first). To bring it back, on proxmox1: `pct set 161 --onboot 1 && pct start 161`.
+
+WLCB now-playing processor. Ran on LXC 161 (10.101.0.161) on proxmox1, hostname `nowplaying`.
 
 ## What it does
 
