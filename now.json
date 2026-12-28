@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:05:23-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T08:07:31-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Everybody Everybody",
+    "artist": "Black Box",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/Black_Box_-_Everybody_Everybody.jpg",
+    "started_at": "2026-12-28T14:07:17Z",
+    "duration_seconds": 277
+  },
   "next_poll_seconds": 10
 }
