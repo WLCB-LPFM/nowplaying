@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T23:16:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T23:17:31-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Baby I'm a Fool",
+    "artist": "Melody Gardot",
+    "album": "My One And Only Thrill",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Melody_Gardot_-_Baby_I'm_A_Fool.jpg",
+    "started_at": "2026-12-28T05:16:59Z",
+    "duration_seconds": 212
+  },
   "next_poll_seconds": 10
 }
