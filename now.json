@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T21:36:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T21:37:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Cream of Gold",
+    "artist": "Pavement",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Pavement_-_Cream_Of_Gold.jpg",
+    "started_at": "2026-12-28T03:37:27Z",
+    "duration_seconds": 228
+  },
   "next_poll_seconds": 10
 }
