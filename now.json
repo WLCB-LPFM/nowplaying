@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T02:35:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T02:35:20-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Stormy Weather",
+    "artist": "Etta James",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/e/Etta_James_-_Stormy_Weather.jpg",
+    "started_at": "2026-12-28T08:35:06Z",
+    "duration_seconds": 188
+  },
   "next_poll_seconds": 10
 }
