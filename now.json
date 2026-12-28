@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T07:41:24-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T07:41:53-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Cold Hearted",
+    "artist": "Paula Abdul",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Paula_Abdul_-_Cold_Hearted.jpg",
+    "started_at": "2026-12-28T13:41:51Z",
+    "duration_seconds": 231
+  },
   "next_poll_seconds": 10
 }
