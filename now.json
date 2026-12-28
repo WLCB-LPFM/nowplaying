@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T20:04:54-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T20:07:03-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Cheap Day Return (Mixed and Mastered By Steven Wilson)",
+    "artist": "Jethro Tull",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/j/Jethro_Tull.jpg",
+    "started_at": "2026-12-28T02:06:51Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
