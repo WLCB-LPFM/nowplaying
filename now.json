@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T18:48:16-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T18:53:57-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "The Love I Lost (feat. Teddy Pendergrass)",
-    "artist": "Harold Melvin & The Blue Notes",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/artists/h/Harold_Melvin_&_The_Blue_Notes.jpg",
-    "started_at": "2026-12-28T00:47:45Z",
-    "duration_seconds": 385
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
