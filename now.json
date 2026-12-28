@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:49:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T08:50:45-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Funky World",
+    "artist": "DJ Curly",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/artists/d/Dj_Curly.jpg",
+    "started_at": "2026-12-28T14:50:32Z",
+    "duration_seconds": 150
+  },
   "next_poll_seconds": 10
 }
