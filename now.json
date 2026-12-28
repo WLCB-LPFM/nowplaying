@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T18:38:01-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T18:38:16-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Mansard Roof",
+    "artist": "Vampire Weekend",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Vampire_Weekend_-_Mansard_Roof.jpg",
+    "started_at": "2026-12-28T00:38:09Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
