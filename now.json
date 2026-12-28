@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T03:44:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T03:50:02-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "When Sunny Gets Blue",
+    "artist": "Nat 'King' Cole",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/n/Nat_'king'_Cole_-_When_Sunny_Gets_Blue.jpg",
+    "started_at": "2026-12-28T09:49:46Z",
+    "duration_seconds": 165
+  },
   "next_poll_seconds": 10
 }
