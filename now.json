@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T18:40:53-06:00",
-  "source": "autopost",
+  "generated": "2026-12-27T18:44:13-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": {
-    "title": "Born Again (Bonus Track)",
-    "artist": "Star Moles",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-28T00:40:48Z",
-    "duration_seconds": 218
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
