@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T20:31:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T20:45:28-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "30 Century Man",
+    "artist": "Scott Walker",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Scott_Walker_-_30_Century_Man.jpg",
+    "started_at": "2026-12-28T02:45:26Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
