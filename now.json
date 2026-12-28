@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T09:00:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T09:01:14-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Live Lounge At WTAMU",
+    "artist": "Plemons Bridge Band",
+    "album": "",
+    "artwork_url": "null",
+    "started_at": "2026-12-28T15:00:42Z",
+    "duration_seconds": 3180
+  },
   "next_poll_seconds": 10
 }
