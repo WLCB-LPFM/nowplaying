@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T05:55:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T05:55:38-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Fancy",
+    "artist": "Reba McEntire",
+    "album": "50 Greatest Hits",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Reba_Mcentire_-_Fancy.jpg",
+    "started_at": "2026-12-28T11:55:12Z",
+    "duration_seconds": 298
+  },
   "next_poll_seconds": 10
 }
