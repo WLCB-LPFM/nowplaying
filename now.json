@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T00:09:45-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T00:10:04-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Once Upon a Time",
+    "artist": "Tony Bennett",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tony_Bennett_-_Once_Upon_A_Time.jpg",
+    "started_at": "2026-12-28T06:09:58Z",
+    "duration_seconds": null
+  },
   "next_poll_seconds": 10
 }
