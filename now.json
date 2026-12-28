@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:40:17-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T08:42:54-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Ready to Go",
+    "artist": "Republica",
+    "album": "Republica",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/r/Republica_-_Ready_To_Go.jpg",
+    "started_at": "2026-12-28T14:42:46Z",
+    "duration_seconds": 266
+  },
   "next_poll_seconds": 10
 }
