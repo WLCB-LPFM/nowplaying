@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T18:11:34-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T18:12:04-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "Play With Fire",
+    "artist": "The Rolling Stones",
+    "album": "Big Hits (High Tide And Green Grass)",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Play_With_Fire.jpg",
+    "started_at": "2026-12-28T00:11:43Z",
+    "duration_seconds": 133
+  },
   "next_poll_seconds": 10
 }
