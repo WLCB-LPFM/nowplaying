@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T09:50:43-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T09:51:27-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Winter",
+    "artist": "The Rolling Stones",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/The_Rolling_Stones_-_Winter.jpg",
+    "started_at": "2026-12-28T15:51:03Z",
+    "duration_seconds": 331
+  },
   "next_poll_seconds": 10
 }
