@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T09:47:09-06:00",
-  "source": "autopost",
+  "generated": "2026-12-28T09:50:43-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": {
-    "title": "Run Rudolph Run",
-    "artist": "Lemmy Kilmister, Billy F Gibbons & Dave Grohl",
-    "album": "",
-    "artwork_url": "null",
-    "started_at": "2026-12-28T15:46:55Z",
-    "duration_seconds": 240
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
