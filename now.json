@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T09:32:33-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T09:34:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "12:00",
     "genre": "Rock and Roll"
   },
-  "track": null,
+  "track": {
+    "title": "Merry Christmas Baby",
+    "artist": "B.B. King",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/b/B.b._King_-_Merry_Christmas_Baby.jpg",
+    "started_at": "2026-12-28T15:33:46Z",
+    "duration_seconds": 236
+  },
   "next_poll_seconds": 10
 }
