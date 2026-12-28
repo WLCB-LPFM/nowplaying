@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T02:50:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T02:50:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Queen of the Slipstream",
+    "artist": "Van Morrison",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/v/Van_Morrison_-_Queen_Of_The_Slipstream.jpg",
+    "started_at": "2026-12-28T08:50:39Z",
+    "duration_seconds": 297
+  },
   "next_poll_seconds": 10
 }
