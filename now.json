@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-27T18:08:55-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T18:09:25-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "21:00",
     "genre": "Variety"
   },
-  "track": null,
+  "track": {
+    "title": "See Emily Play",
+    "artist": "Pink Floyd",
+    "album": "Relics",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Pink_Floyd_-_See_Emily_Play.jpg",
+    "started_at": "2026-12-28T00:09:00Z",
+    "duration_seconds": 167
+  },
   "next_poll_seconds": 10
 }
