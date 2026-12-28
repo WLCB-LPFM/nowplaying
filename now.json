@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T01:32:15-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T01:33:42-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Lover, You Should Have Come Over",
+    "artist": "Jamie Cullum",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Jamie_Cullum_-_Lover,_You_Should_Have_Come_Over.jpg",
+    "started_at": "2026-12-28T07:33:29Z",
+    "duration_seconds": 289
+  },
   "next_poll_seconds": 10
 }
