@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:24:51-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T08:25:34-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Wild Thing",
+    "artist": "Tone-L\u014dc",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/t/Tone-l\u014dc_-_Wild_Thing.jpg",
+    "started_at": "2026-12-28T14:25:23Z",
+    "duration_seconds": 231
+  },
   "next_poll_seconds": 10
 }
