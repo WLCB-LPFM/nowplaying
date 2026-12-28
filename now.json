@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T23:39:31-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T23:39:50-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "'Round Midnight",
+    "artist": "Julie London",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Julie_London_-_'round_Midnight.jpg",
+    "started_at": "2026-12-28T05:39:41Z",
+    "duration_seconds": 172
+  },
   "next_poll_seconds": 10
 }
