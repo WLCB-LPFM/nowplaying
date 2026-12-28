@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T01:15:27-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T01:16:20-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Everything",
+    "artist": "Michael Bubl\u00e9",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Michael_Bubl\u00e9_-_Everything.jpg",
+    "started_at": "2026-12-28T07:16:04Z",
+    "duration_seconds": 213
+  },
   "next_poll_seconds": 10
 }
