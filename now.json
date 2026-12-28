@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:33:24-06:00",
-  "source": "autopost",
+  "generated": "2026-12-28T08:37:39-06:00",
+  "source": "fallback",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,13 +13,6 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": {
-    "title": "Dancing On the Ceiling",
-    "artist": "Lionel Richie",
-    "album": "",
-    "artwork_url": "https://cdn.autopo.st/images/coverart/l/Lionel_Richie_-_Dancing_On_The_Ceiling.jpg",
-    "started_at": "2026-12-28T14:33:10Z",
-    "duration_seconds": 271
-  },
+  "track": null,
   "next_poll_seconds": 10
 }
