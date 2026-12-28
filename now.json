@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:29:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T08:30:48-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Don't Mistake Kindness for Weakness",
+    "artist": "Albert Collins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/a/Albert_Collins_-_Don't_Mistake_Kindness_For_Weakness.jpg",
+    "started_at": "2026-12-28T14:30:34Z",
+    "duration_seconds": 370
+  },
   "next_poll_seconds": 10
 }
