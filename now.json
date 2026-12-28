@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-27T21:41:08-06:00",
-  "source": "fallback",
+  "generated": "2026-12-27T21:41:44-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Identifier",
+    "artist": "Minemice",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/m/Minemice_-_Identifier.jpg",
+    "started_at": "2026-12-28T03:41:26Z",
+    "duration_seconds": 480
+  },
   "next_poll_seconds": 10
 }
