@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T03:52:21-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T03:52:40-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "I Shall Believe",
+    "artist": "Sheryl Crow",
+    "album": "The Very Best Of Sheryl Crow",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Sheryl_Crow_-_I_Shall_Believe.jpg",
+    "started_at": "2026-12-28T09:52:36Z",
+    "duration_seconds": 334
+  },
   "next_poll_seconds": 10
 }
