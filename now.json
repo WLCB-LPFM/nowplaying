@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T06:40:36-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T06:40:55-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Black Cat",
+    "artist": "Janet Jackson",
+    "album": "Rhythm Nation 1814",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/j/Janet_Jackson_-_Black_Cat.jpg",
+    "started_at": "2026-12-28T12:40:46Z",
+    "duration_seconds": 291
+  },
   "next_poll_seconds": 10
 }
