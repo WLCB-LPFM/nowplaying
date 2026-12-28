@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-28T08:55:02-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T08:56:00-06:00",
+  "source": "autopost",
   "mode": "live",
   "automation_on": null,
   "show": {
@@ -13,6 +13,13 @@
     "ends": "09:00",
     "genre": null
   },
-  "track": null,
+  "track": {
+    "title": "Sussudio (2016 Remastered)",
+    "artist": "Phil Collins",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/p/Phil_Collins_-_Sussudio_(2016_Remastered).jpg",
+    "started_at": "2026-12-28T14:55:59Z",
+    "duration_seconds": 263
+  },
   "next_poll_seconds": 10
 }
