@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T03:07:47-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T03:14:25-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "A Time For Love",
+    "artist": "Shirley Horn",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/s/Shirley_Horn_-_A_Time_For_Love.jpg",
+    "started_at": "2026-12-28T09:14:05Z",
+    "duration_seconds": 405
+  },
   "next_poll_seconds": 10
 }
