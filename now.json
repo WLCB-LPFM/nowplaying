@@ -1,9 +1,16 @@
 {
-  "generated": "2026-12-28T02:38:14-06:00",
-  "source": "fallback",
+  "generated": "2026-12-28T02:38:32-06:00",
+  "source": "autopost",
   "mode": "music_block",
   "automation_on": null,
   "show": null,
-  "track": null,
+  "track": {
+    "title": "Be Good (Lion's Song)",
+    "artist": "Gregory Porter",
+    "album": "",
+    "artwork_url": "https://cdn.autopo.st/images/coverart/g/Gregory_Porter_-_Be_Good_(Lion's_Song).jpg",
+    "started_at": "2026-12-28T08:38:21Z",
+    "duration_seconds": 387
+  },
   "next_poll_seconds": 10
 }
